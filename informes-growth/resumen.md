@@ -32,6 +32,7 @@ Lo genera `node motor/growth.mjs --todos` (no editar a mano). Método v11: [vert
 | Toast | TOST | 62.8 | 3/8 | +9,3 % | +11,1 % | Comprar (baja) | 3.5 % | 32.1 USD | 2026-10-14 |
 | Sezzle | SEZL | 77.5 | 5/8 | +9 % | +10,6 % | Comprar (media) | 4 % | 127.8 USD | 2026-10-15 |
 | Sanil Electric Co., Ltd. | 062040 | 68.5 | 3/8 | +8,7 % | +10,1 % | Comprar (baja) | 3.5 % | 183822.1 KRW | 2026-10-15 |
+| MongoDB | MDB | 66.2 | 3/8 | +8,6 % | +10,5 % | Comprar (baja) | 3.5 % | 313 USD | 2026-12-02 |
 | Rambus Inc. | RMBS | 59.2 | 1/8 | +8,6 % | +2,6 % | Mantener | — | 94.5 USD | 2026-10-15 |
 | Saab AB | SAAB-B | 63.3 | 2/8 | +8,2 % | +10,9 % | Comprar (baja) | 3.5 % | 616.3 SEK | 2026-10-14 |
 | Natera | NTRA | 74.7 | 6/8 | +8,1 % | +9,2 % | Comprar (baja) | 3.5 % | 407.5 USD | 2026-10-14 |
