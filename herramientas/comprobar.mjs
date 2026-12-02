@@ -161,7 +161,8 @@ if (cartera) {
   const foto = leer(join(REAL, 'foto-broker.json'));
   if (foto?.posiciones) {
     const br = {}, cu = {};
-    for (const p of foto.posiciones) { br[p.clave] = (br[p.clave] || 0) + (p.titulos || 0); (cu[p.clave] ??= new Set()).add(p.cuenta); }
+    // Los derechos de suscripción o de dividendo flexible (-RTS) duran días y no son posiciones del escáner.
+    for (const p of foto.posiciones.filter((x) => !/-RTS$/.test(x.clave))) { br[p.clave] = (br[p.clave] || 0) + (p.titulos || 0); (cu[p.clave] ??= new Set()).add(p.cuenta); }
     const ec = Object.fromEntries((cartera.posiciones || []).map((p) => [p.clave, p]));
     for (const k of new Set([...Object.keys(br), ...Object.keys(ec)])) {
       const a = br[k] || 0, b = ec[k]?.titulos || 0;
