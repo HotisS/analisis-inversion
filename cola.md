@@ -6,6 +6,7 @@ Solo lo pendiente. Lo cerrado está en `archivo/` (índice en `archivo/HISTORICO
 
 ## Pendiente
 - (nada pendiente; Alibaba rehecha el 27-oct en `informes/alibaba-2026-10-27/` con la historia del PER en BPA no GAAP)
+- Meta (META): reparte una acción clase C sin voto por cada A o B; desde el 19-ene-2027 la A cotiza como si se desdoblara 2×1. Antes de esa fecha, ajustar BPA y precio del informe (actualización rápida) para que el escáner no los compare mal (escáner 7-dic).
 
 
 **Octava hora: cerrada el 15-oct** (`informes/octava-hora-2026-10-15/`: Rai Way robusta; Burckhardt bajó a Mantener con la prueba del BPA −10 %, registro 15-oct 15:10).
