@@ -134,7 +134,7 @@ const GROWTH = (() => {
 })();
 
 // Lo vendido sin informe: símbolo de Yahoo de su bolsa (IBKR no da el sufijo en el historial).
-const YAHOO_EXTRA = { TEF: 'TEF.MC', GEST: 'GEST.MC', PSG: 'PSG.MC', XEON: 'XEON.DE', SPYD: 'SPYD.DE', ERNS: 'ERNS.L', PHPP: 'PHPP.L', ANX: 'ANX.PA', IMAE: 'IMAE.AS', GRF: 'GRF.MC', ROVI: 'ROVI.MC', FDR: 'FDR.MC' };
+const YAHOO_EXTRA = { TEF: 'TEF.MC', GEST: 'GEST.MC', PSG: 'PSG.MC', XEON: 'XEON.DE', SPYD: 'SPYD.DE', ERNS: 'ERNS.L', PHPP: 'PHPP.L', ANX: 'ANX.PA', IMAE: 'IMAE.AS', GRF: 'GRF.MC', ROVI: 'ROVI.MC', FDR: 'FDR.MC', QUTM: 'QUTM.DE', NUKL: 'NUKL.DE' };
 const yahooDe = (clave, simbolo) => (simbolo && simbolo.includes('.') ? simbolo : null) || MAPA.empresas?.[clave]?.yahoo || MAPA.extra?.[clave]?.yahoo || YAHOO_EXTRA[clave] || simbolo || clave;
 let NOMBRES_IBKR = null; // nombres que da IBKR para lo que no tiene informe (lo vendido)
 const titulo = (t) => String(t).toLowerCase().replace(/(^|[\s-])(\p{L})/gu, (m, a, b) => a + b.toUpperCase()).replace(/\b(Etf|Adr|Acc|Eur|Usd|Gbp|Ucits)\b/g, (m) => m.toUpperCase());
