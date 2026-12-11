@@ -29,6 +29,7 @@ No se lee entero: busca con `grep -n -i` la palabra del caso (arrendamiento, ant
 ## Reguladas y participadas
 - **Reguladas** (Enagás): `valoracion.rab` para EV/RAB; la retribución regulada se traduce a crecimiento y margen del DCF en un script propio. La RAB no siempre se publica a la fecha del balance: usa la del plan o la del regulador y dilo. Las operaciones del sector se publican como EV/RAB.
 - **Participadas dentro del EBITDA** (Enagás, Redeia): `participadas_en_ebitda`; se valoran en el puente. **Fuera del EBIT** (Fanuc, sociedades chinas al 50 %): a valor contable se perdían ~148 JPY por acción; valóralas por múltiplo de beneficio.
+- (11-dic, TUI) Con `participadas_en_ebitda`, el motor quita su resultado del beneficio pero deja lo invertido en ellas (y la reserva de coberturas) en el capital invertido: el ROIC sale bajo (TUI 13,0 % frente al 22 % publicado; ≈21 % sin participadas) y puede disparar un «Vender por calidad». Revisar a mano hasta que el motor lo corrija.
 - **Participaciones con plusvalías latentes enormes** (Amazon en Anthropic y OpenAI): el puente las suma a valor contable; resta el impuesto latente en `otros_ajustes`. El ROIC del motor las mete en el capital invertido: explícalo.
 - **Minoritarios rescatables** (CME en S&P DJI): a valor razonable fuera del pasivo; a mercado valen más. Decídelo explícitamente (~3 % del valor). Minoritarios de una filial cotizada (Diageo-United Spirits): a mercado.
 - **Impuestos aplazados por traslados de propiedad intelectual** (Coloplast-Kerecis): asimilables a deuda en el puente.
