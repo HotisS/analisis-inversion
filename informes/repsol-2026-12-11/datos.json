@@ -1,0 +1,4861 @@
+{
+  "meta": {
+    "fecha_corte": "2026-12-11",
+    "divisa": "EUR",
+    "divisa_cotizacion": "EUR",
+    "tipo_cambio": 1,
+    "unidades": "millones",
+    "cierre_ejercicio_mes": 12,
+    "normas_contables": "NIIF (UE), cuentas consolidadas",
+    "formato_cuenta": "naturaleza",
+    "limitaciones": "Cuentas consolidadas NIIF en millones de EUR, ejercicio natural. 2019-2025 salen del XBRL ESEF del regulador (cuentas.mjs --esef con el LEI) comprobado con las cuentas anuales de 2021, 2023 y 2025 [4, 5, 6, 11]; 2026, de los informes trimestrales del 1T al 3T26 [1, 7, 8]. La cuenta es por naturaleza y publicada: incluye el efecto inventario y las partidas especiales. El DCF y el BPA de los escenarios usan la base ajustada de Repsol (CCS: coste de reposición, sin especiales), y la historia del PER también; el BPA publicado de la cuenta no se mezcla con ellos. El resultado de las participadas (≈ 450 M) va por debajo del EBIT y las valoramos en el puente a valor contable. Acciones: 1.072,2 M tras la amortización del 26-oct, menos ≈ 32 M de la tercera recompra de 950 M que termina antes de fin de año: 1.040 M; la caja de esa recompra y del resto de la segunda (162 M en octubre) se resta en el puente [1]. Precio: cierre del 10-dic-2026 (27,53 €); el 11-dic la acción caía un 4,6 % sin cierre [17].",
+    "controles_explicados": [
+      {
+        "control": "EBIT + resultado financiero = BAI",
+        "explicacion": "La diferencia es el resultado de las sociedades por el método de la participación (Libia, YPF Gas, Perú, sociedades de upstream y renovables), que Repsol presenta entre el resultado de explotación y el financiero, y otras partidas entre el resultado de explotación y el antes de impuestos (2020: +609; 2021: −301; 2022: −989; 2024: −439) [4, 5, 6]. No es un error de signo: el campo participadas no existe en la cuenta y el motor lo ve como diferencia."
+      },
+      {
+        "control": "EBITDA del consenso en la base de las cuentas",
+        "explicacion": "No hay consenso de EBITDA gratuito (Yahoo y MarketScreener solo dan BPA y ventas), así que no hay múltiplo de EBITDA de los próximos 12 meses que ajustar: el ajuste se deja en 0. El BPA del consenso de Yahoo es ajustado (CCS), como el nuestro [18]."
+      },
+      {
+        "control": "Caja proyectada coherente con la histórica",
+        "explicacion": "El flujo libre real de 2023-2025 fue bajo por la inversión récord (4.289, 5.106 y 3.746 M) y por márgenes de refino de 7-11 $/barril [4]. En 2026 el flujo de las operaciones ya va a 6.503 M en nueve meses con una inversión neta de 2.308 M y la guía es de 9.000-9.500 M [1, 3]: el salto de 2026-2027 es real, de precio y margen. A partir de 2028 el flujo libre proyectado vuelve a ≈ 2.700-3.000 M con un margen del 12,5-13 %."
+      },
+      {
+        "control": "Crecimiento del BPA base ≤ 25 % anual desde el último real",
+        "explicacion": "El motor compara nuestro BPA ajustado de 2028e (3,24 €) con el publicado de 2025 (1,62 €, con efecto inventario negativo y especiales). En la misma base ajustada, el de 2025 fue de 2,21 €: el crecimiento es del 13,6 % anual, con un 8 % menos de acciones y un Brent de 73 $ frente a 69 $ en 2025 [4, 14]."
+      }
+    ],
+    "huecos": [
+      {
+        "seccion": "balance",
+        "campo": "vencimientos y vida media de la deuda",
+        "tipo": "Complemento",
+        "intentos": "1) nota de pasivos financieros de las cuentas 2025 (tabla no legible en el XHTML convertido); 2) informe del 3T26 (no trae calendario); 3) presentación del 3T26 (no trae calendario)",
+        "decision": "Omitido"
+      },
+      {
+        "seccion": "flujos",
+        "campo": "pagos de arrendamientos, adquisiciones, desinversiones y recompras 2020-2023",
+        "tipo": "Complemento",
+        "intentos": "1) XBRL ESEF (sin concepto); 2) estado de flujos de las cuentas 2021 y 2023 (agregados por epígrafe); 3) informe de gestión (sin desglose homogéneo)",
+        "decision": "Omitido"
+      },
+      {
+        "seccion": "negocio",
+        "campo": "geografías de ingresos y segmentos anteriores a 2024",
+        "tipo": "Complemento",
+        "intentos": "1) nota de segmentos 2025 (activos por país, no ingresos); 2) cuentas 2023 (segmentación antigua, no reexpresada); 3) informe del 3T26 (sin ingresos por país)",
+        "decision": "Omitido"
+      },
+      {
+        "seccion": "sector",
+        "campo": "tamaño y serie del mercado, TCAC y CR5",
+        "tipo": "Complemento",
+        "intentos": "1) informe de gestión 2025 (sin tamaño de mercado); 2) nota de prensa del 3T26 (capacidad europea, no tamaño); 3) presentación del 3T26 (solo precios)",
+        "decision": "Omitido"
+      },
+      {
+        "seccion": "competencia",
+        "campo": "cuota de mercado y cuotas de competidores",
+        "tipo": "Complemento",
+        "intentos": "1) informe de gestión 2025; 2) nota de prensa 3T26; 3) cuentas de competidores vía Yahoo (sin cuotas)",
+        "decision": "Omitido"
+      },
+      {
+        "seccion": "esg",
+        "campo": "calificaciones ESG",
+        "tipo": "Complemento",
+        "intentos": "1) informe de gestión 2025; 2) nota de prensa 3T26; 3) presentación 3T26",
+        "decision": "Omitido"
+      },
+      {
+        "seccion": "gobierno",
+        "campo": "operaciones de directivos de 12 meses (registro CNMV)",
+        "tipo": "Complemento",
+        "intentos": "1) registro de la CNMV (requiere navegador integrado, no disponible en este entorno); 2) nota 30 de las cuentas 2025 (solo entregas del plan de acciones: 11.296 acciones al CEO en 2025); 3) hechos relevantes del 3T26 (sin operaciones de consejeros)",
+        "decision": "Omitido"
+      },
+      {
+        "seccion": "gobierno",
+        "campo": "métricas del variable a largo plazo y fechas de nombramiento de todos los consejeros",
+        "tipo": "Complemento",
+        "intentos": "1) IAGC 2025 dentro del ESEF (anexo estadístico no legible en el texto convertido); 2) nota de retribuciones de las cuentas; 3) votaciones de la junta 2026",
+        "decision": "Omitido"
+      },
+      {
+        "seccion": "transacciones",
+        "campo": "Operaciones comparables con múltiplos",
+        "tipo": "Complemento",
+        "intentos": "1) Prensa (ventas de minoritarios de Repsol sin múltiplo de EBITDA publicado); 2) cuentas 2025 (sin compras relevantes); 3) Mergermarket (de pago)",
+        "decision": "Omitido"
+      },
+      {
+        "seccion": "consenso",
+        "campo": "Consenso de EBITDA, ingresos y BPA de 2028e posterior al 3T26",
+        "tipo": "Complemento",
+        "intentos": "1) MarketScreener (acceso denegado; copia del 3-oct); 2) Yahoo (solo BPA de 2026-2027 y ventas); 3) prensa (sin consenso publicado tras el 3T26)",
+        "decision": "BPA de 2028e de la copia de MarketScreener del 3-oct, en base publicada"
+      },
+      {
+        "seccion": "bolsa",
+        "campo": "Fecha de los resultados del 4T26 y posición corta",
+        "tipo": "Complemento",
+        "intentos": "1) informe del 3T26 (sin calendario); 2) web de Repsol (calendario de 2027 no publicado); 3) CNMV posiciones cortas (sin posiciones netas publicadas por encima del 0,5 % localizadas)",
+        "decision": "Febrero de 2027 sin fecha; posición corta null"
+      },
+      {
+        "seccion": "sentimiento",
+        "campo": "Stocktwits, Reddit y foros en inglés",
+        "tipo": "Complemento",
+        "intentos": "1) Stocktwits $REPYY (último mensaje de 2015); 2) Seeking Alpha (solo RSS, sin comentarios de lectores); 3) prensa española (titulares, sin leer comentarios)",
+        "decision": "Omitido: tres sitios en vez de cuatro"
+      }
+    ]
+  },
+  "identificacion": {
+    "nombre": "Repsol, S.A.",
+    "nombre_corto": "Repsol",
+    "ticker": "REP",
+    "isin": "ES0173516115",
+    "mercado": "Bolsa de Madrid (SIBE)",
+    "indice_referencia": "IBEX 35",
+    "pais": "España",
+    "pais_iso": "ES",
+    "sector": "Energy",
+    "industria": "Oil & Gas Integrated",
+    "sede": "Madrid, España",
+    "fundacion": "1987",
+    "empleados": 25000,
+    "web": "https://www.repsol.com",
+    "precio": 27.53,
+    "fecha_precio": "2026-12-10",
+    "acciones": 1040,
+    "capitalizacion_publicada": null,
+    "free_float_pct": null,
+    "max_52s": 31.64,
+    "min_52s": 15.21,
+    "volumen_medio_diario": "≈ 106 M EUR/día (3 meses; 3,6 M de acciones) [17]",
+    "proximos_resultados": null
+  },
+  "resumen": {
+    "recomendacion": "Vender",
+    "conviccion": "Media",
+    "justificacion_recomendacion": null,
+    "horizonte": "12 meses",
+    "sintesis": "**La recomendación y por qué.** La regla a 12 meses da Vender, con convicción media: objetivo ponderado de 19,66 € (−24,8 % con dividendo; −29,1 % el base) frente a 27,53 € (cierre del 10-dic-2026) [17]. El base es un PER de 5,7 veces nuestro BPA ajustado de 2028e (3,24 €): el mercado ha pagado siempre 4-5,5 veces el beneficio del año siguiente por Repsol y hoy paga 6,1 veces el de 2027e, un año que todavía lleva crudo y refino altos. La calidad tampoco sostiene mantener: ROIC del 6,0 % en 2025 frente a un WACC del 9,15 %. La convicción no es alta porque el valor intrínseco (34,21 €) queda por encima del precio y el consenso sube estimaciones; subiría si el margen de refino de 2027 se acerca a 10 $ y bajaría si se mantiene por encima de 19 $.\n\n**Qué ha cambiado desde octubre.** El 3T26 (29-oct) fue récord: beneficio ajustado de 2.708 M en el trimestre y 5.419 M en nueve meses, con un margen de refino de 36,2 $ y el Brent a 97 $; deuda neta de 2.038 M; tercera recompra de 950 M y dividendo de 0,56 € en enero [1, 2]. El consenso de BPA ajustado de 2027 sube de 3,58 a 5,01 € en 90 días [18]. Rehacemos el BPA propio en base ajustada (beneficio neto ajustado CCS menos el cupón de los híbridos, entre 1.040 M de acciones), la misma base que la historia del PER: el de 2028e pasa de 2,69 a 3,24 €. La diferencia del 30 % con el consenso venía sobre todo de errores del modelo anterior (sin participadas, amortización e impuesto altos, sin recompras), no del crudo. La recomendación sigue en Vender (−17,5 % en octubre).\n\n**El negocio.** Repsol es la integrada española: produce ≈ 560 mil barriles equivalentes al día, refina en España y vende combustibles, electricidad y gas a clientes [1]. En 9M26 el 68 % del beneficio ajustado vino de Industrial (refino y química) [1]. **Calidad: En parte** en sostenibilidad: no proyectamos crecimiento real, pero el ROIC (6 % en 2024-2025) solo supera el WACC en años de crudo y refino altos, y el foso es estrecho.\n\n**Finanzas.** Ventas de 67.708 M y beneficio neto de 5.728 M en los últimos 12 meses [1]. Caja neta sin arrendamientos de 633 M (deuda neta de 2.038 M con ellos), BBB+/Baa1 [1]. Retribución de ≈ 3.000 M en 2026, un 10 % de la capitalización [2].\n\n**Equipo y gobierno.** Josu Jon Imaz es consejero delegado desde 2014 y Antonio Brufau preside desde 2004; consejo con mayoría de independientes y un voto en contra de la remuneración del 4,25 % [4, 16].\n\n**Valoración.** El DCF da 33,22 € con el Bund al 3,24 % y una beta de 1,0 [21]; el precio equivale a un margen EBITDA ajustado del 11,3 % para siempre, como el de 2025. El valor intrínseco (34,21 €) es una referencia de largo plazo que el mercado no ha pagado nunca por Repsol. Nuestro BPA de 2027e (4,49 €) está un 10 % por debajo del consenso de Yahoo (5,01 €) y el objetivo medio de los analistas (31,41 €) queda dentro de nuestro rango, cerca del alcista a 12 meses (32,68 €) [18].\n\n**Riesgos y catalizadores.** El principal es la normalización del margen de refino (bajista a 12 meses: −67 %); después, el Brent tras la paz con Irán y un nuevo gravamen en España. **Riesgo de IA: bajo**. Catalizadores: fin de la recompra en diciembre, dividendo en enero y los resultados de 2026 con la retribución de 2027 en febrero.\n\n**Qué cambiaría la decisión.** La regla compra por debajo de 17,43 € y vende por encima de 23,01 € (ponderada ≤ −10 %); el filtro de mantener llega hasta 18,59 €, pero la calidad no pasa (ROIC − WACC de −3,2 puntos). La señal es sólida: todas las variantes dan Vender (v2 de control −27,8 %; con un BPA un 10 % menor, −31,9 %). Límite robusto de compra (v3 y v2 con BPA −10 %, nivel A): 15,78 €; nivel B: 16,83 €.",
+    "tesis": "Repsol vive un año de pico: el Brent por encima de 90 $ por la guerra de Irán y un margen de refino de 36 $ en el 3T26 dan un beneficio ajustado de ≈ 7.200 M en 2026, casi el triple que en 2025 [1].\n\nLa curva de futuros ya dice que no dura: Brent de 78 $ a finales de 2027 y de 72 $ a finales de 2028 [14]. Con un margen de refino medio, nuestro BPA ajustado de 2028e es de 3,24 €; a los 5-6 veces que el mercado paga por Repsol, eso son 18-19 € por acción.\n\nEl precio de 27,53 € paga 6,1 veces el beneficio de 2027e, más que en toda su historia reciente. Las recompras y el dividendo (≈ 10 % de la capitalización en 2026) no compensan una caída del beneficio a la mitad.",
+    "vision_diferencial": {
+      "mercado_descuenta": "Que parte del margen de refino de 2026 es estructural y que las recompras de ≈ 1.800 M al año siguen: 6,1 veces nuestro BPA de 2027e y un consenso de 5,01 € para 2027.",
+      "nuestra_vision": "Margen de refino de 15 $ en 2027 y de 10 $ en 2028 (media de 2022-2025) con el Brent de la curva de futuros: BPA ajustado de 4,49 € y 3,24 €.",
+      "por_que": "El margen de 2024-2025 fue de 6,6-7,9 $ [1]; la dirección ya planifica 2027 con 19 $ [9]; la curva del Brent baja a 72 $ en 2028 [14]; la acción cae con cada bajada del crudo (cinco días de −5 % o más en 2026) [17]."
+    },
+    "a_favor": [
+      "**Caja neta sin arrendamientos** (633 M) y BBB+ [1].",
+      "**Retribución alta**: ≈ 3.000 M en 2026 (1.800 M de recompras), dividendo de 0,56 € en enero [2].",
+      "**Valor intrínseco por encima del precio**: DCF de 33,22 € con un margen normalizado del 12,5 %.",
+      "**Escasez de refino europeo**: cierres y sanciones pueden mantener el margen más alto que en 2024-2025 [9]."
+    ],
+    "en_contra": [
+      "**Beneficio de pico**: margen de refino de 36,2 $ en el 3T26 frente a 6,6-7,9 $ en 2024-2025 [1].",
+      "**Curva del Brent a la baja**: 72 $ en diciembre de 2028 [14].",
+      "**ROIC por debajo del WACC** fuera de los años de pico (6 % en 2024-2025).",
+      "**Múltiplo por encima de su historia**: 6,1 veces el BPA de 2027e frente a una mediana de 5,2x."
+    ],
+    "que_vigilar": "El margen de refino trimestral y el Brent: la tesis aguanta si el margen de 2027 baja de 15 $ y el Brent sigue la curva; falla si el margen se queda por encima de 19 $ (la cifra de planificación) o si Repsol anuncia en febrero recompras de 2027 de más de 1.500 M con el crudo a 75-80 $.",
+    "cambiaria_recomendacion": [
+      "Margen de refino de 2027 por encima de 19 $ en el 1S: subiríamos el BPA base de 2028e hacia el alcista (4,30 €).",
+      "Precio por debajo de 23,01 €: sale de la banda Vender de la regla (ponderada por encima de −10 %).",
+      "Precio por debajo de 18,59 € (filtro de mantener) o de 17,43 € (la regla daría Comprar): aun así la calidad (ROIC − WACC negativo) no pasa el filtro de cartera; compra robusta solo por debajo de 15,78 € (nivel A) o 16,83 € (nivel B) y con la calidad resuelta.",
+      "Un ROIC de ciclo medio por encima del 9 % (por ejemplo, con Pikka y Sines rindiendo lo prometido) cambiaría la calidad."
+    ],
+    "kpis_seguimiento": [
+      {
+        "kpi": "Indicador de margen de refino de España",
+        "nivel_actual": "36,2 $ en el 3T26; 20,6 $ en 9M26 [1]",
+        "umbral_alerta": "Por encima de 19 $ en 2027 (contra la tesis) o por debajo de 10 $ (a favor)",
+        "por_que": "Decide el BPA de 2027-2028."
+      },
+      {
+        "kpi": "Brent (futuros a un año)",
+        "nivel_actual": "≈ 78 $ dic-2027 [14]",
+        "umbral_alerta": "Por encima de 85 $",
+        "por_que": "Upstream y precio de los productos."
+      },
+      {
+        "kpi": "Recompras anunciadas para 2027",
+        "nivel_actual": "1.800 M en 2026 [2]",
+        "umbral_alerta": "Más de 1.500 M con el crudo bajo",
+        "por_que": "Sostiene el BPA por acción."
+      },
+      {
+        "kpi": "Producción",
+        "nivel_actual": "557 mil bep/d en 9M26 [1]",
+        "umbral_alerta": "Por debajo de 550",
+        "por_que": "Volumen de upstream."
+      },
+      {
+        "kpi": "ROIC − WACC",
+        "nivel_actual": "−3,2 puntos en 2025",
+        "umbral_alerta": "Por encima de 0 en un año de margen medio",
+        "por_que": "Filtro de calidad de la cartera."
+      }
+    ],
+    "confianza": "Media"
+  },
+  "historia": {
+    "resumen": "Repsol nació en 1987 como grupo público de hidrocarburos y se privatizó por completo en 1997. En 1999 compró YPF, que le expropió Argentina en 2012; con la indemnización y la venta de activos compró Talisman en 2015, que la llevó a Norteamérica y al sudeste asiático. En 2018 entró en electricidad y gas a clientes y en 2019 fue la primera petrolera en fijarse cero emisiones netas en 2050. Entre 2021 y 2022 vendió el 25 % de Repsol Renovables y el 25 % de Repsol E&P para financiar la transición, [1], y desde 2024 reordena el upstream hacia EE. UU. (Pikka en Alaska, primer crudo en mayo de 2026) [2]. Las fechas anteriores a 2021 son de conocimiento general y no se han contrastado con documento primario.",
+    "hitos": [
+      {
+        "anio": "1987",
+        "hito": "Creación del grupo público Repsol."
+      },
+      {
+        "anio": "1997",
+        "hito": "Fin de la privatización."
+      },
+      {
+        "anio": "1999",
+        "hito": "Compra de YPF (Argentina)."
+      },
+      {
+        "anio": "2012",
+        "hito": "Expropiación del 51 % de YPF."
+      },
+      {
+        "anio": "2015",
+        "hito": "Compra de Talisman Energy."
+      },
+      {
+        "anio": "2021",
+        "hito": "Venta del 25 % de Repsol Renovables a Crédit Agricole y EIP [1]."
+      },
+      {
+        "anio": "2022",
+        "hito": "Venta del 25 % de Repsol E&P a EIG [1]."
+      },
+      {
+        "anio": "2026",
+        "hito": "Primer crudo de Pikka (mayo) y año récord de margen de refino; 1.800 M de recompras [1, 2]."
+      }
+    ],
+    "confianza": "Media"
+  },
+  "negocio": {
+    "segmentos": [
+      {
+        "nombre": "Exploración y producción",
+        "descripcion": "Producción de crudo y gas (557.000 bep/d en 9M26)",
+        "tipo_resultado": "EBIT",
+        "historico": [
+          {
+            "periodo": "2024",
+            "ingresos": 5069,
+            "resultado": 1546
+          },
+          {
+            "periodo": "2025",
+            "ingresos": 4111,
+            "resultado": 1630
+          }
+        ]
+      },
+      {
+        "nombre": "Industrial",
+        "descripcion": "Refino, química, trading y mayorista de gas",
+        "tipo_resultado": "EBIT",
+        "historico": [
+          {
+            "periodo": "2024",
+            "ingresos": 44146,
+            "resultado": 1853
+          },
+          {
+            "periodo": "2025",
+            "ingresos": 41781,
+            "resultado": 1284
+          }
+        ]
+      },
+      {
+        "nombre": "Cliente",
+        "descripcion": "Estaciones de servicio, electricidad y gas a clientes, lubricantes, asfaltos y aviación",
+        "tipo_resultado": "EBIT",
+        "historico": [
+          {
+            "periodo": "2024",
+            "ingresos": 25343,
+            "resultado": 849
+          },
+          {
+            "periodo": "2025",
+            "ingresos": 26824,
+            "resultado": 997
+          }
+        ]
+      },
+      {
+        "nombre": "Generación baja en carbono",
+        "descripcion": "Renovables, ciclos combinados y bombeo",
+        "tipo_resultado": "EBIT",
+        "historico": [
+          {
+            "periodo": "2024",
+            "ingresos": 606,
+            "resultado": 41
+          },
+          {
+            "periodo": "2025",
+            "ingresos": 1011,
+            "resultado": 114
+          }
+        ]
+      },
+      {
+        "nombre": "Corporación y eliminaciones",
+        "descripcion": "Centro corporativo y ventas entre segmentos",
+        "tipo_resultado": "EBIT",
+        "historico": [
+          {
+            "periodo": "2024",
+            "ingresos": -18042,
+            "resultado": -174
+          },
+          {
+            "periodo": "2025",
+            "ingresos": -18866,
+            "resultado": -293
+          }
+        ]
+      }
+    ],
+    "geografias": [],
+    "geografias_criterio": null,
+    "kpis": [
+      {
+        "kpi": "Producción (miles de bep/d, 9M)",
+        "valor_anterior": "549",
+        "valor_actual": "557",
+        "variacion": "+1,5 %",
+        "comentario": "Octubre ≈590; guía 2026 560-570 [1, 2]."
+      },
+      {
+        "kpi": "Indicador de margen de refino en España ($/bbl, 9M)",
+        "valor_anterior": "6,7",
+        "valor_actual": "20,6",
+        "variacion": "×3,1",
+        "comentario": "36,2 en el 3T26 [1]."
+      },
+      {
+        "kpi": "Utilización de destilación en España (%, 9M)",
+        "valor_anterior": "80,9",
+        "valor_actual": "79,7",
+        "variacion": "−1,2 pp",
+        "comentario": "Paradas y el incendio de Cartagena de enero [1]."
+      },
+      {
+        "kpi": "Clientes de electricidad y gas (millones)",
+        "valor_anterior": "2,9",
+        "valor_actual": "3,4",
+        "variacion": "+16 %",
+        "comentario": "Septiembre [2, 3]."
+      },
+      {
+        "kpi": "Clientes digitales (millones)",
+        "valor_anterior": "10,4",
+        "valor_actual": "12",
+        "variacion": "+15 %",
+        "comentario": "Sobre todo Waylet [2, 3]."
+      },
+      {
+        "kpi": "Capacidad renovable instalada (GW)",
+        "valor_anterior": "5,0",
+        "valor_actual": "6,0",
+        "variacion": "+20 %",
+        "comentario": "3T25 frente a 3T26 [3]."
+      }
+    ],
+    "descripcion": "Repsol es una energética integrada con sede en Madrid. Upstream produce crudo y gas (557.000 bep/d en 9M26, el 34 % líquidos) en EE. UU., Venezuela, Libia, Brasil, Perú, Trinidad y Noruega. Industrial agrupa cinco refinerías en España (Cartagena, Bilbao, A Coruña, Puertollano y Tarragona) y una en Perú, química en España y Portugal (Sines), trading y el mayorista de gas. Cliente vende carburantes en más de 4.400 estaciones, electricidad y gas a 3,4 millones de clientes, lubricantes, asfaltos y queroseno de aviación. Generación baja en carbono tiene 6 GW renovables en operación más ciclos combinados y bombeo [1, 2, 3].",
+    "como_gana_dinero": "El beneficio depende de tres precios que no controla: el Brent (upstream), el margen de refino (Industrial) y, en menor medida, el gas Henry Hub. En 9M26 Industrial aportó 3.668 M de los 5.419 M de resultado ajustado, con un margen de refino de 20,6 $/bbl, frente a 540 M en 9M25 con 6,7 $/bbl [1]. Cliente es la parte estable (586-613 M en nueve meses) [1]. Upstream aporta ≈1.000 M al año con el Brent a 70-80 $/bbl [4]. La palanca operativa es enorme: el resultado ajustado del 3T26 fue 3,6 veces el del 3T25 con ventas un 52 % mayores [1]. Estacionalidad baja; la volatilidad la pone el ciclo.",
+    "clientes": "No hay concentración relevante: vende a miles de clientes industriales, mayoristas y particulares (12 millones de clientes digitales, 3,4 millones en electricidad y gas) [2]. El poder de precios es nulo en refino y upstream (precios internacionales) y limitado en estaciones, donde en 2026 dio ≈100 M de descuentos para retener volumen ante la subida de precios [2]. En España el gasóleo y la gasolina subieron un 88 % y un 60 % en el 3T26 frente a un año antes [2].",
+    "confianza": "Alta"
+  },
+  "sector": {
+    "definicion": "Petroleras integradas europeas con refino propio: upstream de crudo y gas, refino y comercialización de carburantes en Europa. El mercado relevante para el beneficio de Repsol es el margen de refino europeo (España y Portugal) y el precio internacional del crudo, más que un tamaño de mercado en euros. Europa ha cerrado 35 refinerías desde 2009, un 20 % de su capacidad [2].",
+    "tamano": null,
+    "unidad_serie": null,
+    "serie": [],
+    "tcac_historico_pct": null,
+    "tcac_previsto_pct": null,
+    "cr5_pct": null,
+    "estructura": "Moderadamente concentrada",
+    "drivers": [
+      {
+        "driver": "Precio del Brent",
+        "efecto": "+/−",
+        "horizonte": "Cíclico",
+        "evidencia": "93,9 $/bbl de media en 9M26 frente a 70,9 en 9M25; futuros de dic-28 a 72 $/bbl el 10-dic-26 [1, 14]."
+      },
+      {
+        "driver": "Margen de refino europeo",
+        "efecto": "+/−",
+        "horizonte": "Cíclico",
+        "evidencia": "Indicador de Repsol: 6,6 $/bbl en 2024, 7,9 en 2025, 36,2 en el 3T26 [1, 4]."
+      },
+      {
+        "driver": "Cierre de capacidad de refino en Europa",
+        "efecto": "+",
+        "horizonte": "Estructural",
+        "evidencia": "35 refinerías cerradas desde 2009, −20 % de capacidad [2]."
+      },
+      {
+        "driver": "Conflictos (Ormuz, ataques a refinerías rusas)",
+        "efecto": "+",
+        "horizonte": "Cíclico",
+        "evidencia": "Escasez de gasóleo y queroseno: +88 % y +84 % interanual en el 3T26 [2, 3]."
+      },
+      {
+        "driver": "Electrificación del transporte",
+        "efecto": "−",
+        "horizonte": "Estructural",
+        "evidencia": "Repsol tiene ≈5.000 puntos de recarga y 1.600 estaciones con combustible renovable [2]."
+      }
+    ],
+    "porter": [
+      {
+        "fuerza": "Rivalidad",
+        "intensidad": 4,
+        "justificacion": "Producto indiferenciado y precio internacional; el margen lo fija el ciclo [1]."
+      },
+      {
+        "fuerza": "Poder de los clientes",
+        "intensidad": 3,
+        "justificacion": "Particulares atomizados, pero sensibles al precio y con apoyo político a descuentos (100 M en 2026) [2]."
+      },
+      {
+        "fuerza": "Poder de los proveedores",
+        "intensidad": 3,
+        "justificacion": "El crudo lo fija el mercado; la OPEP+ y los conflictos mueven el coste [3]."
+      },
+      {
+        "fuerza": "Amenaza de entrada",
+        "intensidad": 1,
+        "justificacion": "No se construyen refinerías en Europa; las barreras de capital y permisos son altas [2]."
+      },
+      {
+        "fuerza": "Amenaza de sustitutos",
+        "intensidad": 3,
+        "justificacion": "Electrificación y biocombustibles a largo plazo [2]."
+      }
+    ],
+    "ciclo": {
+      "posicion": "Madurez del ciclo",
+      "comentario": "Los márgenes de refino de 2026 (20,6 $/bbl en 9M26, 36,2 en el 3T26) superan los de 2022 (15,6) y el Brent está por encima de 90 $/bbl por los conflictos [1, 4]. La curva de futuros descuenta normalización: 84 $/bbl a jun-27 y 72 a dic-28 el 10-dic-26 [14]. En 2020 Repsol perdió 3.289 M; en 2022 ganó 4.251 M con el margen y el Brent en máximos [4]. Indicadores: margen de refino, curva del Brent y diferenciales de gasóleo."
+    },
+    "regulacion": "En España el Gobierno rebajó en 2026 el IVA de los carburantes del 21 % al 10 % y el impuesto de hidrocarburos de forma temporal [2]. Existe el riesgo de un nuevo gravamen extraordinario a las energéticas (como el de 2023-2024); en la conferencia del 3T26 la dirección no respondió sobre él [2]. La normativa europea (ETS, combustibles renovables) encarece el refino a medio plazo [4].",
+    "tendencias": "La escasez de refino en Europa y las sanciones a Rusia sostienen el margen; la electrificación y los combustibles renovables (Cartagena, Puertollano, Ecoplanta de Tarragona en 2029) cambian el producto a largo plazo [2]. Repsol gana con la escasez de refino y con su escala en hidrógeno (60 % de la producción española) [2].",
+    "confianza": "Media"
+  },
+  "competencia": {
+    "cuota_pct": null,
+    "posicion": "Primer refinador de España (cinco refinerías) y una de las mayores redes de estaciones (más de 4.400) [2].",
+    "competidores": [
+      {
+        "nombre": "TotalEnergies",
+        "pais": "Francia",
+        "ticker": "TTE.PA",
+        "ingresos": 197510,
+        "cuota_pct": null,
+        "margen_ebit_pct": 17,
+        "comentario": "Integrada global; más GNL y electricidad, menos peso del refino que Repsol. Ingresos y margen operativo de los últimos 12 meses [12]."
+      },
+      {
+        "nombre": "Shell",
+        "pais": "Reino Unido",
+        "ticker": "SHEL.L",
+        "ingresos": 295988,
+        "cuota_pct": null,
+        "margen_ebit_pct": 15.2,
+        "comentario": "Integrada con el mayor negocio de GNL y trading del sector. Ingresos y margen operativo de los últimos 12 meses [12]."
+      },
+      {
+        "nombre": "BP",
+        "pais": "Reino Unido",
+        "ticker": "BP.L",
+        "ingresos": 216615,
+        "cuota_pct": null,
+        "margen_ebit_pct": 13.4,
+        "comentario": "Integrada; volvió a priorizar el upstream tras recortar renovables. Ingresos y margen operativo de los últimos 12 meses [12]."
+      },
+      {
+        "nombre": "Eni",
+        "pais": "Italia",
+        "ticker": "ENI.MI",
+        "ingresos": 97283,
+        "cuota_pct": null,
+        "margen_ebit_pct": 8.5,
+        "comentario": "Integrada; socio de Repsol en Cardón IV (Venezuela); refino y química con pérdidas recurrentes. Ingresos y margen operativo de los últimos 12 meses [12]."
+      },
+      {
+        "nombre": "Galp Energia",
+        "pais": "Portugal",
+        "ticker": "GALP.LS",
+        "ingresos": 24101,
+        "cuota_pct": null,
+        "margen_ebit_pct": 14.6,
+        "comentario": "Rival ibérico directo en refino (Sines) y estaciones; upstream en Brasil. Ingresos y margen operativo de los últimos 12 meses [12]."
+      },
+      {
+        "nombre": "OMV",
+        "pais": "Austria",
+        "ticker": "OMV.VI",
+        "ingresos": 28217,
+        "cuota_pct": null,
+        "margen_ebit_pct": 17.4,
+        "comentario": "Refino, química (Borealis) y gas en Europa central. Ingresos y margen operativo de los últimos 12 meses [12]."
+      },
+      {
+        "nombre": "MOL",
+        "pais": "Hungría",
+        "ticker": "MOL.BD",
+        "ingresos": 27168,
+        "cuota_pct": null,
+        "margen_ebit_pct": 7.7,
+        "comentario": "Refinador integrado de Europa central, mismo perfil de margen de refino. Ingresos y margen operativo de los últimos 12 meses [12]."
+      }
+    ],
+    "foso": {
+      "veredicto": "Estrecho",
+      "tendencia": "Estable",
+      "fuentes": [
+        {
+          "fuente": "Efectos de red",
+          "puntuacion": 0,
+          "evidencia": "No aplica a un producto indiferenciado."
+        },
+        {
+          "fuente": "Costes de cambio",
+          "puntuacion": 1,
+          "evidencia": "Waylet y tarjetas Solred: 12 millones de clientes digitales [2]."
+        },
+        {
+          "fuente": "Intangibles (marca, patentes, licencias)",
+          "puntuacion": 1,
+          "evidencia": "Marca de estaciones en España; licencias de exploración [3]."
+        },
+        {
+          "fuente": "Ventaja en costes",
+          "puntuacion": 3,
+          "evidencia": "Refinerías de conversión profunda: índice de conversión del 63 % y utilización de conversión del 97,6 % en el 3T26 [1, 3]."
+        },
+        {
+          "fuente": "Escala eficiente",
+          "puntuacion": 3,
+          "evidencia": "Ninguna refinería nueva en Europa; Repsol invirtió ≈1.000 M al año durante una década en sus complejos [2]."
+        }
+      ]
+    },
+    "amenazas": "La ventaja en refino es real (conversión profunda) pero no protege del ciclo: en 2024 el margen cayó a 6,6 $/bbl y el resultado de Industrial a 1.447 M [4]. A largo plazo, la electrificación reduce la demanda de gasolina y gasóleo en Europa; a corto, un fin de los conflictos devolvería el margen a la media (probabilidad alta en 2027-28 según la curva de futuros) [14].",
+    "confianza": "Media"
+  },
+  "financieros": {
+    "cuenta": [
+      {
+        "periodo": "2020",
+        "ingresos": 33282,
+        "coste_ventas": 25459,
+        "gastos_generales": null,
+        "ebitda": -347,
+        "amortizaciones": 2207,
+        "ebit": -2554,
+        "resultado_financiero": -141,
+        "bai": -3304,
+        "impuestos": 16,
+        "minoritarios": -31,
+        "beneficio_neto": -3289,
+        "gastos_financieros": null,
+        "participadas_en_ebitda": null,
+        "no_recurrentes_en_ebitda": 2159,
+        "bpa": -2.13,
+        "dpa": null,
+        "dpa_extraordinario": null,
+        "acciones_diluidas": 1572
+      },
+      {
+        "periodo": "2021",
+        "ingresos": 49745,
+        "coste_ventas": 36689,
+        "gastos_generales": null,
+        "ebitda": 5761,
+        "amortizaciones": 2004,
+        "ebit": 3757,
+        "resultado_financiero": 271,
+        "bai": 4329,
+        "impuestos": 1801,
+        "minoritarios": 29,
+        "beneficio_neto": 2499,
+        "gastos_financieros": null,
+        "participadas_en_ebitda": null,
+        "no_recurrentes_en_ebitda": 663,
+        "bpa": 1.64,
+        "dpa": null,
+        "dpa_extraordinario": null,
+        "acciones_diluidas": 1491
+      },
+      {
+        "periodo": "2022",
+        "ingresos": 75153,
+        "coste_ventas": 55583,
+        "gastos_generales": null,
+        "ebitda": 8199,
+        "amortizaciones": 2339,
+        "ebit": 5860,
+        "resultado_financiero": 331,
+        "bai": 7180,
+        "impuestos": 2835,
+        "minoritarios": 94,
+        "beneficio_neto": 4251,
+        "gastos_financieros": 238,
+        "participadas_en_ebitda": null,
+        "no_recurrentes_en_ebitda": 2673,
+        "bpa": 2.96,
+        "dpa": null,
+        "dpa_extraordinario": null,
+        "acciones_diluidas": 1414
+      },
+      {
+        "periodo": "2023",
+        "ingresos": 58948,
+        "coste_ventas": 43140,
+        "gastos_generales": null,
+        "ebitda": 6730,
+        "amortizaciones": 2436,
+        "ebit": 4294,
+        "resultado_financiero": 37,
+        "bai": 4365,
+        "impuestos": 1081,
+        "minoritarios": 116,
+        "beneficio_neto": 3168,
+        "gastos_financieros": 279,
+        "participadas_en_ebitda": null,
+        "no_recurrentes_en_ebitda": 310,
+        "bpa": 2.46,
+        "dpa": null,
+        "dpa_extraordinario": null,
+        "acciones_diluidas": 1264
+      },
+      {
+        "periodo": "2024",
+        "ingresos": 57122,
+        "coste_ventas": 42459,
+        "gastos_generales": null,
+        "ebitda": 4877,
+        "amortizaciones": 2932,
+        "ebit": 1945,
+        "resultado_financiero": -212,
+        "bai": 2172,
+        "impuestos": 562,
+        "minoritarios": -146,
+        "beneficio_neto": 1756,
+        "gastos_financieros": 303,
+        "participadas_en_ebitda": null,
+        "no_recurrentes_en_ebitda": 946,
+        "bpa": 1.43,
+        "dpa": null,
+        "dpa_extraordinario": null,
+        "acciones_diluidas": 1183
+      },
+      {
+        "periodo": "2025",
+        "ingresos": 54861,
+        "coste_ventas": 41231,
+        "gastos_generales": null,
+        "ebitda": 5148,
+        "amortizaciones": 2439,
+        "ebit": 2709,
+        "resultado_financiero": 55,
+        "bai": 2817,
+        "impuestos": 717,
+        "minoritarios": 201,
+        "beneficio_neto": 1899,
+        "gastos_financieros": 291,
+        "participadas_en_ebitda": null,
+        "no_recurrentes_en_ebitda": -1,
+        "bpa": 1.62,
+        "dpa": 0.975,
+        "dpa_extraordinario": 0,
+        "acciones_diluidas": 1132
+      }
+    ],
+    "ltm": {
+      "periodo": "LTM sep-26",
+      "fecha_fin": "2026-09-30",
+      "ingresos": 67708,
+      "ebitda": 10922,
+      "ebit": 8452,
+      "beneficio_neto": 5728,
+      "bpa": 5.14,
+      "dpa": 1.051,
+      "dpa_extraordinario": 0,
+      "fcf": 4718,
+      "participadas_en_ebitda": null,
+      "no_recurrentes_en_ebitda": 895
+    },
+    "cambios_perimetro": [],
+    "comentario": "Ingresos = ventas + prestación de servicios de la cuenta NIIF (cifras del XBRL comprobadas contra las cuentas anuales de 2021, 2023 y 2025 [4, 5, 6, 11]). La cuenta es por naturaleza: coste de ventas = aprovisionamientos ± variación de existencias. El resultado de las participadas va por debajo del resultado de las operaciones (no está en el EBITDA). El EBITDA publicado lleva dentro los deterioros (línea «dotación/reversión por deterioro»: 2.159 M en 2020, 2.673 M en 2022, 946 M en 2024, 983 M en 9M26 por Química y renovables en Chile [1, 4]) y el efecto inventario (+943 M netos en 9M26; −633 M en 2025) [1, 4]. Los años buenos y malos los marca el precio del crudo y el margen de refino: indicador de margen de refino en España de 15,6 $/bbl en 2022, 11,1 en 2023, 6,6 en 2024, 7,9 en 2025 y 20,6 en 9M26; Brent de 93,9 $/bbl de media en 9M26 frente a 70,9 en 9M25 [1, 4, 5].",
+    "ajustes": "Repsol publica el resultado neto ajustado (sin efecto inventario ni resultados específicos, con las participadas dentro y después de minoritarios): 600 M en 2020 y 2.454 M en 2021 (modelo antiguo, antes de minoritarios) [6]; 6.774 M en 2022 y 5.011 M en 2023 («resultado ajustado» antes de minoritarios, que fueron 94 y 116 M) [5]; 3.025 M en 2024 y 2.568 M en 2025 (modelo nuevo, ya después de minoritarios) [4]; 5.419 M en 9M26 frente a un resultado neto de 5.006 M (+943 M de efecto inventario y −1.356 M de específicos: deterioros de 838 M y provisiones de 461 M) [1]. El BPA publicado resta el cupón de los bonos perpetuos subordinados: 67 M en 2025 y 60 M en 2024 [4]. Los resultados específicos se repiten casi todos los años (−2.911 M en 2020, −2.507 M en 2022, −852 M en 2024), pero son deterioros y provisiones sin caja inmediata.",
+    "confianza": "Alta"
+  },
+  "trimestres": {
+    "items": [
+      {
+        "periodo": "1T25",
+        "ingresos": 14307,
+        "crecimiento_pct": null,
+        "crecimiento_organico_pct": null,
+        "ebitda": 1504,
+        "margen_ebitda_pct": 10.5,
+        "bpa": 0.3,
+        "vs_consenso": null
+      },
+      {
+        "periodo": "2T25",
+        "ingresos": 13426,
+        "crecimiento_pct": null,
+        "crecimiento_organico_pct": null,
+        "ebitda": 1431,
+        "margen_ebitda_pct": 10.7,
+        "bpa": 0.19,
+        "vs_consenso": null
+      },
+      {
+        "periodo": "3T25",
+        "ingresos": 13094,
+        "crecimiento_pct": null,
+        "crecimiento_organico_pct": null,
+        "ebitda": 1652,
+        "margen_ebitda_pct": 12.6,
+        "bpa": 0.49,
+        "vs_consenso": null
+      },
+      {
+        "periodo": "4T25",
+        "ingresos": 13594,
+        "crecimiento_pct": null,
+        "crecimiento_organico_pct": null,
+        "ebitda": 1597,
+        "margen_ebitda_pct": 11.7,
+        "bpa": 0.64,
+        "vs_consenso": null
+      },
+      {
+        "periodo": "1T26",
+        "ingresos": 15502,
+        "crecimiento_pct": 8.4,
+        "crecimiento_organico_pct": null,
+        "ebitda": 1790,
+        "margen_ebitda_pct": 11.5,
+        "bpa": 0.82,
+        "vs_consenso": null
+      },
+      {
+        "periodo": "2T26",
+        "ingresos": 18195,
+        "crecimiento_pct": 35.5,
+        "crecimiento_organico_pct": null,
+        "ebitda": 3216,
+        "margen_ebitda_pct": 17.7,
+        "bpa": 1.14,
+        "vs_consenso": null
+      },
+      {
+        "periodo": "3T26",
+        "ingresos": 19923,
+        "crecimiento_pct": 52.2,
+        "crecimiento_organico_pct": null,
+        "ebitda": 4518,
+        "margen_ebitda_pct": 22.7,
+        "bpa": 2.56,
+        "vs_consenso": null
+      }
+    ],
+    "ultima_presentacion": "3T26 (29-oct): resultado neto ajustado de 2.708 M, +260 % interanual, con Industrial en 1.985 M gracias a un indicador de margen de refino de 36,2 $/bbl y al trading [1, 3]. La dirección subió la guía de flujo de caja operativo de 2026 a 9.000-9.500 M (desde 5.500-6.000 M en la original) con Brent ≈95 $/bbl y margen de refino ≈22 $/bbl, y anunció una tercera recompra de 950 M (1.800 M en el año) [3]. En la conferencia dijo que el margen de octubre fue de 18-19 $/bbl y se recuperó a 24-25 $/bbl, que para 2027 planifica con un margen de refino de 19 $/bbl y una producción de 580.000-600.000 bep/d, y que Pikka llegaría a la meseta de 80.000 b/d brutos a principios de noviembre [9]. Las preguntas más repetidas: márgenes y fletes (el flete del crudo llegó a ≈30 $/bbl a principios de octubre), retribución y recompras, el seguro del incendio de Cartagena (sin cifra hasta el 1T27), el vehículo de upstream con EIG (sin respuesta sobre una salida a bolsa) y el impuesto extraordinario, que la dirección esquivó [9]. En el 2T26 (julio) el discurso era más prudente: refino de 14 $/bbl y foco en la seguridad de suministro [8, 10].",
+    "confianza": "Alta"
+  },
+  "balance": {
+    "historico": [
+      {
+        "periodo": "2020",
+        "activo_total": 49302,
+        "activo_corriente": 13584,
+        "pasivo_corriente": 10519,
+        "pasivo_total": 28763,
+        "fondo_comercio": null,
+        "intangibles": 3353,
+        "inmovilizado_material": 20927,
+        "existencias": 3379,
+        "clientes": 4056,
+        "proveedores": 5899,
+        "activos_contrato": null,
+        "pasivos_contrato": null,
+        "caja": 5905,
+        "deuda_financiera": 16003,
+        "arrendamientos": null,
+        "patrimonio_neto": 20295,
+        "minoritarios": 244,
+        "reservas": null
+      },
+      {
+        "periodo": "2021",
+        "activo_total": 56254,
+        "activo_corriente": 22442,
+        "pasivo_corriente": 17318,
+        "pasivo_total": 33460,
+        "fondo_comercio": null,
+        "intangibles": 3497,
+        "inmovilizado_material": 21726,
+        "existencias": 5227,
+        "clientes": 8238,
+        "proveedores": 11223,
+        "activos_contrato": null,
+        "pasivos_contrato": null,
+        "caja": 8046,
+        "deuda_financiera": 14796,
+        "arrendamientos": null,
+        "patrimonio_neto": 22414,
+        "minoritarios": 380,
+        "reservas": null
+      },
+      {
+        "periodo": "2022",
+        "activo_total": 59964,
+        "activo_corriente": 26183,
+        "pasivo_corriente": 16918,
+        "pasivo_total": 33991,
+        "fondo_comercio": null,
+        "intangibles": 1976,
+        "inmovilizado_material": 22470,
+        "existencias": 7293,
+        "clientes": 9027,
+        "proveedores": 11793,
+        "activos_contrato": null,
+        "pasivos_contrato": null,
+        "caja": 9570,
+        "deuda_financiera": 13676,
+        "arrendamientos": null,
+        "patrimonio_neto": 25294,
+        "minoritarios": 679,
+        "reservas": null
+      },
+      {
+        "periodo": "2023",
+        "activo_total": 61633,
+        "activo_corriente": 23457,
+        "pasivo_corriente": 15223,
+        "pasivo_total": 32563,
+        "fondo_comercio": null,
+        "intangibles": 2477,
+        "inmovilizado_material": 25386,
+        "existencias": 6623,
+        "clientes": 7974,
+        "proveedores": 10350,
+        "activos_contrato": null,
+        "pasivos_contrato": null,
+        "caja": 8620,
+        "deuda_financiera": 11664,
+        "arrendamientos": null,
+        "patrimonio_neto": 26197,
+        "minoritarios": 2873,
+        "reservas": null
+      },
+      {
+        "periodo": "2024",
+        "activo_total": 63186,
+        "activo_corriente": 21264,
+        "pasivo_corriente": 15683,
+        "pasivo_total": 34087,
+        "fondo_comercio": null,
+        "intangibles": 3125,
+        "inmovilizado_material": 27977,
+        "existencias": 6211,
+        "clientes": 7364,
+        "proveedores": 11220,
+        "activos_contrato": null,
+        "pasivos_contrato": null,
+        "caja": 6869,
+        "deuda_financiera": 12378,
+        "arrendamientos": null,
+        "patrimonio_neto": 26489,
+        "minoritarios": 2610,
+        "reservas": null
+      },
+      {
+        "periodo": "2025",
+        "activo_total": 59428,
+        "activo_corriente": 21373,
+        "pasivo_corriente": 13880,
+        "pasivo_total": 31810,
+        "fondo_comercio": null,
+        "intangibles": 2920,
+        "inmovilizado_material": 25652,
+        "existencias": 5475,
+        "clientes": 6557,
+        "proveedores": 10219,
+        "activos_contrato": null,
+        "pasivos_contrato": null,
+        "caja": 7979,
+        "deuda_financiera": 13428,
+        "arrendamientos": null,
+        "patrimonio_neto": 25140,
+        "minoritarios": 2478,
+        "reservas": null
+      }
+    ],
+    "vencimientos": [],
+    "liquidez": "11.922 M a 30-sep-26 (caja, otros activos financieros líquidos y líneas comprometidas no dispuestas), 4,14 veces los vencimientos de deuda bruta a corto [1].",
+    "rating": "S&P BBB+ (estable), Moody's Baa1 (estable), Fitch BBB+ (estable) [4]",
+    "coste_deuda_pct": 2.3,
+    "vida_media_anios": null,
+    "otros_pasivos": "Deuda neta de 2.038 M a 30-sep-26 con 2.671 M de arrendamientos; sin arrendamientos, caja neta de 633 M [1]. Los bonos perpetuos subordinados (otros instrumentos de patrimonio, 3.074 M) cuentan como patrimonio en NIIF pero pagan cupón (67 M en 2025) y van en el puente como deuda [1, 4]. Provisiones de 4.134 M (3.158 no corrientes y 976 corrientes), sobre todo desmantelamiento de campos y litigios [1]. Minoritarios relevantes: EIG tiene el 25 % de Repsol E&P (deuda neta de ese subgrupo 5.932 M) y Crédit Agricole y EIP el 25 % de Repsol Renovables (2.730 M) [1]. El circulante subió 2.368 M en 9M26 por el precio del crudo y 3.700 M de compras de existencias por la seguridad de suministro [1, 2].",
+    "comentario": "Caja = efectivo más otros activos financieros corrientes (depósitos), y deuda = pasivos financieros corrientes y no corrientes con arrendamientos y derivados, de las cuentas [4, 5, 6]; por eso la deuda neta de la tabla no es la publicada por Repsol (4.487 M a dic-25, 2.038 M a sep-26) [1]. La deuda neta bajó 1.629 M en el 3T26 por la caja del refino pese a 601 M de dividendos y 338 M de recompras [1]. El apalancamiento (deuda neta / capital empleado) es del 6,2 % [1].",
+    "confianza": "Alta"
+  },
+  "flujos": {
+    "historico": [
+      {
+        "periodo": "2020",
+        "flujo_operativo": 2738,
+        "capex": 1886,
+        "pagos_arrendamientos": null,
+        "adquisiciones": null,
+        "desinversiones": null,
+        "dividendos": 339,
+        "recompras": null,
+        "emision_acciones": 0,
+        "intereses_en_financiacion": 417
+      },
+      {
+        "periodo": "2021",
+        "flujo_operativo": 4677,
+        "capex": 1902,
+        "pagos_arrendamientos": null,
+        "adquisiciones": null,
+        "desinversiones": null,
+        "dividendos": 916,
+        "recompras": null,
+        "emision_acciones": 0,
+        "intereses_en_financiacion": 356
+      },
+      {
+        "periodo": "2022",
+        "flujo_operativo": 7832,
+        "capex": 3535,
+        "pagos_arrendamientos": null,
+        "adquisiciones": null,
+        "desinversiones": null,
+        "dividendos": 1010,
+        "recompras": null,
+        "emision_acciones": 0,
+        "intereses_en_financiacion": 365
+      },
+      {
+        "periodo": "2023",
+        "flujo_operativo": 6511,
+        "capex": 4289,
+        "pagos_arrendamientos": null,
+        "adquisiciones": null,
+        "desinversiones": null,
+        "dividendos": 1023,
+        "recompras": null,
+        "emision_acciones": 0,
+        "intereses_en_financiacion": 333
+      },
+      {
+        "periodo": "2024",
+        "flujo_operativo": 4965,
+        "capex": 5106,
+        "pagos_arrendamientos": null,
+        "adquisiciones": null,
+        "desinversiones": null,
+        "dividendos": 1494,
+        "recompras": 1135,
+        "emision_acciones": 0,
+        "intereses_en_financiacion": 401
+      },
+      {
+        "periodo": "2025",
+        "flujo_operativo": 5365,
+        "capex": 3746,
+        "pagos_arrendamientos": null,
+        "adquisiciones": null,
+        "desinversiones": null,
+        "dividendos": 1388,
+        "recompras": 727,
+        "emision_acciones": 0,
+        "intereses_en_financiacion": 407
+      }
+    ],
+    "comentario": "Flujo operativo del XBRL [11] comprobado con las cuentas [4]. Repsol clasifica los intereses pagados en financiación. El flujo de 9M26 fue de 6.503 M (3.853 M en 9M25) con 2.368 M de circulante consumido; el flujo libre, 4.195 M [1]. Inversión bruta de 3.746 M en 2025 y 2.570 M en 9M26 en inmovilizado; la guía de inversión neta de 2026 es de 2.500-3.000 M [1, 3]. Repsol no separa mantenimiento y crecimiento; estimación propia: la amortización (≈2.450 M al año) es una buena aproximación del mantenimiento, de modo que el resto (Pikka, Sines, Ecoplanta, renovables) es crecimiento. Los pagos de arrendamientos (principal) no se han separado: el flujo libre calculado los cuenta como financiación.",
+    "confianza": "Media"
+  },
+  "calidad": {
+    "auditor": "PricewaterhouseCoopers Auditores",
+    "anios_auditor": null,
+    "opinion": "Favorable",
+    "comentario": "PwC audita las cuentas al menos desde 2021, con 9,3 M de honorarios en 2025, 1,9 M por otros servicios relacionados con la auditoría [4, 6]. La contabilidad de una petrolera mueve el resultado por tres vías que no son caja: el efecto inventario (coste medio ponderado: +943 M en 9M26 y −633 M en 2025), los deterioros (2.673 M en 2022, 946 M en 2024 y 838 M en 9M26) y las provisiones (461 M en 9M26) [1, 4]. Los deterioros recaen en Química, renovables en Chile y activos de upstream con precios a largo plazo más bajos; el test usa hipótesis de precios propias [4]. Los resultados específicos negativos de casi todos los años indican que el ajustado sobreestima algo el beneficio a largo plazo: entre 2020 y 2025 restaron una media de ≈1.200 M al año [4, 5, 6]. El circulante de 2026 (+3.700 M de existencias) infla el flujo de 2027 si los precios bajan.",
+    "senales": [
+      {
+        "senal": "Resultados específicos negativos recurrentes",
+        "nivel": "Media",
+        "comentario": "−2.911 M (2020), −752 M (2021), −2.507 M (2022), −1.274 M (2023), −852 M (2024), −36 M (2025), −1.356 M (9M26) [1, 4, 5, 6]."
+      },
+      {
+        "senal": "Efecto inventario a favor en 2026",
+        "nivel": "Baja",
+        "comentario": "+943 M en 9M26 por la subida del crudo; se da la vuelta si baja el Brent [1]."
+      },
+      {
+        "senal": "Bonos híbridos en patrimonio",
+        "nivel": "Baja",
+        "comentario": "3.074 M de obligaciones perpetuas subordinadas cuentan como patrimonio: se tratan como deuda en el puente [1]."
+      }
+    ],
+    "confianza": "Alta"
+  },
+  "rentabilidad": {
+    "comentario": "El ROIC (NOPAT sobre capital invertido medio) fue del 8,8 % en 2021, 17,3 % en 2022 y 11,1 % en 2023, con márgenes de refino de pico, y cayó al 6,4 % en 2024 y al 6,0 % en 2025, por debajo del WACC del 9,15 %. Repsol solo crea valor con el crudo y el refino altos: en un ciclo completo (2020-2025) el ROIC medio es de ≈ 8 %, cerca del coste de capital. 2026 será alto (beneficio ajustado de 5.419 M en nueve meses) [1]. El ROIC incremental histórico del 72 % es engañoso: mide el salto de beneficio de 2021-2022 por el precio, no por la inversión. Los deterioros recurrentes (838 M en 9M26, química y renovables) muestran que parte del capital invertido no rinde [1].",
+    "confianza": "Media"
+  },
+  "capital": {
+    "politica": "Compromiso de repartir entre el 30 % y el 40 % del flujo de caja operativo hasta 2028, con dividendo en efectivo de 1,051 €/acción en 2026 (+8 %) y subidas del 3 % anual del importe total en los dos años siguientes [2]. En 2026 la retribución será de ≈3.000 M: 1.200 M de dividendos y 1.800 M de recompras para amortizar (350 + 500 + 950 M) [1, 2]. El dividendo de enero de 2027 sube de 0,53 a 0,56 €/acción [1]. Prioridades: proyectos de upstream en EE. UU. (Pikka), refino y química (Sines, Ecoplanta) y renovables autofinanciadas con rotación de activos [2, 3].",
+    "adquisiciones": [
+      {
+        "anio": "2022",
+        "objetivo": "Venta del 25 % de Repsol E&P a EIG",
+        "importe": null,
+        "ev_ebitda": null,
+        "financiacion": "Entrada de caja (desinversión)",
+        "resultado": "EIG mantiene el 25 %; el subgrupo tiene 5.932 M de deuda neta propia [1]."
+      },
+      {
+        "anio": "2021",
+        "objetivo": "Venta del 25 % de Repsol Renovables a Crédit Agricole y EIP",
+        "importe": null,
+        "ev_ebitda": null,
+        "financiacion": "Entrada de caja (desinversión)",
+        "resultado": "Renovables autofinanciadas; deterioros en Chile en 2026 [1]."
+      },
+      {
+        "anio": "2024",
+        "objetivo": "ConnectGen (renovables en EE. UU.)",
+        "importe": null,
+        "ev_ebitda": null,
+        "financiacion": "Caja",
+        "resultado": "Fondo de comercio de 42 M; 2,2 GW en operación en EE. UU. en 2026 [2, 4]."
+      }
+    ],
+    "comentario": "La dirección ha devuelto mucho capital: 1.135 M de recompras en 2024, 727 M en 2025 y 1.800 M en 2026, y las acciones medias pasaron de 1.572 M en 2020 a 1.132 M en 2025 (−28 %) [4, 6, 11]. Las desinversiones de minoritarios en upstream y renovables financiaron el plan, pero dejan una parte creciente del beneficio fuera (minoritarios ajustados de 310 M en 2025) [4]. Los deterioros recurrentes (Química, Chile, upstream) indican que no todas las inversiones rinden su coste de capital.",
+    "confianza": "Alta"
+  },
+  "directivos": {
+    "equipo": [
+      {
+        "nombre": "Josu Jon Imaz",
+        "cargo": "Consejero delegado",
+        "desde": "2014",
+        "participacion_pct": null,
+        "trayectoria": "Primer ejecutivo desde 2014; ha llevado la retribución al accionista al 30-40 % del flujo operativo, el giro del upstream a EE. UU. y la venta del 25 % de upstream y renovables [1, 4]."
+      },
+      {
+        "nombre": "Antonio Brufau",
+        "cargo": "Presidente no ejecutivo",
+        "desde": "2004",
+        "participacion_pct": null,
+        "trayectoria": "Presidente desde 2004; desde la separación de cargos cobra una retribución fija de 1,25 M sin variable [4]."
+      }
+    ],
+    "historial_guidance": [
+      {
+        "anio": "2026",
+        "guia": "Flujo de caja operativo de 5.500-6.000 M, producción de 560.000-570.000 bep/d, inversión neta de 2.700 M (guía original)",
+        "real": "Guía subida en octubre a 9.000-9.500 M de flujo, producción confirmada e inversión neta de 2.500-3.000 M, con Brent ≈95 $/bbl",
+        "cumplida": "Sí"
+      },
+      {
+        "anio": "2026",
+        "guia": "Retribución del 30-40 % del flujo operativo con 0,7 bn de recompras",
+        "real": "≈3.000 M (1.800 M de recompras), en la parte baja del rango",
+        "cumplida": "Sí"
+      }
+    ],
+    "comentario": "Equipo estable: el mismo consejero delegado desde 2014 y el mismo presidente desde 2004 [4]. La guía de producción de 2026 se mantiene (557.000 bep/d en 9M26 y ≈590.000 en octubre) y la de caja se ha subido por el precio, no por gestión [3]. No hay sucesión anunciada para ninguno de los dos cargos; es la pregunta de gobierno más relevante.",
+    "confianza": "Media"
+  },
+  "gobierno": {
+    "consejo": [
+      {
+        "nombre": "Antonio Brufau Niubó",
+        "cargo": "Presidente",
+        "tipo": "Otro externo",
+        "desde": null,
+        "comisiones": null
+      },
+      {
+        "nombre": "Josu Jon Imaz San Miguel",
+        "cargo": "Consejero delegado",
+        "tipo": "Ejecutivo",
+        "desde": null,
+        "comisiones": "Comisión Delegada"
+      },
+      {
+        "nombre": "Mariano Marzo Carpio",
+        "cargo": "Consejero independiente coordinador",
+        "tipo": "Independiente",
+        "desde": null,
+        "comisiones": null
+      },
+      {
+        "nombre": "Aurora Catá Sala",
+        "cargo": "Consejera",
+        "tipo": "Independiente",
+        "desde": "2015",
+        "comisiones": null
+      },
+      {
+        "nombre": "Iván Martén Uliarte",
+        "cargo": "Consejero",
+        "tipo": "Independiente",
+        "desde": "2022",
+        "comisiones": null
+      },
+      {
+        "nombre": "Arantza Estefanía Larrañaga",
+        "cargo": "Consejera",
+        "tipo": "Independiente",
+        "desde": "2019",
+        "comisiones": null
+      },
+      {
+        "nombre": "Ignacio Martín San Vicente",
+        "cargo": "Consejero",
+        "tipo": "Independiente",
+        "desde": null,
+        "comisiones": null
+      },
+      {
+        "nombre": "J. Robinson West",
+        "cargo": "Consejero",
+        "tipo": "Independiente",
+        "desde": null,
+        "comisiones": null
+      },
+      {
+        "nombre": "María del Pino Velázquez Medina",
+        "cargo": "Consejera",
+        "tipo": "Independiente",
+        "desde": null,
+        "comisiones": null
+      },
+      {
+        "nombre": "Isabel Torremocha Ferrezuelo",
+        "cargo": "Consejera",
+        "tipo": "Independiente",
+        "desde": null,
+        "comisiones": null
+      },
+      {
+        "nombre": "Carmina Ganyet i Cirera",
+        "cargo": "Consejera",
+        "tipo": "Independiente",
+        "desde": null,
+        "comisiones": null
+      },
+      {
+        "nombre": "María Teresa García-Milá Lloveras",
+        "cargo": "Consejera",
+        "tipo": "Independiente",
+        "desde": null,
+        "comisiones": "Comisión de Auditoría y Control"
+      },
+      {
+        "nombre": "Henri Philippe Reichstul",
+        "cargo": "Consejero",
+        "tipo": "Otro externo",
+        "desde": null,
+        "comisiones": "Comisión Delegada"
+      },
+      {
+        "nombre": "Emiliano López Achurra",
+        "cargo": "Consejero",
+        "tipo": "Otro externo",
+        "desde": null,
+        "comisiones": null
+      },
+      {
+        "nombre": "Manuel Manrique Cecilia",
+        "cargo": "Consejero",
+        "tipo": "Otro externo",
+        "desde": null,
+        "comisiones": null
+      }
+    ],
+    "presidente_ceo_separados": true,
+    "presidente_ejecutivo": false,
+    "consejero_coordinador": true,
+    "una_accion_un_voto": true,
+    "operaciones_vinculadas_relevantes": false,
+    "variable_ligado_rentabilidad": null,
+    "auditoria_independiente": true,
+    "insiders_sin_operaciones": null,
+    "accionista_control": false,
+    "presidente_vinculado_control": false,
+    "cambios_cupula_24m": 0,
+    "voto_remuneracion_pct": 95.58,
+    "voto_remuneracion_contra_pct": 4.25,
+    "voto_remuneracion_contra_libre_pct": null,
+    "voto_cupula_pct": null,
+    "remuneracion_ceo": {
+      "anio": "2025",
+      "total": 5.05,
+      "fijo": 1.45,
+      "variable_corto": null,
+      "variable_largo": null,
+      "ratio_salario_medio": null
+    },
+    "remuneracion": "El consejero delegado devengó en 2025 1,452 M de fijo, 2,936 M de variable anual, a largo plazo y en especie, 0,353 M por pertenecer al consejo y a la Comisión Delegada y 0,307 M de aportaciones a previsión: ≈5,05 M en total (estimación propia como suma) [4]. Está adherido a los ciclos 2023-2026, 2024-2027 y 2025-2028 del plan de compra de acciones vinculado al incentivo a largo plazo [4]. El informe de remuneraciones de 2025 se aprobó en la junta de 2026 con el 95,58 % a favor y el 4,25 % en contra [16]. La política 2025-2028 se aprobó en 2025 [4]. Los consejeros no ejecutivos solo cobran fijo [4]. No se ha leído el detalle de métricas del variable (hueco).",
+    "accionistas": [
+      {
+        "nombre": "BlackRock Inc.",
+        "pct": 7.18,
+        "tipo": "Institucional",
+        "variacion": "Declaración a la CNMV de 4-jul-2025 [4]"
+      }
+    ],
+    "insiders": [],
+    "control_y_defensas": "Sin accionista de control: el único significativo declarado es BlackRock (7,18 %) [4]. Una acción, un voto, sin límites estatutarios. El consejo tiene 15 miembros: 10 independientes (66,7 %), 4 otros externos y 1 ejecutivo, con presidente no ejecutivo y consejero independiente coordinador (Mariano Marzo) [4]. La junta de 2026 reunió el 46,0 % del capital y aprobó todos los acuerdos, entre ellos amortizar hasta el 10 % del capital y una ampliación con exclusión de preferencia de hasta la mitad del capital [16]. Los consejeros no hicieron operaciones relevantes con la sociedad fuera del tráfico ordinario en 2025 [4].",
+    "alertas": [
+      "Antigüedad de la cúpula (presidente desde 2004, consejero delegado desde 2014) sin sucesión anunciada [4].",
+      "Cuatro consejeros «otros externos», uno de ellos reclasificado en 2025 al superar los 12 años como independiente [4]."
+    ],
+    "confianza": "Media"
+  },
+  "consenso": {
+    "guidance": "Guía de 2026 actualizada el 29-oct-2026 con el 3T26: flujo de caja de las operaciones de 9.000-9.500 M con un Brent de ≈ 95 $/barril y un indicador de margen de refino de ≈ 22 $/barril; retribución al accionista de ≈ 3.000 M en 2026 (dividendo de 1,051 €/acción y 1.800 M de recompras, la tercera de 950 M antes de fin de año) y dividendo de 0,56 € en enero de 2027 [1, 8]. Plan 2026-2028 (febrero de 2026): reparto del 30-40 % del flujo de operaciones, dividendo +3 % al año e inversión neta de ≈ 10.000 M en tres años [1]. En la conferencia la dirección usó para 2027 un margen de refino de planificación de 19 $/barril y una producción de 580-600 mil barriles equivalentes al día [9].",
+    "estimaciones": [
+      {
+        "periodo": "2026e",
+        "ingresos": null,
+        "ebitda": null,
+        "ebit": null,
+        "bpa": 6.76,
+        "dpa": 1.05,
+        "fuente": "Yahoo, 19 analistas (BPA ajustado: beneficio neto ajustado CCS ÷ acciones actuales; 4,77 € hace 90 días) [18]; MarketScreener (BPA publicado, copia del 3-oct-2026): 4,52 € [19]"
+      },
+      {
+        "periodo": "2027e",
+        "ingresos": null,
+        "ebitda": null,
+        "ebit": null,
+        "bpa": 5.01,
+        "dpa": null,
+        "fuente": "Yahoo, 20 analistas (ajustado; 3,58 € hace 90 días) [18]; MarketScreener (publicado, 3-oct-2026): 3,62 € [19]"
+      },
+      {
+        "periodo": "2028e",
+        "ingresos": null,
+        "ebitda": null,
+        "ebit": null,
+        "bpa": 3.44,
+        "dpa": null,
+        "fuente": "Solo MarketScreener (BPA publicado, copia del 3-oct-2026, antes del 3T26) [19]; Yahoo no da 2028"
+      }
+    ],
+    "recomendaciones": {
+      "n_analistas": 23,
+      "comprar": 10,
+      "mantener": 10,
+      "vender": 3,
+      "po_medio": 31.41,
+      "po_min": 23.7,
+      "po_max": 38
+    },
+    "revisiones": "Subidas fuertes tras el verano: el BPA ajustado de 2026 pasa de 4,77 a 6,76 € en 90 días y el de 2027 de 3,58 a 5,01 € (+40 %), por el Brent (97 $ de media en el 3T26) y un margen de refino récord (36,2 $/barril en el 3T26) [1, 18]. Ojo con la base: Yahoo da BPA ajustado (beneficio neto ajustado CCS, sin efecto inventario ni extraordinarios, entre las acciones actuales: 2,46 € en 2025 = 2.568 M ÷ 1.046 M), mientras que MarketScreener da BPA publicado y su copia accesible es del 3-oct, anterior al 3T26 [18, 19]. El «+30 %» del escáner sale de comparar el BPA de 2028e del informe anterior (2,69 €) con el de MarketScreener (3,44 €). Solo hay una fuente gratuita con estimaciones de 2028, y es anterior al 3T26; los objetivos y las recomendaciones son solo de Yahoo (no se contrastaron con una segunda fuente).",
+    "base_ebitda": "ajustado",
+    "ajuste_ebitda_pct_ventas": 0,
+    "confianza": "Media"
+  },
+  "bolsa": {
+    "tipo_rentabilidad": "total (con dividendos)",
+    "rentabilidades": [
+      {
+        "periodo": "En el año",
+        "accion_pct": 82.8,
+        "indice_pct": 14.4,
+        "sector_pct": 40.2
+      },
+      {
+        "periodo": "1 año",
+        "accion_pct": 81.9,
+        "indice_pct": 17.5,
+        "sector_pct": 40.3
+      },
+      {
+        "periodo": "3 años (anual.)",
+        "accion_pct": 34.5,
+        "indice_pct": 28.1,
+        "sector_pct": 20.4
+      },
+      {
+        "periodo": "5 años (anual.)",
+        "accion_pct": 29.8,
+        "indice_pct": 22.4,
+        "sector_pct": 19.2
+      },
+      {
+        "periodo": "10 años (anual.)",
+        "accion_pct": 14.8,
+        "indice_pct": 11.4,
+        "sector_pct": 10.4
+      }
+    ],
+    "anual": [
+      {
+        "anio": "2016",
+        "accion_pct": 39.6,
+        "indice_pct": 2
+      },
+      {
+        "anio": "2017",
+        "accion_pct": 16.1,
+        "indice_pct": 10.9
+      },
+      {
+        "anio": "2018",
+        "accion_pct": 1.2,
+        "indice_pct": -11.6
+      },
+      {
+        "anio": "2019",
+        "accion_pct": 5.7,
+        "indice_pct": 16
+      },
+      {
+        "anio": "2020",
+        "accion_pct": -35.1,
+        "indice_pct": -12.6
+      },
+      {
+        "anio": "2021",
+        "accion_pct": 30.2,
+        "indice_pct": 10
+      },
+      {
+        "anio": "2022",
+        "accion_pct": 49.8,
+        "indice_pct": -2.4
+      },
+      {
+        "anio": "2023",
+        "accion_pct": -4.8,
+        "indice_pct": 27.6
+      },
+      {
+        "anio": "2024",
+        "accion_pct": -7.3,
+        "indice_pct": 19.5
+      },
+      {
+        "anio": "2025",
+        "accion_pct": 47.6,
+        "indice_pct": 54.8
+      }
+    ],
+    "beta": 0.21,
+    "volatilidad_pct": 35.6,
+    "max_drawdown_pct": -36.2,
+    "tramo_drawdown": "2024-04-05 → 2025-04-09",
+    "posicion_corta_pct": null,
+    "comentario": "La acción cerró a 27,53 € el 10-dic-2026, un 13 % por debajo del máximo de 52 semanas (31,64 € el 24-sep) y un 81 % por encima del mínimo (15,21 € el 16-dic-2025) [17]. En el año sube un 83 % con dividendos frente al 14 % del IBEX 35 y al 40 % del sector europeo de petróleo y gas: la guerra de Irán llevó el Brent por encima de 100 $ en primavera y el margen de refino a récords en el verano, y Repsol es la integrada europea con más peso del refino [1, 17]. A 5 y 10 años también bate al índice (29,8 % y 14,8 % anual). La beta mensual a 5 años frente al IBEX es muy baja (0,21; ajustada 0,47) porque la acción se mueve con el crudo, no con el mercado [17]. Desde el máximo de septiembre corrige con el Brent y el gasóleo: −6,4 % el 18-nov y −4,6 % en la sesión del 11-dic (sin cierre) [17, 24, 27].",
+    "contexto": {
+      "movimiento": {
+        "fecha": "2026-12-11",
+        "var_1m_pct": -12.2,
+        "var_3m_pct": -10.7,
+        "var_6m_pct": 23.4,
+        "var_12m_pct": 71.2,
+        "dist_max_52s_pct": -16.8,
+        "dist_min_52s_pct": 70.1,
+        "dist_max_historico_pct": -16.8,
+        "tendencia": "alcista",
+        "volatilidad_60d_pct": 37,
+        "avisos": []
+      },
+      "movimientos_fuertes": [
+        {
+          "periodo": "ene-2026",
+          "var_pct": -6.3,
+          "causa": "15-ene: el crudo bajó al relajarse la tensión entre EE. UU. e Irán y el avance de actividad del 4T25, publicado la víspera, fue más flojo de lo esperado [25].",
+          "veredicto": "no cambia",
+          "condicion": null
+        },
+        {
+          "periodo": "mar-2026",
+          "var_pct": -6.5,
+          "causa": "23-mar: el Brent cayó más de un 10 % cuando Trump aplazó los ataques a Irán y habló de negociaciones; Repsol, la petrolera más sensible del IBEX, cayó con él [26].",
+          "veredicto": "no cambia",
+          "condicion": null
+        },
+        {
+          "periodo": "abr-2026",
+          "var_pct": -5.8,
+          "causa": "8 y 10-abr (−5,8 % cada día): alto el fuego entre EE. UU. e Irán con reapertura de Ormuz; el Brent bajó un 13 %, por debajo de 95 $ [28].",
+          "veredicto": "no cambia",
+          "condicion": null
+        },
+        {
+          "periodo": "jul-2026",
+          "var_pct": 25.6,
+          "causa": "Mayor subida de un mes en 6 meses (hasta el 23-jul): márgenes de refino muy altos y resultados del 2T26 con el beneficio ajustado más que triplicado y una nueva recompra de 500 M [8, 29].",
+          "veredicto": "no cambia",
+          "condicion": null
+        },
+        {
+          "periodo": "nov-2026",
+          "var_pct": -6.4,
+          "causa": "18-nov: sin noticia de la empresa; el futuro del gasóleo cayó un 5,7 % ese día y arrastró a las refinadoras [24].",
+          "veredicto": "no cambia",
+          "condicion": null
+        },
+        {
+          "periodo": "dic-2026",
+          "var_pct": -12.2,
+          "causa": "Un mes −12,2 % hasta la sesión del 11-dic (−4,6 % sin cierre, a 26,25 €): el Brent cae por debajo de 90 $ por el exceso de oferta previsto para 2027 y el 11-dic otro −6,6 % hasta 84,25 $, con TotalEnergies y Galp −4,3 % [17, 27]. La causa concreta del 11-dic no está confirmada en una fuente.",
+          "veredicto": "no cambia",
+          "condicion": null
+        }
+      ],
+      "noticias": [
+        {
+          "fecha": "2026-07-23",
+          "tipo": "resultados",
+          "hecho": "Resultados del 2T26: beneficio ajustado de 1.838 M y segunda recompra de 500 M (terminada el 26-oct; 17,4 M de acciones amortizadas) [8].",
+          "veredicto": "no cambia",
+          "condicion": null
+        },
+        {
+          "fecha": "2026-10-29",
+          "tipo": "resultados",
+          "hecho": "Resultados del 3T26: beneficio ajustado récord de 2.708 M en el trimestre, deuda neta de 2.038 M, tercera recompra de 950 M antes de fin de año y dividendo de 0,56 € en enero [1].",
+          "veredicto": "no cambia",
+          "condicion": null
+        },
+        {
+          "fecha": "2026-10-29",
+          "tipo": "demanda o regulador",
+          "hecho": "En la conferencia, la dirección dijo que el gravamen extraordinario a las energéticas no se ha prorrogado y que el seguro cubre el incendio de Escombreras (Cartagena) de enero [9].",
+          "veredicto": "no cambia",
+          "condicion": null
+        },
+        {
+          "fecha": "2026-12-10",
+          "tipo": "recomendación",
+          "hecho": "23 analistas: 10 comprar, 10 mantener y 3 vender; objetivo medio de 31,41 € (23,70-38,00), al alza en tres meses [18].",
+          "veredicto": "no cambia",
+          "condicion": null
+        }
+      ],
+      "proximos_resultados": null,
+      "veredicto": "no cambia",
+      "condicion": null,
+      "comentario": "La acción se mueve con el Brent y el margen del gasóleo, no con noticias propias: las cinco caídas de más del 5 % del año coinciden con caídas del crudo por la desescalada en Irán o del gasóleo [24, 25, 26, 28]. La subida de julio vino de los márgenes y del 2T26. No hay colocaciones, ampliaciones, ofertas ni ventas de directivos pendientes (informe del 3T26 y prensa revisados). La tendencia sigue alcista (precio sobre la media de 200 sesiones) y los próximos resultados (4T26) serán en febrero de 2027, fecha sin confirmar: más de 15 días. Veredicto: no cambia."
+    },
+    "confianza": "Media"
+  },
+  "multiplos_historicos": {
+    "serie": [
+      {
+        "anio": "2020",
+        "precio_cierre": 8.25,
+        "ev_ebitda_ntm": null,
+        "per_ntm": 5.1,
+        "excluir": false
+      },
+      {
+        "anio": "2021",
+        "precio_cierre": 10.44,
+        "ev_ebitda_ntm": null,
+        "per_ntm": 2.2,
+        "excluir": true
+      },
+      {
+        "anio": "2022",
+        "precio_cierre": 14.85,
+        "ev_ebitda_ntm": null,
+        "per_ntm": 3.9,
+        "excluir": false
+      },
+      {
+        "anio": "2023",
+        "precio_cierre": 13.45,
+        "ev_ebitda_ntm": null,
+        "per_ntm": 5.4,
+        "excluir": false
+      },
+      {
+        "anio": "2024",
+        "precio_cierre": 11.69,
+        "ev_ebitda_ntm": null,
+        "per_ntm": 5.3,
+        "excluir": false
+      },
+      {
+        "anio": "2025",
+        "precio_cierre": 15.93,
+        "ev_ebitda_ntm": null,
+        "per_ntm": null,
+        "excluir": true
+      }
+    ],
+    "comentario": "Cierres de diciembre de Yahoo [17]. PER adelantado calculado por nosotros = cierre ÷ BPA ajustado real del año siguiente ((beneficio neto ajustado CCS − cupón de híbridos) ÷ acciones medias), la misma base que nuestros escenarios. Excluimos 2021 (2,2 veces: el BPA de 2022 es de pico, con el margen de refino a 15,6 $) y 2025 (el BPA de 2026 también es de pico por la guerra de Irán). Repsol ha cotizado a 4-5,5 veces el beneficio del año siguiente: el mercado no paga más por un beneficio que depende del crudo y del refino. Hoy cotiza a ≈ 6,2 veces nuestro BPA de 2027e: por encima de su historia.",
+    "confianza": "Media"
+  },
+  "comparables": {
+    "criterio": "Integradas y refinadoras europeas que cotizan en euros o libras y comparten el ciclo del crudo y del refino: TotalEnergies, Eni, Galp, Shell, BP, Equinor, OMV y MOL. Excluimos las estadounidenses (Exxon, Chevron), que cotizan con prima estructural por su mercado y su recompra, y a Cepsa/Moeve (no cotiza). Cifras de Yahoo al 10-dic-2026, capitalización en euros con el cambio del BCE de ese día [20, 23]. PER de los próximos 12 meses = PER adelantado de Yahoo (BPA ajustado del próximo ejercicio).",
+    "empresas": [
+      {
+        "nombre": "TotalEnergies",
+        "ticker": "TTE.PA",
+        "pais": "FR",
+        "capitalizacion": 174354,
+        "ev_ventas": 1,
+        "ev_ebitda_ltm": 4.4,
+        "ev_ebitda_ntm": null,
+        "per_ntm": 7.4,
+        "crecimiento_pct": -6.4,
+        "margen_ebitda_pct": 22.7,
+        "roic_pct": null,
+        "dn_ebitda": 0.52,
+        "fcf_yield_pct": null
+      },
+      {
+        "nombre": "Eni",
+        "ticker": "ENI.MI",
+        "pais": "IT",
+        "capitalizacion": 69722,
+        "ev_ventas": 0.92,
+        "ev_ebitda_ltm": 6.1,
+        "ev_ebitda_ntm": null,
+        "per_ntm": 8.3,
+        "crecimiento_pct": -5.7,
+        "margen_ebitda_pct": 15.1,
+        "roic_pct": null,
+        "dn_ebitda": 1.35,
+        "fcf_yield_pct": null
+      },
+      {
+        "nombre": "Galp Energia",
+        "ticker": "GALP.LS",
+        "pais": "PT",
+        "capitalizacion": 12527,
+        "ev_ventas": 0.62,
+        "ev_ebitda_ltm": 3.7,
+        "ev_ebitda_ntm": null,
+        "per_ntm": 7.8,
+        "crecimiento_pct": -8,
+        "margen_ebitda_pct": 16.5,
+        "roic_pct": null,
+        "dn_ebitda": 0.58,
+        "fcf_yield_pct": null
+      },
+      {
+        "nombre": "Shell",
+        "ticker": "SHEL.L",
+        "pais": "GB",
+        "capitalizacion": 254417,
+        "ev_ventas": 0.98,
+        "ev_ebitda_ltm": 4.7,
+        "ev_ebitda_ntm": null,
+        "per_ntm": 8.2,
+        "crecimiento_pct": -8,
+        "margen_ebitda_pct": 21,
+        "roic_pct": null,
+        "dn_ebitda": 0.59,
+        "fcf_yield_pct": null
+      },
+      {
+        "nombre": "BP",
+        "ticker": "BP.L",
+        "pais": "GB",
+        "capitalizacion": 105618,
+        "ev_ventas": 0.6,
+        "ev_ebitda_ltm": 3,
+        "ev_ebitda_ntm": null,
+        "per_ntm": 7.6,
+        "crecimiento_pct": -6.6,
+        "margen_ebitda_pct": 20,
+        "roic_pct": null,
+        "dn_ebitda": 0.56,
+        "fcf_yield_pct": null
+      },
+      {
+        "nombre": "Equinor",
+        "ticker": "EQNR.OL",
+        "pais": "NO",
+        "capitalizacion": 86283,
+        "ev_ventas": 0.82,
+        "ev_ebitda_ltm": 2.1,
+        "ev_ebitda_ntm": null,
+        "per_ntm": 7.8,
+        "crecimiento_pct": -9,
+        "margen_ebitda_pct": 39.9,
+        "roic_pct": null,
+        "dn_ebitda": 0.12,
+        "fcf_yield_pct": null
+      },
+      {
+        "nombre": "OMV",
+        "ticker": "OMV.VI",
+        "pais": "AT",
+        "capitalizacion": 22749,
+        "ev_ventas": 0.96,
+        "ev_ebitda_ltm": 4,
+        "ev_ebitda_ntm": null,
+        "per_ntm": 7.6,
+        "crecimiento_pct": -5.3,
+        "margen_ebitda_pct": 23.8,
+        "roic_pct": null,
+        "dn_ebitda": 0.66,
+        "fcf_yield_pct": null
+      },
+      {
+        "nombre": "MOL",
+        "ticker": "MOL.BD",
+        "pais": "HU",
+        "capitalizacion": 10172,
+        "ev_ventas": 0.38,
+        "ev_ebitda_ltm": 2.9,
+        "ev_ebitda_ntm": null,
+        "per_ntm": 5.7,
+        "crecimiento_pct": -7.2,
+        "margen_ebitda_pct": 13.3,
+        "roic_pct": null,
+        "dn_ebitda": 0.08,
+        "fcf_yield_pct": null
+      }
+    ],
+    "comentario": "Las integradas europeas cotizan a 5,7-8,3 veces el beneficio del próximo ejercicio (mediana 7,7x) y a 2,1-6,1 veces el EBITDA de los últimos 12 meses [20]. Repsol, a 5,4 veces el BPA del consenso de los próximos 12 meses y a 2,8 veces el EBITDA, cotiza con descuento a todas salvo MOL. El descuento tiene motivos: más peso del refino, el negocio más cíclico (el 68 % del beneficio ajustado de 9M26 vino de Industrial) [1]; un ROIC del 6 % en 2024-2025, por debajo del WACC; minoritarios en upstream y renovables; y el riesgo regulatorio español (gravamen de 2023-2024). Con nuestro BPA de 2027e la acción está a 6,1 veces, en la parte baja de los comparables pero por encima de su historia (5,2x). No usamos los comparables para el objetivo a 12 meses más que como techo del alcista.",
+    "confianza": "Media"
+  },
+  "transacciones": {
+    "operaciones": [],
+    "comentario": "No hay compras recientes de integradas europeas comparables con múltiplos publicados: las operaciones del sector han sido ventas de participaciones minoritarias en negocios concretos (el 25 % de la exploración y producción de Repsol a EIG en 2022, el 25 % de Renovables en 2021) o fusiones de upstream en EE. UU. Repsol no es objetivo probable: capital disperso, tamaño de ≈ 29.000 M y un interés estratégico del Estado en el refino español. No pesan en la valoración.",
+    "confianza": "Baja"
+  },
+  "dcf": {
+    "anios": [
+      {
+        "periodo": "2026e",
+        "crecimiento_pct": 32,
+        "margen_ebitda_pct": 18.5,
+        "amortizacion_pct_ventas": 3.5,
+        "capex_pct_ventas": 4.9,
+        "nwc_pct_ventas": 5,
+        "tasa_impositiva_pct": 33,
+        "fijo": true
+      },
+      {
+        "periodo": "2027e",
+        "crecimiento_pct": -12,
+        "margen_ebitda_pct": 15,
+        "amortizacion_pct_ventas": 4,
+        "capex_pct_ventas": 6,
+        "nwc_pct_ventas": 4,
+        "tasa_impositiva_pct": 32,
+        "fijo": false
+      },
+      {
+        "periodo": "2028e",
+        "crecimiento_pct": -7,
+        "margen_ebitda_pct": 13,
+        "amortizacion_pct_ventas": 4.4,
+        "capex_pct_ventas": 6,
+        "nwc_pct_ventas": 3.5,
+        "tasa_impositiva_pct": 32,
+        "fijo": false
+      },
+      {
+        "periodo": "2029e",
+        "crecimiento_pct": 1.5,
+        "margen_ebitda_pct": 12.8,
+        "amortizacion_pct_ventas": 4.5,
+        "capex_pct_ventas": 5.6,
+        "nwc_pct_ventas": 3.5,
+        "tasa_impositiva_pct": 32,
+        "fijo": false
+      },
+      {
+        "periodo": "2030e",
+        "crecimiento_pct": 1.5,
+        "margen_ebitda_pct": 12.6,
+        "amortizacion_pct_ventas": 4.6,
+        "capex_pct_ventas": 5.3,
+        "nwc_pct_ventas": 3.5,
+        "tasa_impositiva_pct": 32,
+        "fijo": false
+      },
+      {
+        "periodo": "2031e",
+        "crecimiento_pct": 1.5,
+        "margen_ebitda_pct": 12.5,
+        "amortizacion_pct_ventas": 4.6,
+        "capex_pct_ventas": 5,
+        "nwc_pct_ventas": 3.5,
+        "tasa_impositiva_pct": 32,
+        "fijo": false
+      },
+      {
+        "periodo": "2032e",
+        "crecimiento_pct": 1.5,
+        "margen_ebitda_pct": 12.5,
+        "amortizacion_pct_ventas": 4.6,
+        "capex_pct_ventas": 4.9,
+        "nwc_pct_ventas": 3.5,
+        "tasa_impositiva_pct": 32,
+        "fijo": false
+      },
+      {
+        "periodo": "2033e",
+        "crecimiento_pct": 1.5,
+        "margen_ebitda_pct": 12.5,
+        "amortizacion_pct_ventas": 4.6,
+        "capex_pct_ventas": 4.8,
+        "nwc_pct_ventas": 3.5,
+        "tasa_impositiva_pct": 32,
+        "fijo": false
+      }
+    ],
+    "wacc": {
+      "tasa_libre_pct": 3.24,
+      "beta": 1,
+      "prima_mercado_pct": 5.5,
+      "prima_adicional_pct": 1.5,
+      "coste_deuda_pct": 4,
+      "tasa_impositiva_pct": 25,
+      "peso_deuda_pct": 15
+    },
+    "terminal": {
+      "metodo": "gordon",
+      "crecimiento_pct": 1,
+      "multiplo_salida": 4
+    },
+    "etapa2": {
+      "usar": false,
+      "anios": 5,
+      "margen_final_pct": null,
+      "justificacion": null
+    },
+    "mitad_de_anio": true,
+    "justificacion": {
+      "crecimiento": "Las ventas siguen al precio del crudo y de los productos, no al volumen. 2026e (+32 %) está casi cerrado: 9M26 llevan 53.984 M de ventas (+31 %) con el Brent a 93,9 $ y Repsol guía con 95 $ [1, 3]. 2027e (−12 %) y 2028e (−7 %) siguen la curva de futuros del Brent (≈ 80 $ y 73 $) [14] con la producción estable en 580-600 mil barriles diarios [9]. Después, +1,5 % anual: precio estable y algo de volumen de Pikka (Alaska) y renovables.",
+      "margenes": "Margen EBITDA ajustado CCS: 11,2 % en 2025 y ≈ 18,5 % en 2026e, con un margen de refino de 20,6 $ en 9M26 (36,2 $ en el 3T26) [1]. Bajamos al 15 % en 2027e (refino de ≈ 15 $, la dirección planifica con 19 $ [9]) y al 13 % en 2028e (refino de 10 $, la media de 2022-2025), y lo dejamos en el 12,5 % a largo plazo, entre el 11,2 % de 2025 y el 13-15 % de 2022-2023.",
+      "inversion": "Inversión bruta del 6 % de las ventas en 2027-2028 (≈ 3.600-3.800 M; plan de ≈ 10.000 M netos en 2026-2028 [13]) y del 4,8 % a largo plazo, por encima de la amortización (4,6 %). Circulante del 3,5-5 % de las ventas (3,3 % en 2025: existencias y clientes suben con el crudo) [1].",
+      "wacc": "Bund a 10 años del 3,24 % (10-dic) [21]; beta de 1,0 (la medida frente al IBEX es de 0,21 mensual y 0,47 ajustada [17], pero la acción depende del crudo, no del índice; usamos la del sector europeo de petróleo y gas); prima de mercado del 5,5 % y prima adicional de 1,5 puntos por las materias primas y el riesgo regulatorio español (gravámenes de 2023-2024). Coste de la deuda del 4 % (BBB+/Baa1) [1] y peso del 15 %. WACC del 9,15 %.",
+      "terminal": "Crecimiento terminal del 1 %, por debajo de la inflación del euro (≈ 2 %): una petrolera en transición no crece en términos reales. El múltiplo implícito en el Gordon (5,1 veces el EBITDA) está algo por encima de la mediana de los comparables (3,9x de los últimos 12 meses, sobre un EBITDA de pico) [20]."
+    },
+    "sostenibilidad": {
+      "puente_ingresos": [
+        {
+          "periodo": "2026e",
+          "volumen_pct": 4,
+          "precio_pct": 28,
+          "otros_pct": 0,
+          "comentario": "Precio: Brent de ≈ 92 $ frente a 69 $ en 2025 y productos refinados más caros; volumen: producción de 557 mil barriles diarios en 9M26 (≈ 590 en octubre) [1, 9]."
+        },
+        {
+          "periodo": "2027e",
+          "volumen_pct": 1,
+          "precio_pct": -13,
+          "otros_pct": 0,
+          "comentario": "Precio: Brent a ≈ 80 $ por la curva de futuros [14]; volumen: producción de 580-600 mil barriles diarios [9]."
+        },
+        {
+          "periodo": "2028e",
+          "volumen_pct": 1,
+          "precio_pct": -8,
+          "otros_pct": 0,
+          "comentario": "Precio: Brent a ≈ 73 $ (futuros de 2028) [14]; volumen: Pikka a plena producción."
+        },
+        {
+          "periodo": "2029e",
+          "volumen_pct": 0.5,
+          "precio_pct": 1,
+          "otros_pct": 0,
+          "comentario": "Precio estable con inflación baja y algo de volumen de renovables y biocombustibles."
+        },
+        {
+          "periodo": "2030e",
+          "volumen_pct": 0,
+          "precio_pct": 1.5,
+          "otros_pct": 0,
+          "comentario": "Precio estable; volumen plano."
+        }
+      ],
+      "mercado_final": null,
+      "veredicto": "En parte",
+      "justificacion": "En parte. Las pruebas del motor pasan: la proyección crece un 2,6 % de media solo por el salto de precios de 2026 y después un 1,5 %, y el capital nuevo rinde un 26,6 %, por debajo del incremental histórico (72,3 %, inflado por el pico de 2022). Pero la calidad no sostiene más: el ROIC fue del 6,0 % en 2025 y del 6,4 % en 2024, por debajo del WACC (9,15 %), con un foso estrecho (refinerías complejas en España y red de estaciones en España y Portugal) [2], sin poder de precios propio (el margen lo pone el mercado mundial del gasóleo) y con deterioros recurrentes en química, renovables y upstream [4]. No proyectamos crecimiento real; el riesgo es de ciclo, y va en el bajista."
+    },
+    "lectura": "El DCF da 33,22 € por acción, un 21 % por encima del precio, con el valor terminal en el 56 % del valor. El DCF inverso dice que el precio de 27,53 € equivale a que las ventas bajen un 5 % al año en 2027-2033 (base: −1,6 %) o a un margen EBITDA ajustado del 11,3 % para siempre (base: 12,5 %; 2025: 11,2 %), y que la rentabilidad implícita es del 10,7 %, por encima de nuestro WACC del 9,15 %. No es exigente: el precio descuenta un margen como el de 2025, el año de margen de refino de 7,9 $. Pero el DCF supone que el capital se reinvierte al coste de capital y que el margen del 12,5 % dura; con un ROIC del 6 % en 2024-2025, el mercado no ha pagado nunca ese valor por Repsol (4-5,5 veces el beneficio del año siguiente). Por eso el valor intrínseco es una referencia de largo plazo y la decisión la da la regla a 12 meses.",
+    "confianza": "Media"
+  },
+  "escenarios": {
+    "casos": [
+      {
+        "escenario": "Bajista",
+        "probabilidad_pct": 25,
+        "ajuste_crecimiento_pp": -3,
+        "ajuste_margen_pp": -2,
+        "ajuste_wacc_pp": 0,
+        "crecimiento_terminal_pct": 0.5,
+        "multiplo_salida": null,
+        "narrativa": "La paz con Irán y la nueva capacidad de refino en Oriente Medio y Nigeria hunden el margen de refino a 6-7 $ como en 2024-2025 y el Brent vuelve a 65 $; España recupera un gravamen sobre las energéticas. Le pasó a Repsol en 2020 y en 2024 (ROIC del 6 %)."
+      },
+      {
+        "escenario": "Base",
+        "probabilidad_pct": 50,
+        "ajuste_crecimiento_pp": 0,
+        "ajuste_margen_pp": 0,
+        "ajuste_wacc_pp": 0,
+        "crecimiento_terminal_pct": null,
+        "multiplo_salida": null,
+        "narrativa": "El crudo y el margen de refino vuelven a niveles medios en 2027-2028 siguiendo la curva de futuros; Repsol mantiene la producción y la retribución de 30-40 % del flujo de operaciones."
+      },
+      {
+        "escenario": "Alcista",
+        "probabilidad_pct": 25,
+        "ajuste_crecimiento_pp": 3,
+        "ajuste_margen_pp": 2,
+        "ajuste_wacc_pp": 0,
+        "crecimiento_terminal_pct": null,
+        "multiplo_salida": null,
+        "narrativa": "La escasez de refino europeo (cierres de refinerías y sanciones al gasóleo ruso) mantiene el margen por encima de 14 $ y el Brent en 80 $; Repsol sigue recomprando el 3-4 % del capital al año."
+      }
+    ],
+    "comentario": "En el DCF el bajista vale 19,11 € (−31 %) y el alcista 50,73 € (+84 %). A 12 meses, con la regla común de múltiplos, el bajista pierde un 67 % (3,9 veces × 2,31 €) y el alcista gana un 19 % (7,6 veces × 4,30 €): la asimetría es mala. Incluso el alcista a 12 meses (32,68 €) queda solo un 19 % por encima del precio. El precio de hoy ya descuenta un beneficio de 2027-2028 cercano al alcista o un múltiplo por encima de su historia.",
+    "confianza": "Media"
+  },
+  "suma_partes": {
+    "aplica": false,
+    "descuento_holding_pct": 0,
+    "partes": [],
+    "comentario": "No la hacemos: upstream, industrial, cliente y renovables comparten el riesgo del crudo, el EBITDA por segmento en base CCS solo se publica desde 2024 y los minoritarios (25 % de upstream y de renovables) complican el reparto. Las renovables podrían valer más en una venta (Repsol rota activos), pero su EBITDA es pequeño.",
+    "confianza": "Media"
+  },
+  "valoracion": {
+    "puente": {
+      "fecha": "2026-09-30",
+      "deuda_financiera": 9103,
+      "arrendamientos": 2671,
+      "caja": 9736,
+      "minoritarios": 2572,
+      "pensiones": 0,
+      "asociadas": 4244,
+      "otros_ajustes": 4186
+    },
+    "rab": null,
+    "referencia_mercado": {
+      "mercado": "S&P 500 (prima implícita de Damodaran; referencia de mercado desarrollado)",
+      "prima_implicita_pct": 4.62,
+      "fecha": "2026-12",
+      "fuente": "Damodaran, ERPbymonth [22]"
+    },
+    "pesos": {
+      "dcf": 45,
+      "comparables": 10,
+      "transacciones": 0,
+      "suma_partes": 0,
+      "escenarios": 45
+    },
+    "objetivo_12m": {
+      "ejercicio": "2028e",
+      "base_bpa": "ajustado",
+      "casos": [
+        {
+          "escenario": "Bajista",
+          "metrica": "PER 2028e",
+          "beneficio_por_accion": 2.31,
+          "multiplo": null,
+          "precio": null,
+          "justificacion": "Brent de ≈ 65 $ en 2028 (lo que costaba antes de la guerra de Irán) y margen de refino de 6-7 $ como en 2024-2025 [4]: EBITDA de ≈ 6.100 M (11 %) y BPA ajustado de 2,31 €. Las recompras se frenan."
+        },
+        {
+          "escenario": "Base",
+          "metrica": "PER 2028e",
+          "beneficio_por_accion": 3.24,
+          "multiplo": null,
+          "precio": null,
+          "justificacion": "Brent como la curva de futuros (≈ 73 $ en 2028) y margen de refino de ≈ 10 $, la media de 2022-2025 [1, 14]: EBITDA de ≈ 7.700 M (13 % de las ventas) y BPA ajustado de 3,24 €, un 47 % por encima del de 2025 con un 8 % menos de acciones."
+        },
+        {
+          "escenario": "Alcista",
+          "metrica": "PER 2028e",
+          "beneficio_por_accion": 4.3,
+          "multiplo": null,
+          "precio": null,
+          "justificacion": "La escasez de refino europeo dura: margen de ≈ 14 $ y Brent de ≈ 80 $ en 2028; EBITDA de ≈ 9.500 M (15 %) y BPA ajustado de 4,30 €."
+        }
+      ],
+      "per_historico": {
+        "base": "adelantado",
+        "base_bpa": "ajustado",
+        "anios": 4,
+        "actual": 6.14,
+        "mediana_5a": 5.21,
+        "minimo_5a": 3.88,
+        "media_larga": 4.91,
+        "excluidos": "PER adelantado de cada cierre de diciembre = precio de cierre [17] ÷ BPA AJUSTADO real del año siguiente ((beneficio neto ajustado CCS − cupón de híbridos) ÷ acciones medias) [4, 5, 6]: 2020: 8,25 ÷ 1,61 = 5,1x; 2022: 14,85 ÷ 3,83 = 3,9x; 2023: 13,45 ÷ 2,51 = 5,4x; 2024: 11,69 ÷ 2,21 = 5,3x. Excluidos (lección de energía: sin años de pico ni de valle): 2019 (13,93 ÷ 0,35 = 40x: BPA de 2020 hundido por la COVID), 2021 (10,44 ÷ 4,68 = 2,2x: BPA de 2022 de pico, margen de refino de 15,6 $) y 2025 (15,93 ÷ BPA de 2026e de pico por la guerra de Irán ≈ 2,3x). Cuatro años: mediana 5,2x, mínimo 3,9x, media 4,9x. Actual: 27,53 ÷ 4,49 (nuestro BPA ajustado de 2027e) = 6,1x. Historia, actual y escenarios en la misma base: BPA ajustado.",
+        "v2": {
+          "mediana_5a": 5.57,
+          "minimo_5a": 3.51,
+          "media_larga": 5.47,
+          "excluidos": "Control v2 (cierre ÷ BPA ajustado del mismo año, misma base ajustada): 2021: 10,44 ÷ 1,61 = 6,5x; 2023: 13,45 ÷ 3,83 = 3,5x; 2024: 11,69 ÷ 2,51 = 4,7x; 2025: 15,93 ÷ 2,21 = 7,2x. Excluidos 2020 (8,25 ÷ 0,35: BPA hundido por la COVID) y 2022 (14,85 ÷ 4,68 = 3,2x: BPA de pico)."
+        }
+      },
+      "comparables_per": {
+        "mediana": 7.7
+      },
+      "consenso": {
+        "bpa_ano1": 6.76,
+        "bpa_ano2": 5.01,
+        "objetivo_medio": 31.41,
+        "objetivo_min": 23.7,
+        "objetivo_max": 38,
+        "analistas": 23,
+        "tendencia_3m": "subidas",
+        "fuente": "Yahoo earningsTrend (BPA ajustado de 2026e de 19 analistas y de 2027e de 20) y objetivos (10-dic-2026) [18]"
+      },
+      "diferencia_consenso": "Nuestro BPA ajustado de 2027e (4,49 €; 4,53 € en la base de Yahoo, que no resta el cupón de los híbridos) está un 10 % por debajo del consenso de Yahoo (5,01 €) [18]: suponemos un margen de refino de 15 $ en 2027 (la dirección planifica con 19 $) y un Brent de 80 $ [9, 14]. El de 2028e (3,24 €) está un 6 % por debajo del de MarketScreener (3,44 €, BPA publicado del 3-oct, antes del 3T26) [19]. El «+30 %» del escáner era la distancia entre ese 3,44 € y los 2,69 € del informe de octubre, y sale sobre todo de errores del modelo anterior, no del crudo: no sumaba las participadas (≈ +0,39 €), usaba una amortización del 5,3 % de las ventas (4,4 % real: +0,32 €), un impuesto del 36 % (+0,19 €), un coste financiero de 300 M (+0,09 €) y no descontaba las recompras (+0,10 €); a cambio, restaba pocos minoritarios (−0,18 €) y no restaba el cupón de los híbridos (−0,07 €). Nuestro precio base (18,47 €) queda un 41 % por debajo del objetivo medio de los analistas (31,41 €; rango 23,70-38,00), fuera de nuestro rango por abajo en el mínimo [18].",
+      "media": null,
+      "comentario": "El objetivo a 12 meses (19,66 € ponderado) queda un 43 % por debajo del valor intrínseco (34,21 €). La distancia sale del múltiplo, no del beneficio: el mercado ha pagado siempre 4-5,5 veces el beneficio ajustado del año siguiente por Repsol, mientras el DCF supone que el margen del 12,5 % dura y lo descuenta al 9,15 %. El BPA base de 2028e sube un 13,6 % al año desde el ajustado de 2025 (2,21 €), no un 26 % como dice la comparación con el publicado (1,62 €): la base es distinta. Para cerrar la distancia haría falta que el margen de refino se quedara por encima de 15 $ en 2027-2028 o que el mercado pagara más de 6 veces el beneficio de una petrolera europea; ninguna de las dos tiene fecha. La tesis de valor es a más de un año."
+    },
+    "comentario": "Pesamos el DCF un 45 %, los escenarios un 45 % y los comparables un 10 %. Bajamos los comparables (PER de los próximos 12 meses y EV/EBITDA de los últimos 12) porque se aplican a un beneficio de pico: el EBITDA de los últimos 12 meses (10.922 M) y el BPA ajustado de los próximos 12 (≈ 5,1 €) llevan el Brent de 94 $ y un margen de refino de 20-36 $ [1, 18], y dan 39 € por acción, un valor que solo vale si 2026 se repite. El DCF normaliza el margen al 12,5 % a partir de 2029 y da 33,22 €. Restamos los híbridos perpetuos (3.074 M) como deuda, la caja de las recompras de octubre-diciembre (1.112 M) y los minoritarios a valor contable (2.572 M), y sumamos las participadas a valor contable (4.244 M) [1]. El valor intrínseco ponderado (34,21 €) queda por encima del precio, pero la decisión la da la regla a 12 meses: el mercado no ha pagado nunca por Repsol el múltiplo que implica el DCF.",
+    "confianza": "Media"
+  },
+  "catalizadores": {
+    "items": [
+      {
+        "fecha": "2026-12",
+        "evento": "Fin de la tercera recompra (950 M) y amortización de las acciones",
+        "efecto": "Reduce el capital un ≈ 3 %",
+        "probabilidad": "Alta",
+        "sentido": "+"
+      },
+      {
+        "fecha": "2027-01",
+        "evento": "Dividendo de 0,56 € por acción",
+        "efecto": "2 % de rentabilidad",
+        "probabilidad": "Alta",
+        "sentido": "+"
+      },
+      {
+        "fecha": "2027-02 (sin fecha)",
+        "evento": "Resultados de 2026 y retribución de 2027 (dividendo +3 % y recompras)",
+        "efecto": "Si la recompra de 2027 baja con el crudo, el mercado lo leerá como fin del ciclo alto",
+        "probabilidad": "Alta",
+        "sentido": "+/−"
+      },
+      {
+        "fecha": "2027 (1S)",
+        "evento": "Reuniones de la OPEP+ y evolución del acuerdo con Irán",
+        "efecto": "Cada 10 $ de Brent mueven ≈ 15-20 % el BPA de 2027 (estimación propia con el modelo)",
+        "probabilidad": "Media",
+        "sentido": "+/−"
+      },
+      {
+        "fecha": "2027",
+        "evento": "Margen de refino de 2027 frente a los 19 $ de planificación",
+        "efecto": "Cada 1 $ son ≈ 150-200 M de resultado antes de impuestos (estimación propia: ≈ 1 millón de barriles al día refinados)",
+        "probabilidad": "Media",
+        "sentido": "−"
+      },
+      {
+        "fecha": "2027-2028",
+        "evento": "Posible gravamen extraordinario a las energéticas en España",
+        "efecto": "Cientos de millones al año, como en 2023-2024",
+        "probabilidad": "Baja",
+        "sentido": "−"
+      }
+    ],
+    "confianza": "Media"
+  },
+  "riesgos": {
+    "items": [
+      {
+        "riesgo": "Normalización del margen de refino",
+        "tipo": "Ciclo",
+        "probabilidad": "Alta",
+        "impacto": "Alto",
+        "efecto_valor": "−30 % (bajista del DCF); −67 % a 12 meses",
+        "mitigante": "Refinerías complejas que ganan más que la media europea",
+        "senal": "Indicador de margen de España por debajo de 12 $ en un trimestre"
+      },
+      {
+        "riesgo": "Caída del Brent tras la paz con Irán",
+        "tipo": "Materias primas",
+        "probabilidad": "Media",
+        "impacto": "Alto",
+        "efecto_valor": "≈ −15 % por cada 10 $",
+        "mitigante": "Caja neta sin arrendamientos y coberturas parciales",
+        "senal": "Brent por debajo de 70 $"
+      },
+      {
+        "riesgo": "Gravamen extraordinario en España",
+        "tipo": "Regulatorio",
+        "probabilidad": "Baja",
+        "impacto": "Medio",
+        "efecto_valor": "−5 %",
+        "mitigante": "El gravamen no se prorrogó en 2025-2026 [9]",
+        "senal": "Propuesta en los presupuestos o en el Congreso"
+      },
+      {
+        "riesgo": "Deterioros y baja rentabilidad de renovables y química",
+        "tipo": "Asignación de capital",
+        "probabilidad": "Media",
+        "impacto": "Medio",
+        "efecto_valor": "−5 %",
+        "mitigante": "Rotación de activos y financiación propia de renovables",
+        "senal": "Nuevos deterioros en el 4T26"
+      },
+      {
+        "riesgo": "Recortes de la retribución al accionista con el crudo bajo",
+        "tipo": "Financiero",
+        "probabilidad": "Media",
+        "impacto": "Medio",
+        "efecto_valor": "−10 % por múltiplo",
+        "mitigante": "Reparto ligado al 30-40 % del flujo de operaciones",
+        "senal": "Recompra de 2027 menor que 1.000 M"
+      },
+      {
+        "riesgo": "Accidentes industriales (incendio de Escombreras de enero de 2026)",
+        "tipo": "Operativo",
+        "probabilidad": "Baja",
+        "impacto": "Medio",
+        "efecto_valor": "−3 %",
+        "mitigante": "Seguro",
+        "senal": "Paradas no programadas"
+      },
+      {
+        "riesgo": "Venezuela y Libia (producción y cobros)",
+        "tipo": "País",
+        "probabilidad": "Media",
+        "impacto": "Bajo",
+        "efecto_valor": "−3 %",
+        "mitigante": "Exposición pequeña en el valor",
+        "senal": "Sanciones o paradas"
+      }
+    ],
+    "premortem": "Diciembre de 2029: Repsol cotiza a 16 €. La paz con Irán se consolidó en 2027, la OPEP+ devolvió barriles al mercado y el Brent bajó a 60-65 $; las refinerías nuevas de Oriente Medio, Nigeria (Dangote) y México llevaron el margen de refino europeo a 5-6 $, como en 2024. El beneficio ajustado volvió a ≈ 2.000 M y el flujo de operaciones a 4.500-5.000 M, que no cubrían la inversión de ≈ 4.000 M, el dividendo y las recompras: Repsol recortó las recompras y el mercado le dio 5 veces un BPA de 2 €. Además, España volvió a gravar a las energéticas en los presupuestos de 2028. El indicador que lo habría anticipado: el margen de refino trimestral por debajo de 12 $ y la curva de futuros del Brent por debajo de 70 $ a un año, que ya en diciembre de 2026 marcaba 72 $ para 2028.",
+    "ia": {
+      "exposicion": "Baja",
+      "sentido": "Mixto",
+      "efecto_valor": "≈ +2 % / −2 % a 3-5 años; no se recoge en los escenarios",
+      "comentario": "La IA no sustituye lo que vende Repsol (crudo, gas, combustibles, electricidad). Toca los costes: Repsol usa analítica e IA en la optimización de refinerías, el mantenimiento predictivo y la exploración, y en el negocio de cliente (aplicación Waylet, precios en estaciones). El efecto neto es pequeño. Por la demanda, los centros de datos suben el consumo de electricidad y gas, una oportunidad pequeña para la generación de Repsol en España; por el riesgo, nada relevante. Señal: márgenes de refino por encima de los de los competidores sin cambio de ciclo, o contratos de suministro con centros de datos."
+    },
+    "confianza": "Media"
+  },
+  "esg": {
+    "calificaciones": [],
+    "materialidad": "Tres asuntos mueven las cifras: (1) emisiones y coste del CO₂ en refino y química (Repsol se fija cero emisiones netas en 2050 y redujo 198 kt de CO₂e en 9M26) [1]; (2) seguridad de procesos: incendio de la refinería de Cartagena en enero de 2026, con alerta a la población [15], y una tasa de incidentes de proceso de 0,33 en 9M26 [1]; (3) la transición del producto (combustibles renovables, hidrógeno, 6 GW renovables) [2].",
+    "controversias": "Incendio en el complejo de Escombreras (Cartagena) el 26-ene-2026, con alerta ES-Alert a la población y sin heridos; el seguro se cobrará previsiblemente en el 1T27 [15]. Apagón nacional de abril de 2025 que paró las refinerías [2].",
+    "confianza": "Media"
+  },
+  "preguntas": {
+    "items": [
+      {
+        "tema": "Margen de refino 2027",
+        "pregunta": "¿Qué parte del margen de 36 $ del 3T26 es estructural (cierres de refinerías europeas, sanciones al gasóleo ruso) y cuánto queda con la paz con Irán?",
+        "por_que": "Decide el BPA de 2027-2028 y la diferencia con el consenso."
+      },
+      {
+        "tema": "Retribución",
+        "pregunta": "¿Se mantendrán recompras de 1.000 M o más en 2027 con un Brent de 75-80 $?",
+        "por_que": "Las recompras son el 60 % de la retribución de 2026 y sostienen el BPA por acción."
+      },
+      {
+        "tema": "Rentabilidad",
+        "pregunta": "¿Qué ROIC esperan de Pikka, Sines y la Ecoplanta frente al 6 % de 2024-2025?",
+        "por_que": "El ROIC está por debajo del coste de capital fuera de los años de pico."
+      },
+      {
+        "tema": "Minoritarios",
+        "pregunta": "¿Hay planes para recomprar el 25 % de EIG en upstream o vender más de renovables?",
+        "por_que": "Los minoritarios restan ≈ 340-380 M al año del BPA."
+      },
+      {
+        "tema": "Deterioros",
+        "pregunta": "¿Quedan activos de química y renovables por deteriorar tras los 838 M de 9M26?",
+        "por_que": "Los especiales recurrentes separan el BPA publicado del ajustado."
+      },
+      {
+        "tema": "Regulación",
+        "pregunta": "¿Qué probabilidad dan a un nuevo gravamen en los presupuestos de 2027?",
+        "por_que": "Pagó un gravamen extraordinario en 2023-2024."
+      }
+    ],
+    "confianza": "Media"
+  },
+  "sentimiento": {
+    "tono": "Dividido",
+    "tendencia": "Empeora",
+    "revisadas": [
+      {
+        "plataforma": "Rankia, foro «Nueva Repsol (REP, YPF)» (páginas 2075-2076)",
+        "fecha": "2026-12",
+        "n_comentarios": 40,
+        "tono": "Neutro",
+        "resumen": "Debate informativo: la tercera recompra, el dividendo de enero (0,56 €), la OPEP+ y la caída del crudo; algunos foreros toman beneficios tras el +80 % del año y otros esperan comprar más abajo [31]."
+      },
+      {
+        "plataforma": "Seeking Alpha (artículos y comentarios sobre REPYY)",
+        "fecha": "2026-12",
+        "n_comentarios": 3,
+        "tono": "Dividido",
+        "resumen": "Tres artículos (solo titulares y entradillas del RSS): el 7-dic, «Refining Profits Are Peaking, And So Is The Valuation» (bajista: márgenes de refino en pico); en septiembre un autor prefería TotalEnergies; en agosto otro defendía la escasez de refino europeo (alcista) [32]."
+      },
+      {
+        "plataforma": "Rankia, blog Bolsa al día",
+        "fecha": "2026-11",
+        "n_comentarios": 1,
+        "tono": "Negativo",
+        "resumen": "Tras el −6,4 % del 18-nov, explica la caída por el gasóleo y avisa de que el beneficio de 2026 es de ciclo alto [24]."
+      }
+    ],
+    "temas": [
+      {
+        "tema": "El refino está en pico",
+        "postura": "Bajista",
+        "peso": "Alto",
+        "contraste": "Cierto: el indicador de margen de España fue de 36,2 $/barril en el 3T26 frente a 6,6-7,9 $ en 2024-2025; la propia dirección planifica 2027 con 19 $ [1, 9]. Nuestro base lo baja a ≈ 10 $ en 2028."
+      },
+      {
+        "tema": "Recompras y dividendo",
+        "postura": "Alcista",
+        "peso": "Alto",
+        "contraste": "Cierto: 1.800 M de recompras y 1.200 M de dividendos en 2026 (≈ 10 % de la capitalización) y dividendo de 0,56 € en enero [1]. Sostener ese ritmo con el Brent a 72 $ (futuros de 2028) exige gastar menos en inversión."
+      },
+      {
+        "tema": "Crudo y OPEP+ tras la guerra de Irán",
+        "postura": "Bajista",
+        "peso": "Medio",
+        "contraste": "El Brent ya bajó de 97 $ en el 3T26 a ≈ 84 $ y los futuros de diciembre de 2028 están en 72 $ [14]."
+      },
+      {
+        "tema": "Comprar en las caídas",
+        "postura": "Dividida",
+        "peso": "Medio",
+        "contraste": "Con el precio a 6,2 veces nuestro BPA de 2027e la acción ya no está barata frente a su historia (4-5,5 veces)."
+      }
+    ],
+    "lectura": "El sentimiento se ha enfriado desde el máximo de septiembre: la conversación pasa del entusiasmo por el refino y las recompras a la pregunta de si el beneficio de 2026 es de pico. No hay euforia ni capitulación: los foros españoles son informativos y la tesis bajista más repetida (márgenes de refino en pico) coincide con la nuestra. El sentimiento va con la tesis y no contradice al consenso de analistas, que sigue subiendo estimaciones de 2026-2027 pero tiene un objetivo medio (31,41 €) apenas un 14 % por encima del precio. No aporta riesgos nuevos.",
+    "confianza": "Baja"
+  },
+  "fuentes": [
+    {
+      "id": 1,
+      "titulo": "Q3 2026 Results (Information on the third quarter 2026 results)",
+      "editor": "Repsol",
+      "tipo": "Primaria",
+      "fecha": "2026-10-29",
+      "url": "https://www.repsol.com/content/dam/repsol-corporate/en_gb/accionistas-e-inversores/cnmv/2026/ori29102026-information-on-third-quarter-2026-results.pdf"
+    },
+    {
+      "id": 2,
+      "titulo": "Nota de prensa de resultados de enero-septiembre de 2026",
+      "editor": "Repsol",
+      "tipo": "Primaria",
+      "fecha": "2026-10-29",
+      "url": "https://www.repsol.com/content/dam/repsol-corporate/en_gb/accionistas-e-inversores/cnmv/2026/ori29102026-press-release-results-3q-2026.pdf"
+    },
+    {
+      "id": 3,
+      "titulo": "Presentación de resultados del 3T26",
+      "editor": "Repsol",
+      "tipo": "Primaria",
+      "fecha": "2026-10-29",
+      "url": "https://www.repsol.com/content/dam/repsol-corporate/en_gb/accionistas-e-inversores/cnmv/2026/ori29102026-presentation-on-third-quarter-2026-results.pdf"
+    },
+    {
+      "id": 4,
+      "titulo": "Cuentas anuales consolidadas e informe de gestión 2025 (ESEF, incluye IAGC e IARC)",
+      "editor": "Repsol / filings.xbrl.org",
+      "tipo": "Primaria",
+      "fecha": "2026-02-19",
+      "url": "https://filings.xbrl.org/BSYCX13Y0NOTV14V9N85/2025-12-31/ESEF/ES/0/BSYCX13Y0NOTV14V9N85-2025-12-31-1-es/reports/BSYCX13Y0NOTV14V9N85-2025-12-31-1-es.xhtml"
+    },
+    {
+      "id": 5,
+      "titulo": "Cuentas anuales consolidadas 2023 (ESEF)",
+      "editor": "Repsol / filings.xbrl.org",
+      "tipo": "Primaria",
+      "fecha": "2024-02-22",
+      "url": "https://filings.xbrl.org/BSYCX13Y0NOTV14V9N85/2023-12-31/ESEF/ES/1/BSYCX13Y0NOTV14V9N85-20231231-es/reports/BSYCX13Y0NOTV14V9N85-20231231-es.xhtml"
+    },
+    {
+      "id": 6,
+      "titulo": "Cuentas anuales consolidadas 2021 (ESEF)",
+      "editor": "Repsol / filings.xbrl.org",
+      "tipo": "Primaria",
+      "fecha": "2022-02-17",
+      "url": "https://filings.xbrl.org/BSYCX13Y0NOTV14V9N85/2021-12-31/ESEF/ES/0/BSYCX13Y0NOTV14V9N85-20211231-es/reports/BSYCX13Y0NOTV14V9N85-20211231-es.xhtml"
+    },
+    {
+      "id": 7,
+      "titulo": "Q1 2026 Results",
+      "editor": "Repsol",
+      "tipo": "Primaria",
+      "fecha": "2026-04-30",
+      "url": "https://www.repsol.com/content/dam/repsol-corporate/en_gb/accionistas-e-inversores/cnmv/2026/ori30042026-information-on-results-first-quarter-2026.pdf"
+    },
+    {
+      "id": 8,
+      "titulo": "Q2 2026 Results",
+      "editor": "Repsol",
+      "tipo": "Primaria",
+      "fecha": "2026-07-23",
+      "url": "https://www.repsol.com/content/dam/repsol-corporate/en_gb/accionistas-e-inversores/cnmv/2026/ori23072026-information-on-second-quarter-2026-results.pdf"
+    },
+    {
+      "id": 9,
+      "titulo": "Transcripción de la conferencia del 3T26",
+      "editor": "Earnings Whispers",
+      "tipo": "Datos de mercado",
+      "fecha": "2026-10-29",
+      "url": "https://www.earningswhispers.com/transcript/REPYY/Q32026"
+    },
+    {
+      "id": 10,
+      "titulo": "Transcript of the 2026 second quarter results presentation webcast",
+      "editor": "Repsol",
+      "tipo": "Primaria",
+      "fecha": "2026-07-30",
+      "url": "https://www.repsol.com/content/dam/repsol-corporate/en_gb/accionistas-e-inversores/resultados/2026/2t/webcast-transcript-2q26.pdf"
+    },
+    {
+      "id": 11,
+      "titulo": "XBRL ESEF de Repsol 2019-2025 (cuentas.mjs)",
+      "editor": "filings.xbrl.org",
+      "tipo": "Primaria",
+      "fecha": "2026-12-11",
+      "url": "https://filings.xbrl.org/BSYCX13Y0NOTV14V9N85"
+    },
+    {
+      "id": 12,
+      "titulo": "Datos financieros de competidores (quoteSummary: ingresos, márgenes)",
+      "editor": "Yahoo Finance",
+      "tipo": "Datos de mercado",
+      "fecha": "2026-12-11",
+      "url": "https://query2.finance.yahoo.com/v10/finance/quoteSummary/"
+    },
+    {
+      "id": 13,
+      "titulo": "Repsol to invest €10 billion through 2028, allocating more than half to Spain and Portugal",
+      "editor": "Repsol",
+      "tipo": "Primaria",
+      "fecha": "2026-03-10",
+      "url": "https://www.repsol.com/en/press-room/press-releases/2026/repsol-invest-10-billion-euros-2028-more-than-half-spain-portugal/index.cshtml"
+    },
+    {
+      "id": 14,
+      "titulo": "Futuros del Brent (ICE/NYMEX BZ) jun-27, dic-27, jun-28 y dic-28",
+      "editor": "Yahoo Finance",
+      "tipo": "Datos de mercado",
+      "fecha": "2026-12-10",
+      "url": "https://finance.yahoo.com/quote/BZZ28.NYM"
+    },
+    {
+      "id": 15,
+      "titulo": "Do not go outside: emergency alerts sent to phones in Murcia amid Repsol refinery fire",
+      "editor": "The Spanish Eye",
+      "tipo": "Prensa",
+      "fecha": "2026-01-26",
+      "url": "https://www.thespanisheye.com/2026/01/26/do-not-go-outside-emergency-alerts-sent-to-phones-in-murcia-amid-repsol-refinery-fire"
+    },
+    {
+      "id": 16,
+      "titulo": "Resultados de las votaciones de la Junta General Ordinaria de 14-may-2026",
+      "editor": "Repsol",
+      "tipo": "Primaria",
+      "fecha": "2026-05-14",
+      "url": "https://www.repsol.com/content/dam/repsol-corporate/es/accionistas-e-inversores/informes-jga/2026/resultados-votaciones-acuerdos-jga-2026.pdf"
+    },
+    {
+      "id": 17,
+      "titulo": "Históricos diarios de REP.MC, LYXIB.MC (IBEX 35) y EXH1.DE (petróleo y gas europeo) (bolsa.mjs) y movimiento.mjs",
+      "editor": "Yahoo Finance",
+      "tipo": "Datos de mercado",
+      "fecha": "2026-12-11",
+      "url": "https://finance.yahoo.com/quote/REP.MC/history/"
+    },
+    {
+      "id": 18,
+      "titulo": "REP.MC: earningsTrend (BPA de 2026e y 2027e, revisiones a 7, 30 y 90 días), recomendaciones y objetivos",
+      "editor": "Yahoo Finance",
+      "tipo": "Analistas",
+      "fecha": "2026-12-10",
+      "url": "https://finance.yahoo.com/quote/REP.MC/analysis/"
+    },
+    {
+      "id": 19,
+      "titulo": "Repsol: estimaciones de BPA 2026-2028 (copia del 3-oct-2026; la página actual devuelve acceso denegado)",
+      "editor": "MarketScreener",
+      "tipo": "Analistas",
+      "fecha": "2026-10-03",
+      "url": "https://www.marketscreener.com/quote/stock/REPSOL-S-A-355992/finances/"
+    },
+    {
+      "id": 20,
+      "titulo": "Fichas quoteSummary de ocho integradas europeas",
+      "editor": "Yahoo Finance",
+      "tipo": "Datos de mercado",
+      "fecha": "2026-12-10",
+      "url": "https://finance.yahoo.com/quote/TTE.PA/key-statistics/"
+    },
+    {
+      "id": 21,
+      "titulo": "Rendimiento del Bund a 10 años (curva de Svensson, BBSIS): 3,24 % el 10-dic-2026",
+      "editor": "Deutsche Bundesbank",
+      "tipo": "Primaria",
+      "fecha": "2026-12-10",
+      "url": "https://api.statistiken.bundesbank.de/rest/data/BBSIS/D.I.ZST.ZI.EUR.S1311.B.A604.R10XX.R.A.A._Z._Z.A?format=csv&lastNObservations=5"
+    },
+    {
+      "id": 22,
+      "titulo": "Implied ERP by month (ERPbymonth.xlsx), diciembre de 2026: 4,62 %",
+      "editor": "Damodaran Online (NYU Stern)",
+      "tipo": "Datos de mercado",
+      "fecha": "2026-12",
+      "url": "https://pages.stern.nyu.edu/~adamodar/pc/implprem/ERPbymonth.xlsx"
+    },
+    {
+      "id": 23,
+      "titulo": "Tipos de cambio de referencia del BCE (USD 1,0855; GBP 0,83418; NOK 10,648; HUF 367,63; 10-dic-2026)",
+      "editor": "Banco Central Europeo",
+      "tipo": "Primaria",
+      "fecha": "2026-12-10",
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+    },
+    {
+      "id": 24,
+      "titulo": "Por qué cae Repsol: mirar si tienes acciones (caída del 18-nov y futuro del gasóleo)",
+      "editor": "Rankia (blog Bolsa al día)",
+      "tipo": "Prensa",
+      "fecha": "2026-11-19",
+      "url": "https://www.rankia.com/blog/bolsa-al-dia/7557715-por-que-cae-repsol-mirar-si-tienes-acciones"
+    },
+    {
+      "id": 25,
+      "titulo": "El Ibex 35 cae con moderación arrastrado por los recortes de Repsol y Grifols (15-ene-2026)",
+      "editor": "Bolsamanía",
+      "tipo": "Prensa",
+      "fecha": "2026-01-15",
+      "url": "https://www.bolsamania.com/noticias_amp/cronica-ibex/ibex-europa-alzas-groenlandia-iran-resultados-foco--21504417.html"
+    },
+    {
+      "id": 26,
+      "titulo": "Brent Falls More than 10% as Trump Delays Iran Strikes (23-mar-2026)",
+      "editor": "Trading Economics",
+      "tipo": "Prensa",
+      "fecha": "2026-03-23",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil/news/535543"
+    },
+    {
+      "id": 27,
+      "titulo": "Brent Breaks Below $90 as the 2027 Demand Outlook Darkens",
+      "editor": "OilPrice.com",
+      "tipo": "Prensa",
+      "fecha": "2026-12",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Breaks-Below-90-as-the-2027-Demand-Outlook-Darkens.html"
+    },
+    {
+      "id": 28,
+      "titulo": "El petróleo cae y las bolsas asiáticas se disparan por el alto el fuego en Irán (8-abr-2026)",
+      "editor": "Ara",
+      "tipo": "Prensa",
+      "fecha": "2026-04-08",
+      "url": "https://es.ara.cat/economia/petroleo-cae-bolsas-asiaticas-disparan-alto-fuego-iran_1_5700849.html"
+    },
+    {
+      "id": 29,
+      "titulo": "Repsol's Q2 adjusted profit more than triples on refining strength",
+      "editor": "Euronext / Reuters",
+      "tipo": "Prensa",
+      "fecha": "2026-07-23",
+      "url": "https://live.euronext.com/en/financial-news/repsols-q2-adjusted-profit-more-triples-refining-strength"
+    },
+    {
+      "id": 30,
+      "titulo": "Pesante sul mercato di Madrid Repsol (23-mar-2026: −5,77 %)",
+      "editor": "Teleborsa",
+      "tipo": "Prensa",
+      "fecha": "2026-03-23",
+      "url": "https://www.teleborsa.it/News/2026/03/23/pesante-sul-mercato-di-madrid-repsol-139_TLB-1LINER.html"
+    },
+    {
+      "id": 31,
+      "titulo": "Foro «Nueva Repsol (REP, YPF)», páginas 2075-2076 (21-nov a 10-dic-2026)",
+      "editor": "Rankia",
+      "tipo": "Foros y redes",
+      "fecha": "2026-12-10",
+      "url": "https://www.rankia.com/foros/bolsa/temas/1296357-nueva-repsol-rep-ypf"
+    },
+    {
+      "id": 32,
+      "titulo": "Seeking Alpha, flujo de artículos de REPYY (7-dic, 24-sep y 11-ago-2026)",
+      "editor": "Seeking Alpha",
+      "tipo": "Foros y redes",
+      "fecha": "2026-12-07",
+      "url": "https://seekingalpha.com/api/sa/combined/REPYY.xml"
+    }
+  ],
+  "calc": {
+    "version": 4,
+    "etiquetas": {
+      "margen_bruto": "M. tras aprov.",
+      "margen_bruto_largo": "Margen tras aprovisionamientos",
+      "dias_base": "sobre costes operativos de caja (ingresos − EBITDA), por ser una cuenta por naturaleza"
+    },
+    "recomendacion": {
+      "recomendacion": "Vender",
+      "regla": "Vender",
+      "regla_absoluta": "Comprar",
+      "regla_relativa": "Comprar",
+      "coincide": true,
+      "conviccion": "Media",
+      "conviccion_sugerida": "Media",
+      "conviccion_razones": [
+        "no llega a Alta: rentabilidad del 28,1 % (> −20 %); con la prima del mercado, 40,0 % (> −15 %); el precio pide -3,4 puntos más de crecimiento que el caso base (< 5)"
+      ],
+      "reglas_discrepan": false,
+      "relativo": {
+        "prima_implicita_pct": 4.62,
+        "wacc": 8.41,
+        "ke": 9.36,
+        "dcf": 36.84,
+        "dcf_min": 34.35,
+        "dcf_max": 39.7,
+        "valor_objetivo": 37.5,
+        "alcista": 56.26,
+        "bajista": 21.12,
+        "mercado": "S&P 500 (prima implícita de Damodaran; referencia de mercado desarrollado)",
+        "fecha": "2026-12",
+        "potencial_pct": 36.2,
+        "rentabilidad_total_pct": 40,
+        "asimetria": 4.48
+      },
+      "objetivo_mercado_txt": " · con la prima implícita del mercado: 37,50 (+36,2 %)",
+      "objetivo_mercado_corto": " · mercado 37,50",
+      "rentabilidad_mercado_corto": " · mercado +40,0 %",
+      "potencial_pct": 24.3,
+      "dividendo_pct": 3.8,
+      "rentabilidad_total_pct": 28.1,
+      "alcista_pct": 84.3,
+      "bajista_pct": -30.6,
+      "asimetria": 2.75,
+      "comprar_por_debajo": 17.43,
+      "vender_por_encima": 23.01,
+      "tabla": [
+        {
+          "concepto": "Objetivo a 12 meses (nuestro PER × nuestro BPA 2028e, ponderado 25/50/25)",
+          "valor": "19,66 EUR"
+        },
+        {
+          "concepto": "Bajista / base / alcista a 12 meses",
+          "valor": "3,9x × 2,31 = 9,01 · 5,7x × 3,24 = 18,47 · 7,6x × 4,30 = 32,68"
+        },
+        {
+          "concepto": "Rentabilidad a 12 meses: ponderada / del base (con dividendo)",
+          "valor": "-24,8 % / -29,1 %"
+        },
+        {
+          "concepto": "Regla de múltiplos aplicada",
+          "valor": "v3: base a mitad de camino hacia la mediana adelantada, sin alejarse del actual más de ×1,1; bajista mín. 5 a (adelantado) o base × 0,80; alcista techo base × 1,35 (selector de método: sin marcas: decide la v3)"
+        },
+        {
+          "concepto": "Objetivo medio de los analistas (solo contraste)",
+          "valor": "31,41 (nuestro base -41,2 %)"
+        },
+        {
+          "concepto": "Valor intrínseco (síntesis ponderada, largo plazo)",
+          "valor": "34,21 EUR"
+        },
+        {
+          "concepto": "Potencial sobre el precio actual",
+          "valor": "24,3 %"
+        },
+        {
+          "concepto": "Rentabilidad por dividendo ordinario",
+          "valor": "3,8 %"
+        },
+        {
+          "concepto": "Rentabilidad total esperada a 12 meses",
+          "valor": "28,1 %"
+        },
+        {
+          "concepto": "Escenario alcista / bajista",
+          "valor": "84,3 % / -30,6 %"
+        },
+        {
+          "concepto": "Asimetría (ganancia alcista / pérdida bajista)",
+          "valor": "2,75x"
+        },
+        {
+          "concepto": "Rentabilidad anual implícita en el precio frente al WACC y al que pide el mercado",
+          "valor": "10,7 % frente a 9,2 % y 8,4 %"
+        },
+        {
+          "concepto": "Valor objetivo con la prima implícita del mercado (4,6 %, WACC 8,4 %)",
+          "valor": "37,50 EUR"
+        },
+        {
+          "concepto": "Rentabilidad total esperada con la prima del mercado",
+          "valor": "40,0 %"
+        },
+        {
+          "concepto": "Asimetría con la prima del mercado",
+          "valor": "4,48x"
+        },
+        {
+          "concepto": "Regla absoluta (frente a su coste de capital)",
+          "valor": "Comprar"
+        },
+        {
+          "concepto": "Regla relativa (frente a lo que pide el mercado)",
+          "valor": "Comprar"
+        },
+        {
+          "concepto": "¿La calidad de la empresa sostiene el crecimiento previsto?",
+          "valor": "En parte (2,6 % anual proyectado; financiable al ROIC actual: 1,0 %)"
+        },
+        {
+          "concepto": "Señal del valor intrínseco (regla del DCF, referencia)",
+          "valor": "Comprar"
+        },
+        {
+          "concepto": "Recomendación según la regla a 12 meses (Comprar: ponderada ≥ 15 %, base ≥ 12 % y valor intrínseco ≥ precio; Vender: ponderada ≤ -10 %)",
+          "valor": "Vender"
+        },
+        {
+          "concepto": "Convicción según los criterios (no llega a Alta: rentabilidad del 28,1 % (> −20 %); con la prima del mercado, 40,0 % (> −15 %); el precio pide -3,4 puntos más de crecimiento que el caso base (< 5))",
+          "valor": "Media"
+        }
+      ],
+      "niveles": [
+        {
+          "accion": "Comprar",
+          "condicion": "Por debajo de 17,43 (ponderada a 12 meses ≥ 15 %, base ≥ 12 % y precio ≤ valor intrínseco)"
+        },
+        {
+          "accion": "Mantener",
+          "condicion": "Entre 17,43 y 23,01"
+        },
+        {
+          "accion": "Vender o reducir",
+          "condicion": "Por encima de 23,01 (ponderada a 12 meses ≤ -10 %)"
+        }
+      ],
+      "precio_txt": "",
+      "valor_objetivo_txt": "",
+      "regla_valor_intrinseco": "Comprar",
+      "objetivo_12m": {
+        "completo": true,
+        "filas": [
+          {
+            "escenario": "Bajista",
+            "metrica": "PER 2028e",
+            "beneficio_por_accion": 2.31,
+            "multiplo": 3.9,
+            "multiplo_informe": null,
+            "origen": "mínimo de 5 años",
+            "precio": 9.01,
+            "rentabilidad_pct": -63.5,
+            "justificacion": "Brent de ≈ 65 $ en 2028 (lo que costaba antes de la guerra de Irán) y margen de refino de 6-7 $ como en 2024-2025 [4]: EBITDA de ≈ 6.100 M (11 %) y BPA ajustado de 2,31 €. Las recompras se frenan."
+          },
+          {
+            "escenario": "Base",
+            "metrica": "PER 2028e",
+            "beneficio_por_accion": 3.24,
+            "multiplo": 5.7,
+            "multiplo_informe": null,
+            "origen": "PER actual (6.1x) a mitad de camino hacia abajo, hacia la mediana de 5 años (5.2x)",
+            "precio": 18.47,
+            "rentabilidad_pct": -29.1,
+            "justificacion": "Brent como la curva de futuros (≈ 73 $ en 2028) y margen de refino de ≈ 10 $, la media de 2022-2025 [1, 14]: EBITDA de ≈ 7.700 M (13 % de las ventas) y BPA ajustado de 3,24 €, un 47 % por encima del de 2025 con un 8 % menos de acciones."
+          },
+          {
+            "escenario": "Alcista",
+            "metrica": "PER 2028e",
+            "beneficio_por_accion": 4.3,
+            "multiplo": 7.6,
+            "multiplo_informe": null,
+            "origen": "techo de base × 1.35",
+            "precio": 32.68,
+            "rentabilidad_pct": 22.5,
+            "justificacion": "La escasez de refino europeo dura: margen de ≈ 14 $ y Brent de ≈ 80 $ en 2028; EBITDA de ≈ 9.500 M (15 %) y BPA ajustado de 4,30 €."
+          }
+        ],
+        "regla": {
+          "version": "v3",
+          "bajista": 3.9,
+          "base": 5.7,
+          "alcista": 7.6,
+          "bajista_origen": "mínimo de 5 años",
+          "base_origen": "PER actual (6.1x) a mitad de camino hacia abajo, hacia la mediana de 5 años (5.2x)",
+          "alcista_origen": "techo de base × 1.35"
+        },
+        "version": "v3",
+        "probabilidades": [
+          25,
+          50,
+          25
+        ],
+        "objetivo_ponderado": 19.66,
+        "objetivo_simple": 20.05,
+        "objetivo_base": 18.47,
+        "rentabilidad_ponderada_pct": -24.8,
+        "rentabilidad_simple_pct": -23.3,
+        "rentabilidad_base_pct": -29.1,
+        "asimetria": 0.28,
+        "senal": "Vender",
+        "senal_sin_confirmar": null,
+        "confianza_baja": false,
+        "comprar_por_debajo": 17.43,
+        "vender_por_encima": 23.01,
+        "consenso_objetivo": 31.41,
+        "diferencia_consenso_pct": -41.2,
+        "selector": {
+          "regla": "v3",
+          "motivo": "sin marcas: decide la v3",
+          "v3_sin_selector": {
+            "version": "v3",
+            "rentabilidad_ponderada_pct": -24.8,
+            "rentabilidad_base_pct": -29.1,
+            "senal": "Vender",
+            "objetivo_ponderado": 19.66
+          },
+          "v2": {
+            "version": "v2",
+            "rentabilidad_ponderada_pct": -27.8,
+            "rentabilidad_base_pct": -30.3,
+            "senal": "Vender",
+            "objetivo_ponderado": 18.83
+          }
+        },
+        "v2": {
+          "rentabilidad_ponderada_pct": -27.8,
+          "rentabilidad_base_pct": -30.3,
+          "senal": "Vender",
+          "multiplos": [
+            3.5,
+            5.6,
+            7.2
+          ]
+        },
+        "comparacion_txt": "Para comparar, con la regla v2 (historia al cierre, mismo precio): 3,5x / 5,6x / 7,2x, -27,8 % Vender. Decide la v3 con tope ×1,1, elegida por el selector de método (sin marcas: decide la v3; METODO-VIGENTE.md)."
+      },
+      "rentabilidad_12m_pct": -24.8,
+      "rentabilidad_12m_txt": "-24,8 % (base -29,1 %)",
+      "objetivo_12m_txt": "19,66 EUR"
+    },
+    "mercado": {
+      "precio": 27.53,
+      "acciones": 1040,
+      "capitalizacion": 28631,
+      "deuda_neta": 2038,
+      "deuda_neta_ajustada": 6224,
+      "asimilables_deuda": 4186,
+      "ajustes_puente": 2514,
+      "valor_empresa": 33183,
+      "fecha_puente": "2026-09-30"
+    },
+    "clave": {
+      "capitalizacion": 28631,
+      "valor_empresa": 33183,
+      "deuda_neta": 2038,
+      "ev_ventas_ltm": 0.49,
+      "ev_ebitda_ltm": 2.8,
+      "ev_ebitda_ntm": null,
+      "ev_ebit_ltm": 3.6,
+      "per_ltm": 5.4,
+      "per_ntm": 5.4,
+      "fcf_yield_pct": 16.5,
+      "dividendo_pct": 3.8,
+      "dn_ebitda": 0.2,
+      "roic_pct": 6,
+      "margen_ebitda_pct": 17.5,
+      "deuda_neta_ajustada": 6224,
+      "dn_ebitda_ajustada": 0.5,
+      "crecimiento_tcac_pct": 10.5,
+      "ingresos_ntm": null,
+      "ebitda_ntm": null,
+      "bpa_ntm": 5.11,
+      "ebitda_ltm": 11817,
+      "ingresos_ltm": 67708,
+      "ev_rab": null
+    },
+    "cuenta": [
+      {
+        "periodo": "2020",
+        "ingresos": 33282,
+        "crecimiento_pct": null,
+        "beneficio_bruto": 7823,
+        "margen_bruto_pct": 23.5,
+        "ebitda": 1812,
+        "margen_ebitda_pct": 5.4,
+        "ebit": -395,
+        "margen_ebit_pct": -1.2,
+        "beneficio_neto": -3289,
+        "margen_neto_pct": -9.9,
+        "bpa": -2.13,
+        "dpa": null,
+        "dpa_extraordinario": null,
+        "tasa_impositiva_pct": null,
+        "payout_pct": null
+      },
+      {
+        "periodo": "2021",
+        "ingresos": 49745,
+        "crecimiento_pct": 49.5,
+        "beneficio_bruto": 13056,
+        "margen_bruto_pct": 26.2,
+        "ebitda": 6424,
+        "margen_ebitda_pct": 12.9,
+        "ebit": 4420,
+        "margen_ebit_pct": 8.9,
+        "beneficio_neto": 2499,
+        "margen_neto_pct": 5,
+        "bpa": 1.64,
+        "dpa": null,
+        "dpa_extraordinario": null,
+        "tasa_impositiva_pct": 41.6,
+        "payout_pct": null
+      },
+      {
+        "periodo": "2022",
+        "ingresos": 75153,
+        "crecimiento_pct": 51.1,
+        "beneficio_bruto": 19570,
+        "margen_bruto_pct": 26,
+        "ebitda": 10872,
+        "margen_ebitda_pct": 14.5,
+        "ebit": 8533,
+        "margen_ebit_pct": 11.4,
+        "beneficio_neto": 4251,
+        "margen_neto_pct": 5.7,
+        "bpa": 2.96,
+        "dpa": null,
+        "dpa_extraordinario": null,
+        "tasa_impositiva_pct": 39.5,
+        "payout_pct": null
+      },
+      {
+        "periodo": "2023",
+        "ingresos": 58948,
+        "crecimiento_pct": -21.6,
+        "beneficio_bruto": 15808,
+        "margen_bruto_pct": 26.8,
+        "ebitda": 7040,
+        "margen_ebitda_pct": 11.9,
+        "ebit": 4604,
+        "margen_ebit_pct": 7.8,
+        "beneficio_neto": 3168,
+        "margen_neto_pct": 5.4,
+        "bpa": 2.46,
+        "dpa": null,
+        "dpa_extraordinario": null,
+        "tasa_impositiva_pct": 24.8,
+        "payout_pct": null
+      },
+      {
+        "periodo": "2024",
+        "ingresos": 57122,
+        "crecimiento_pct": -3.1,
+        "beneficio_bruto": 14663,
+        "margen_bruto_pct": 25.7,
+        "ebitda": 5823,
+        "margen_ebitda_pct": 10.2,
+        "ebit": 2891,
+        "margen_ebit_pct": 5.1,
+        "beneficio_neto": 1756,
+        "margen_neto_pct": 3.1,
+        "bpa": 1.43,
+        "dpa": null,
+        "dpa_extraordinario": null,
+        "tasa_impositiva_pct": 25.9,
+        "payout_pct": null
+      },
+      {
+        "periodo": "2025",
+        "ingresos": 54861,
+        "crecimiento_pct": -4,
+        "beneficio_bruto": 13630,
+        "margen_bruto_pct": 24.8,
+        "ebitda": 5147,
+        "margen_ebitda_pct": 9.4,
+        "ebit": 2708,
+        "margen_ebit_pct": 4.9,
+        "beneficio_neto": 1899,
+        "margen_neto_pct": 3.5,
+        "bpa": 1.62,
+        "dpa": 0.975,
+        "dpa_extraordinario": 0,
+        "tasa_impositiva_pct": 25.5,
+        "payout_pct": 60
+      }
+    ],
+    "tcac": {
+      "periodo": "2020-2025",
+      "ingresos_pct": 10.5,
+      "ebitda_pct": 23.2,
+      "bpa_pct": null
+    },
+    "cuenta_y_prevision": [
+      {
+        "periodo": "2020",
+        "ingresos": 33282,
+        "ebitda": 1812
+      },
+      {
+        "periodo": "2021",
+        "ingresos": 49745,
+        "ebitda": 6424
+      },
+      {
+        "periodo": "2022",
+        "ingresos": 75153,
+        "ebitda": 10872
+      },
+      {
+        "periodo": "2023",
+        "ingresos": 58948,
+        "ebitda": 7040
+      },
+      {
+        "periodo": "2024",
+        "ingresos": 57122,
+        "ebitda": 5823
+      },
+      {
+        "periodo": "2025",
+        "ingresos": 54861,
+        "ebitda": 5147
+      },
+      {
+        "periodo": "2026e",
+        "ingresos": 72417,
+        "ebitda": 13397
+      },
+      {
+        "periodo": "2027e",
+        "ingresos": 63727,
+        "ebitda": 9559
+      },
+      {
+        "periodo": "2028e",
+        "ingresos": 59266,
+        "ebitda": 7705
+      },
+      {
+        "periodo": "2029e",
+        "ingresos": 60155,
+        "ebitda": 7700
+      },
+      {
+        "periodo": "2030e",
+        "ingresos": 61057,
+        "ebitda": 7693
+      },
+      {
+        "periodo": "2031e",
+        "ingresos": 61973,
+        "ebitda": 7747
+      },
+      {
+        "periodo": "2032e",
+        "ingresos": 62902,
+        "ebitda": 7863
+      },
+      {
+        "periodo": "2033e",
+        "ingresos": 63846,
+        "ebitda": 7981
+      }
+    ],
+    "segmentos_ultimo": [
+      {
+        "nombre": "Exploración y producción",
+        "ingresos": 4111,
+        "peso_pct": 7.5,
+        "crecimiento_pct": -18.9,
+        "margen_pct": 39.6,
+        "tipo_margen": "EBIT"
+      },
+      {
+        "nombre": "Industrial",
+        "ingresos": 41781,
+        "peso_pct": 76.2,
+        "crecimiento_pct": -5.4,
+        "margen_pct": 3.1,
+        "tipo_margen": "EBIT"
+      },
+      {
+        "nombre": "Cliente",
+        "ingresos": 26824,
+        "peso_pct": 48.9,
+        "crecimiento_pct": 5.8,
+        "margen_pct": 3.7,
+        "tipo_margen": "EBIT"
+      },
+      {
+        "nombre": "Generación baja en carbono",
+        "ingresos": 1011,
+        "peso_pct": 1.8,
+        "crecimiento_pct": 66.8,
+        "margen_pct": 11.3,
+        "tipo_margen": "EBIT"
+      },
+      {
+        "nombre": "Corporación y eliminaciones",
+        "ingresos": -18866,
+        "peso_pct": -34.4,
+        "crecimiento_pct": 4.6,
+        "margen_pct": 1.6,
+        "tipo_margen": "EBIT"
+      }
+    ],
+    "segmentos_tabla": {
+      "periodos": [
+        "",
+        "",
+        "",
+        "2024",
+        "2025"
+      ],
+      "filas": [
+        {
+          "nombre": "Exploración y producción",
+          "v0": null,
+          "v1": null,
+          "v2": null,
+          "v3": 5069,
+          "v4": 4111
+        },
+        {
+          "nombre": "Industrial",
+          "v0": null,
+          "v1": null,
+          "v2": null,
+          "v3": 44146,
+          "v4": 41781
+        },
+        {
+          "nombre": "Cliente",
+          "v0": null,
+          "v1": null,
+          "v2": null,
+          "v3": 25343,
+          "v4": 26824
+        },
+        {
+          "nombre": "Generación baja en carbono",
+          "v0": null,
+          "v1": null,
+          "v2": null,
+          "v3": 606,
+          "v4": 1011
+        },
+        {
+          "nombre": "Corporación y eliminaciones",
+          "v0": null,
+          "v1": null,
+          "v2": null,
+          "v3": -18042,
+          "v4": -18866
+        }
+      ]
+    },
+    "segmentos_periodo": "2025",
+    "balance": [
+      {
+        "periodo": "2020",
+        "activo_total": 49302,
+        "intangibles": 3353,
+        "circulante": 1536,
+        "circulante_ventas_pct": 4.6,
+        "caja": 5905,
+        "deuda_financiera": 16003,
+        "arrendamientos": null,
+        "deuda_neta": 10098,
+        "patrimonio": 20295,
+        "minoritarios": 244,
+        "dn_ebitda": 5.57,
+        "dn_patrimonio_pct": 49,
+        "dso": 44,
+        "dio": 39,
+        "dpo": 68,
+        "ciclo_caja": 15,
+        "cobertura_intereses": -2.8,
+        "capital_invertido": 30637,
+        "fondo_comercio": null,
+        "liquidez_corriente": 1.29
+      },
+      {
+        "periodo": "2021",
+        "activo_total": 56254,
+        "intangibles": 3497,
+        "circulante": 2242,
+        "circulante_ventas_pct": 4.5,
+        "caja": 8046,
+        "deuda_financiera": 14796,
+        "arrendamientos": null,
+        "deuda_neta": 6750,
+        "patrimonio": 22414,
+        "minoritarios": 380,
+        "dn_ebitda": 1.05,
+        "dn_patrimonio_pct": 30,
+        "dso": 60,
+        "dio": 44,
+        "dpo": 95,
+        "ciclo_caja": 9,
+        "cobertura_intereses": null,
+        "capital_invertido": 29544,
+        "fondo_comercio": null,
+        "liquidez_corriente": 1.3
+      },
+      {
+        "periodo": "2022",
+        "activo_total": 59964,
+        "intangibles": 1976,
+        "circulante": 4527,
+        "circulante_ventas_pct": 6,
+        "caja": 9570,
+        "deuda_financiera": 13676,
+        "arrendamientos": null,
+        "deuda_neta": 4106,
+        "patrimonio": 25294,
+        "minoritarios": 679,
+        "dn_ebitda": 0.38,
+        "dn_patrimonio_pct": 16,
+        "dso": 44,
+        "dio": 41,
+        "dpo": 67,
+        "ciclo_caja": 18,
+        "cobertura_intereses": 35.9,
+        "capital_invertido": 30079,
+        "fondo_comercio": null,
+        "liquidez_corriente": 1.55
+      },
+      {
+        "periodo": "2023",
+        "activo_total": 61633,
+        "intangibles": 2477,
+        "circulante": 4247,
+        "circulante_ventas_pct": 7.2,
+        "caja": 8620,
+        "deuda_financiera": 11664,
+        "arrendamientos": null,
+        "deuda_neta": 3044,
+        "patrimonio": 26197,
+        "minoritarios": 2873,
+        "dn_ebitda": 0.43,
+        "dn_patrimonio_pct": 10,
+        "dso": 49,
+        "dio": 47,
+        "dpo": 73,
+        "ciclo_caja": 23,
+        "cobertura_intereses": 16.5,
+        "capital_invertido": 32114,
+        "fondo_comercio": null,
+        "liquidez_corriente": 1.54
+      },
+      {
+        "periodo": "2024",
+        "activo_total": 63186,
+        "intangibles": 3125,
+        "circulante": 2355,
+        "circulante_ventas_pct": 4.1,
+        "caja": 6869,
+        "deuda_financiera": 12378,
+        "arrendamientos": null,
+        "deuda_neta": 5509,
+        "patrimonio": 26489,
+        "minoritarios": 2610,
+        "dn_ebitda": 0.95,
+        "dn_patrimonio_pct": 19,
+        "dso": 47,
+        "dio": 44,
+        "dpo": 80,
+        "ciclo_caja": 11,
+        "cobertura_intereses": 9.5,
+        "capital_invertido": 34608,
+        "fondo_comercio": null,
+        "liquidez_corriente": 1.36
+      },
+      {
+        "periodo": "2025",
+        "activo_total": 59428,
+        "intangibles": 2920,
+        "circulante": 1813,
+        "circulante_ventas_pct": 3.3,
+        "caja": 7979,
+        "deuda_financiera": 13428,
+        "arrendamientos": null,
+        "deuda_neta": 5449,
+        "patrimonio": 25140,
+        "minoritarios": 2478,
+        "dn_ebitda": 1.06,
+        "dn_patrimonio_pct": 20,
+        "dso": 44,
+        "dio": 40,
+        "dpo": 75,
+        "ciclo_caja": 9,
+        "cobertura_intereses": 9.3,
+        "capital_invertido": 33067,
+        "fondo_comercio": null,
+        "liquidez_corriente": 1.54
+      }
+    ],
+    "perimetro_nota": null,
+    "flujos": [
+      {
+        "periodo": "2020",
+        "flujo_operativo": 2738,
+        "capex": 1886,
+        "pagos_arrendamientos": null,
+        "fcf": 435,
+        "beneficio_neto": -3289,
+        "conversion_pct": -13,
+        "capex_ventas_pct": 5.7,
+        "capex_amortizacion": 0.85,
+        "adquisiciones": null,
+        "desinversiones": null,
+        "dividendos": 339,
+        "recompras": null,
+        "emision_acciones": 0,
+        "retorno_accionista": 339,
+        "payout_caja_pct": -10,
+        "acciones": 1572,
+        "fcf_por_accion": 0.28
+      },
+      {
+        "periodo": "2021",
+        "flujo_operativo": 4677,
+        "capex": 1902,
+        "pagos_arrendamientos": null,
+        "fcf": 2419,
+        "beneficio_neto": 2499,
+        "conversion_pct": 97,
+        "capex_ventas_pct": 3.8,
+        "capex_amortizacion": 0.95,
+        "adquisiciones": null,
+        "desinversiones": null,
+        "dividendos": 916,
+        "recompras": null,
+        "emision_acciones": 0,
+        "retorno_accionista": 916,
+        "payout_caja_pct": 37,
+        "acciones": 1491,
+        "fcf_por_accion": 1.62
+      },
+      {
+        "periodo": "2022",
+        "flujo_operativo": 7832,
+        "capex": 3535,
+        "pagos_arrendamientos": null,
+        "fcf": 3932,
+        "beneficio_neto": 4251,
+        "conversion_pct": 92,
+        "capex_ventas_pct": 4.7,
+        "capex_amortizacion": 1.51,
+        "adquisiciones": null,
+        "desinversiones": null,
+        "dividendos": 1010,
+        "recompras": null,
+        "emision_acciones": 0,
+        "retorno_accionista": 1010,
+        "payout_caja_pct": 24,
+        "acciones": 1414,
+        "fcf_por_accion": 2.78
+      },
+      {
+        "periodo": "2023",
+        "flujo_operativo": 6511,
+        "capex": 4289,
+        "pagos_arrendamientos": null,
+        "fcf": 1889,
+        "beneficio_neto": 3168,
+        "conversion_pct": 60,
+        "capex_ventas_pct": 7.3,
+        "capex_amortizacion": 1.76,
+        "adquisiciones": null,
+        "desinversiones": null,
+        "dividendos": 1023,
+        "recompras": null,
+        "emision_acciones": 0,
+        "retorno_accionista": 1023,
+        "payout_caja_pct": 32,
+        "acciones": 1264,
+        "fcf_por_accion": 1.49
+      },
+      {
+        "periodo": "2024",
+        "flujo_operativo": 4965,
+        "capex": 5106,
+        "pagos_arrendamientos": null,
+        "fcf": -542,
+        "beneficio_neto": 1756,
+        "conversion_pct": -31,
+        "capex_ventas_pct": 8.9,
+        "capex_amortizacion": 1.74,
+        "adquisiciones": null,
+        "desinversiones": null,
+        "dividendos": 1494,
+        "recompras": 1135,
+        "emision_acciones": 0,
+        "retorno_accionista": 2629,
+        "payout_caja_pct": 150,
+        "acciones": 1183,
+        "fcf_por_accion": -0.46
+      },
+      {
+        "periodo": "2025",
+        "flujo_operativo": 5365,
+        "capex": 3746,
+        "pagos_arrendamientos": null,
+        "fcf": 1212,
+        "beneficio_neto": 1899,
+        "conversion_pct": 64,
+        "capex_ventas_pct": 6.8,
+        "capex_amortizacion": 1.54,
+        "adquisiciones": null,
+        "desinversiones": null,
+        "dividendos": 1388,
+        "recompras": 727,
+        "emision_acciones": 0,
+        "retorno_accionista": 2115,
+        "payout_caja_pct": 111,
+        "acciones": 1132,
+        "fcf_por_accion": 1.07
+      }
+    ],
+    "flujos_acumulado": {
+      "periodo": "2020-2025",
+      "fcf": 9345,
+      "adquisiciones": 0,
+      "dividendos": 6170,
+      "recompras": 1862,
+      "conversion_pct": 91
+    },
+    "rentabilidad": [
+      {
+        "periodo": "2020",
+        "nopat": -296,
+        "capital_invertido": 30637,
+        "roic_pct": -1,
+        "roic_sin_fc_pct": null,
+        "fondo_comercio_pct_capital": null,
+        "roic_operativo_pct": null,
+        "capital_operativo": null,
+        "base_roic_operativo": null,
+        "roic_nota": null,
+        "roe_pct": -16.2,
+        "roa_pct": -6.7,
+        "margen_neto_pct": -9.9,
+        "rotacion": 0.68,
+        "apalancamiento": 2.43
+      },
+      {
+        "periodo": "2021",
+        "nopat": 2652,
+        "capital_invertido": 30091,
+        "roic_pct": 8.8,
+        "roic_sin_fc_pct": null,
+        "fondo_comercio_pct_capital": null,
+        "roic_operativo_pct": null,
+        "capital_operativo": null,
+        "base_roic_operativo": null,
+        "roic_nota": null,
+        "roe_pct": 11.7,
+        "roa_pct": 4.7,
+        "margen_neto_pct": 5,
+        "rotacion": 0.94,
+        "apalancamiento": 2.47
+      },
+      {
+        "periodo": "2022",
+        "nopat": 5164,
+        "capital_invertido": 29812,
+        "roic_pct": 17.3,
+        "roic_sin_fc_pct": null,
+        "fondo_comercio_pct_capital": null,
+        "roic_operativo_pct": null,
+        "capital_operativo": null,
+        "base_roic_operativo": null,
+        "roic_nota": null,
+        "roe_pct": 17.8,
+        "roa_pct": 7.3,
+        "margen_neto_pct": 5.7,
+        "rotacion": 1.29,
+        "apalancamiento": 2.44
+      },
+      {
+        "periodo": "2023",
+        "nopat": 3464,
+        "capital_invertido": 31097,
+        "roic_pct": 11.1,
+        "roic_sin_fc_pct": null,
+        "fondo_comercio_pct_capital": null,
+        "roic_operativo_pct": null,
+        "capital_operativo": null,
+        "base_roic_operativo": null,
+        "roic_nota": null,
+        "roe_pct": 12.3,
+        "roa_pct": 5.2,
+        "margen_neto_pct": 5.4,
+        "rotacion": 0.97,
+        "apalancamiento": 2.36
+      },
+      {
+        "periodo": "2024",
+        "nopat": 2143,
+        "capital_invertido": 33361,
+        "roic_pct": 6.4,
+        "roic_sin_fc_pct": null,
+        "fondo_comercio_pct_capital": null,
+        "roic_operativo_pct": null,
+        "capital_operativo": null,
+        "base_roic_operativo": null,
+        "roic_nota": null,
+        "roe_pct": 6.7,
+        "roa_pct": 2.8,
+        "margen_neto_pct": 3.1,
+        "rotacion": 0.92,
+        "apalancamiento": 2.37
+      },
+      {
+        "periodo": "2025",
+        "nopat": 2019,
+        "capital_invertido": 33838,
+        "roic_pct": 6,
+        "roic_sin_fc_pct": null,
+        "fondo_comercio_pct_capital": null,
+        "roic_operativo_pct": null,
+        "capital_operativo": null,
+        "base_roic_operativo": null,
+        "roic_nota": null,
+        "roe_pct": 7.4,
+        "roa_pct": 3.1,
+        "margen_neto_pct": 3.5,
+        "rotacion": 0.89,
+        "apalancamiento": 2.37
+      }
+    ],
+    "roic_incremental_pct": 72.3,
+    "roic_frente_wacc": [
+      {
+        "periodo": "2020",
+        "roic_pct": -1,
+        "roic_sin_fc_pct": null,
+        "roic_operativo_pct": null,
+        "roe_pct": -16.2,
+        "wacc_pct": 9.2
+      },
+      {
+        "periodo": "2021",
+        "roic_pct": 8.8,
+        "roic_sin_fc_pct": null,
+        "roic_operativo_pct": null,
+        "roe_pct": 11.7,
+        "wacc_pct": 9.2
+      },
+      {
+        "periodo": "2022",
+        "roic_pct": 17.3,
+        "roic_sin_fc_pct": null,
+        "roic_operativo_pct": null,
+        "roe_pct": 17.8,
+        "wacc_pct": 9.2
+      },
+      {
+        "periodo": "2023",
+        "roic_pct": 11.1,
+        "roic_sin_fc_pct": null,
+        "roic_operativo_pct": null,
+        "roe_pct": 12.3,
+        "wacc_pct": 9.2
+      },
+      {
+        "periodo": "2024",
+        "roic_pct": 6.4,
+        "roic_sin_fc_pct": null,
+        "roic_operativo_pct": null,
+        "roe_pct": 6.7,
+        "wacc_pct": 9.2
+      },
+      {
+        "periodo": "2025",
+        "roic_pct": 6,
+        "roic_sin_fc_pct": null,
+        "roic_operativo_pct": null,
+        "roe_pct": 7.4,
+        "wacc_pct": 9.2
+      }
+    ],
+    "compras": null,
+    "calidad": {
+      "periodo": "2025",
+      "altman_z": 1.76,
+      "altman_zona": "Zona de riesgo",
+      "piotroski_f": 7,
+      "piotroski_detalle": [
+        {
+          "criterio": "Beneficio neto positivo",
+          "resultado": "Sí"
+        },
+        {
+          "criterio": "Flujo operativo positivo",
+          "resultado": "Sí"
+        },
+        {
+          "criterio": "ROA mejora",
+          "resultado": "Sí"
+        },
+        {
+          "criterio": "Flujo operativo > beneficio neto",
+          "resultado": "Sí"
+        },
+        {
+          "criterio": "Baja el endeudamiento (deuda / activo)",
+          "resultado": "No"
+        },
+        {
+          "criterio": "Mejora la liquidez corriente",
+          "resultado": "Sí"
+        },
+        {
+          "criterio": "No emite acciones",
+          "resultado": "Sí"
+        },
+        {
+          "criterio": "Mejora el margen bruto",
+          "resultado": "No"
+        },
+        {
+          "criterio": "Mejora la rotación del activo",
+          "resultado": "Sí"
+        }
+      ],
+      "beneish_m": -2.86,
+      "beneish_fiable": true,
+      "beneish_variables": [
+        {
+          "variable": "DSRI",
+          "valor": 0.93
+        },
+        {
+          "variable": "GMI",
+          "valor": 1
+        },
+        {
+          "variable": "AQI",
+          "valor": 0.95
+        },
+        {
+          "variable": "SGI",
+          "valor": 0.96
+        },
+        {
+          "variable": "DEPI",
+          "valor": 1.09
+        },
+        {
+          "variable": "SGAI",
+          "valor": 1
+        },
+        {
+          "variable": "LVGI",
+          "valor": 0.99
+        },
+        {
+          "variable": "TATA",
+          "valor": -0.06
+        }
+      ],
+      "tabla": [
+        {
+          "indicador": "Altman Z",
+          "valor": "1,76",
+          "lectura": "Zona de riesgo (> 2,99 seguro; < 1,81 riesgo). No aplica a bancos ni aseguradoras, y subestima la solvencia de empresas con grandes anticipos de clientes o prefinanciación pública (contratistas, construcción), que inflan el pasivo."
+        },
+        {
+          "indicador": "Piotroski F",
+          "valor": "7 / 9",
+          "lectura": "Fortaleza financiera alta (7-9)."
+        },
+        {
+          "indicador": "Beneish M",
+          "valor": "-2,86",
+          "lectura": "Por debajo de −1,78: sin señal de manipulación. Aproximado: con cuenta por naturaleza, los índices de margen bruto y de gastos generales se fijan en 1."
+        },
+        {
+          "indicador": "Flujo operativo / beneficio neto (acumulado)",
+          "valor": "3,12x",
+          "lectura": "El beneficio se cobra."
+        },
+        {
+          "indicador": "Calidad ampliada: pruebas que pasa",
+          "valor": "6 / 10",
+          "lectura": "Diez pruebas más (estabilidad del ROIC, caja, devengos, deuda, intereses, margen, dilución, Piotroski, Altman y ventas). Son informativas: en el backtest de 2012-2025 ninguna mejoró la rentabilidad de las compras con la calidad que ya exigimos; en el universo entero, pasar varias reduce algo las caídas fuertes. No cambian la señal ni el nivel."
+        },
+        {
+          "indicador": "P1. ROIC estable: nunca por debajo del WACC en los últimos 5 años",
+          "valor": "ROIC mínimo 6,0 % frente a WACC 9,2 %",
+          "lectura": "No pasa (informativo)."
+        },
+        {
+          "indicador": "P2. Conversión en caja: flujo libre de 3 años ≥ 0,8 × beneficio",
+          "valor": "0,54x",
+          "lectura": "No pasa (informativo)."
+        },
+        {
+          "indicador": "P3. Devengos: beneficio − flujo operativo ≤ 5 % del activo",
+          "valor": "-5,8 % del activo",
+          "lectura": "Pasa."
+        },
+        {
+          "indicador": "P4. Deuda neta / EBITDA ≤ 3",
+          "valor": "1,1x",
+          "lectura": "Pasa."
+        },
+        {
+          "indicador": "P5. Cobertura de intereses: EBIT ≥ 5 × gasto financiero",
+          "valor": "9,3x",
+          "lectura": "Pasa."
+        },
+        {
+          "indicador": "P6. Margen EBIT estable: rango de 5 años ≤ 10 puntos",
+          "valor": "rango 4,4 puntos",
+          "lectura": "Pasa."
+        },
+        {
+          "indicador": "P7. Sin dilución: acciones diluidas ≤ +2 % anual en 3 años",
+          "valor": "-7,1 % anual",
+          "lectura": "Pasa."
+        },
+        {
+          "indicador": "P8. Piotroski F ≥ 6",
+          "valor": "7 / 9",
+          "lectura": "Pasa."
+        },
+        {
+          "indicador": "P9. Altman Z > 1,81 (fuera de la zona de riesgo)",
+          "valor": "1,76",
+          "lectura": "No pasa (informativo)."
+        },
+        {
+          "indicador": "P10. Ventas que no encogen en 3 años",
+          "valor": "-27,0 % en 3 años",
+          "lectura": "No pasa (informativo)."
+        }
+      ],
+      "ampliada": {
+        "pruebas": [
+          {
+            "clave": "P1",
+            "prueba": "ROIC estable: nunca por debajo del WACC en los últimos 5 años",
+            "resultado": "No",
+            "valor": "ROIC mínimo 6,0 % frente a WACC 9,2 %"
+          },
+          {
+            "clave": "P2",
+            "prueba": "Conversión en caja: flujo libre de 3 años ≥ 0,8 × beneficio",
+            "resultado": "No",
+            "valor": "0,54x"
+          },
+          {
+            "clave": "P3",
+            "prueba": "Devengos: beneficio − flujo operativo ≤ 5 % del activo",
+            "resultado": "Sí",
+            "valor": "-5,8 % del activo"
+          },
+          {
+            "clave": "P4",
+            "prueba": "Deuda neta / EBITDA ≤ 3",
+            "resultado": "Sí",
+            "valor": "1,1x"
+          },
+          {
+            "clave": "P5",
+            "prueba": "Cobertura de intereses: EBIT ≥ 5 × gasto financiero",
+            "resultado": "Sí",
+            "valor": "9,3x"
+          },
+          {
+            "clave": "P6",
+            "prueba": "Margen EBIT estable: rango de 5 años ≤ 10 puntos",
+            "resultado": "Sí",
+            "valor": "rango 4,4 puntos"
+          },
+          {
+            "clave": "P7",
+            "prueba": "Sin dilución: acciones diluidas ≤ +2 % anual en 3 años",
+            "resultado": "Sí",
+            "valor": "-7,1 % anual"
+          },
+          {
+            "clave": "P8",
+            "prueba": "Piotroski F ≥ 6",
+            "resultado": "Sí",
+            "valor": "7 / 9"
+          },
+          {
+            "clave": "P9",
+            "prueba": "Altman Z > 1,81 (fuera de la zona de riesgo)",
+            "resultado": "No",
+            "valor": "1,76"
+          },
+          {
+            "clave": "P10",
+            "prueba": "Ventas que no encogen en 3 años",
+            "resultado": "No",
+            "valor": "-27,0 % en 3 años"
+          }
+        ],
+        "pasa": 6,
+        "con_dato": 10,
+        "fallan": [
+          "P1",
+          "P2",
+          "P9",
+          "P10"
+        ],
+        "texto": "6 de 10 (falla P1 roic estable; P2 conversión en caja; P9 altman z > 1,81 (fuera de la zona de riesgo); P10 ventas que no encogen en 3 años)"
+      }
+    },
+    "dcf": {
+      "proyeccion": [
+        {
+          "periodo": "2026e",
+          "ingresos": 72417,
+          "crecimiento_pct": 32,
+          "ebitda": 13397,
+          "margen_ebitda_pct": 18.5,
+          "amortizacion": 2535,
+          "ebit": 10862,
+          "impuestos": 3585,
+          "capex": 3548,
+          "variacion_circulante": 1808,
+          "fcff": 4456,
+          "fraccion": 0.05,
+          "factor": 0.998,
+          "vp": 243
+        },
+        {
+          "periodo": "2027e",
+          "ingresos": 63727,
+          "crecimiento_pct": -12,
+          "ebitda": 9559,
+          "margen_ebitda_pct": 15,
+          "amortizacion": 2549,
+          "ebit": 7010,
+          "impuestos": 2243,
+          "capex": 3824,
+          "variacion_circulante": -1072,
+          "fcff": 4564,
+          "fraccion": 1,
+          "factor": 0.953,
+          "vp": 4345
+        },
+        {
+          "periodo": "2028e",
+          "ingresos": 59266,
+          "crecimiento_pct": -7,
+          "ebitda": 7705,
+          "margen_ebitda_pct": 13,
+          "amortizacion": 2608,
+          "ebit": 5097,
+          "impuestos": 1631,
+          "capex": 3556,
+          "variacion_circulante": -475,
+          "fcff": 2992,
+          "fraccion": 1,
+          "factor": 0.873,
+          "vp": 2611
+        },
+        {
+          "periodo": "2029e",
+          "ingresos": 60155,
+          "crecimiento_pct": 1.5,
+          "ebitda": 7700,
+          "margen_ebitda_pct": 12.8,
+          "amortizacion": 2707,
+          "ebit": 4993,
+          "impuestos": 1598,
+          "capex": 3369,
+          "variacion_circulante": 31,
+          "fcff": 2702,
+          "fraccion": 1,
+          "factor": 0.799,
+          "vp": 2159
+        },
+        {
+          "periodo": "2030e",
+          "ingresos": 61057,
+          "crecimiento_pct": 1.5,
+          "ebitda": 7693,
+          "margen_ebitda_pct": 12.6,
+          "amortizacion": 2809,
+          "ebit": 4885,
+          "impuestos": 1563,
+          "capex": 3236,
+          "variacion_circulante": 32,
+          "fcff": 2863,
+          "fraccion": 1,
+          "factor": 0.732,
+          "vp": 2095
+        },
+        {
+          "periodo": "2031e",
+          "ingresos": 61973,
+          "crecimiento_pct": 1.5,
+          "ebitda": 7747,
+          "margen_ebitda_pct": 12.5,
+          "amortizacion": 2851,
+          "ebit": 4896,
+          "impuestos": 1567,
+          "capex": 3099,
+          "variacion_circulante": 32,
+          "fcff": 3049,
+          "fraccion": 1,
+          "factor": 0.671,
+          "vp": 2045
+        },
+        {
+          "periodo": "2032e",
+          "ingresos": 62902,
+          "crecimiento_pct": 1.5,
+          "ebitda": 7863,
+          "margen_ebitda_pct": 12.5,
+          "amortizacion": 2894,
+          "ebit": 4969,
+          "impuestos": 1590,
+          "capex": 3082,
+          "variacion_circulante": 33,
+          "fcff": 3158,
+          "fraccion": 1,
+          "factor": 0.615,
+          "vp": 1941
+        },
+        {
+          "periodo": "2033e",
+          "ingresos": 63846,
+          "crecimiento_pct": 1.5,
+          "ebitda": 7981,
+          "margen_ebitda_pct": 12.5,
+          "amortizacion": 2937,
+          "ebit": 5044,
+          "impuestos": 1614,
+          "capex": 3065,
+          "variacion_circulante": 33,
+          "fcff": 3269,
+          "fraccion": 1,
+          "factor": 0.563,
+          "vp": 1840
+        }
+      ],
+      "etapa2": null,
+      "suma_vp": 17279,
+      "valor_terminal": 40493,
+      "vp_terminal": 21827,
+      "valor_empresa": 39106,
+      "peso_terminal_pct": 56,
+      "valor_acciones": 34554,
+      "valor_accion": 33.22,
+      "vt_gordon": 40493,
+      "vt_multiplo": 31923,
+      "multiplo_implicito": 5.1,
+      "g_implicito_pct": -0.99,
+      "metodo_terminal": "gordon",
+      "terminal_tabla": [
+        {
+          "concepto": "Método principal",
+          "valor": "Crecimiento a perpetuidad"
+        },
+        {
+          "concepto": "Crecimiento a perpetuidad",
+          "valor": "1,0 %"
+        },
+        {
+          "concepto": "Múltiplo EV/EBITDA de salida",
+          "valor": "4,0x"
+        },
+        {
+          "concepto": "Valor terminal (Gordon)",
+          "valor": "40.493"
+        },
+        {
+          "concepto": "Valor terminal (múltiplo)",
+          "valor": "31.923"
+        },
+        {
+          "concepto": "Múltiplo de salida implícito en Gordon",
+          "valor": "5,1x"
+        },
+        {
+          "concepto": "Crecimiento implícito en el múltiplo",
+          "valor": "-0,99 %"
+        },
+        {
+          "concepto": "Peso del valor terminal en el valor empresa",
+          "valor": "56 %"
+        }
+      ],
+      "puente": [
+        {
+          "concepto": "Valor actual de los flujos proyectados",
+          "valor": "17.279"
+        },
+        {
+          "concepto": "Valor actual del valor terminal",
+          "valor": "21.827"
+        },
+        {
+          "concepto": "Valor empresa",
+          "valor": "39.106"
+        },
+        {
+          "concepto": "− Deuda financiera neta (con arrendamientos)",
+          "valor": "-2.038"
+        },
+        {
+          "concepto": "− Minoritarios, pensiones y otros; + asociadas",
+          "valor": "-2.514"
+        },
+        {
+          "concepto": "Valor de los fondos propios",
+          "valor": "34.554"
+        },
+        {
+          "concepto": "Acciones diluidas (millones)",
+          "valor": "1.040,0"
+        },
+        {
+          "concepto": "Valor por acción",
+          "valor": "33,22"
+        }
+      ],
+      "composicion": [
+        {
+          "parte": "Flujos proyectados",
+          "valor": 17279
+        },
+        {
+          "parte": "Valor terminal",
+          "valor": 21827
+        }
+      ],
+      "wacc": 9.15,
+      "ke": 10.24,
+      "kd_despues": 3,
+      "wacc_tabla": [
+        {
+          "concepto": "Tasa libre de riesgo",
+          "valor": "3,24 %"
+        },
+        {
+          "concepto": "Beta",
+          "valor": "1,00"
+        },
+        {
+          "concepto": "Prima de riesgo de mercado",
+          "valor": "5,50 %"
+        },
+        {
+          "concepto": "Prima adicional (país, tamaño, específica)",
+          "valor": "1,50 %"
+        },
+        {
+          "concepto": "Coste de los fondos propios",
+          "valor": "10,24 %"
+        },
+        {
+          "concepto": "Coste de la deuda antes de impuestos",
+          "valor": "4,00 %"
+        },
+        {
+          "concepto": "Tipo impositivo",
+          "valor": "25,00 %"
+        },
+        {
+          "concepto": "Coste de la deuda después de impuestos",
+          "valor": "3,00 %"
+        },
+        {
+          "concepto": "Peso de la deuda (D / (D + E))",
+          "valor": "15,00 %"
+        },
+        {
+          "concepto": "WACC",
+          "valor": "9,15 %"
+        },
+        {
+          "concepto": "Prima de riesgo implícita del mercado (regla relativa)",
+          "valor": "4,62 %"
+        },
+        {
+          "concepto": "WACC con la prima implícita del mercado",
+          "valor": "8,41 %"
+        }
+      ],
+      "potencial_pct": 20.7,
+      "sensibilidad": {
+        "eje_columnas": "Crecimiento a perpetuidad",
+        "columnas": [
+          "0,0 %",
+          "0,5 %",
+          "1,0 %",
+          "1,5 %",
+          "2,0 %"
+        ],
+        "filas": [
+          {
+            "wacc": "8,2 %",
+            "v0": 34.88,
+            "v1": 36.44,
+            "v2": 38.23,
+            "v3": 40.28,
+            "v4": 42.67
+          },
+          {
+            "wacc": "8,7 %",
+            "v0": 32.69,
+            "v1": 34.04,
+            "v2": 35.56,
+            "v3": 37.3,
+            "v4": 39.3
+          },
+          {
+            "wacc": "9,2 %",
+            "v0": 30.75,
+            "v1": 31.91,
+            "v2": 33.22,
+            "v3": 34.71,
+            "v4": 36.4
+          },
+          {
+            "wacc": "9,7 %",
+            "v0": 29.01,
+            "v1": 30.02,
+            "v2": 31.16,
+            "v3": 32.43,
+            "v4": 33.88
+          },
+          {
+            "wacc": "10,2 %",
+            "v0": 27.44,
+            "v1": 28.33,
+            "v2": 29.32,
+            "v3": 30.43,
+            "v4": 31.67
+          }
+        ]
+      },
+      "sensibilidad2": {
+        "columnas": [
+          "-2 pp",
+          "-1 pp",
+          "0 pp",
+          "+1 pp",
+          "+2 pp"
+        ],
+        "filas": [
+          {
+            "margen": "-2 pp",
+            "v0": 21.03,
+            "v1": 22.21,
+            "v2": 23.45,
+            "v3": 24.75,
+            "v4": 26.11
+          },
+          {
+            "margen": "-1 pp",
+            "v0": 25.39,
+            "v1": 26.83,
+            "v2": 28.34,
+            "v3": 29.92,
+            "v4": 31.59
+          },
+          {
+            "margen": "0 pp",
+            "v0": 29.75,
+            "v1": 31.44,
+            "v2": 33.22,
+            "v3": 35.1,
+            "v4": 37.06
+          },
+          {
+            "margen": "+1 pp",
+            "v0": 34.11,
+            "v1": 36.06,
+            "v2": 38.11,
+            "v3": 40.27,
+            "v4": 42.54
+          },
+          {
+            "margen": "+2 pp",
+            "v0": 38.47,
+            "v1": 40.67,
+            "v2": 43,
+            "v3": 45.45,
+            "v4": 48.02
+          }
+        ]
+      },
+      "rango_min": 30.02,
+      "rango_max": 37.3,
+      "inverso": {
+        "crecimiento_implicito_pct": -5,
+        "crecimiento_base_pct": -1.6,
+        "periodo": "2027e-2033e",
+        "margen_implicito_pct": 11.3,
+        "margen_implicito_texto": null,
+        "margen_base_pct": 12.5,
+        "rentabilidad_implicita_pct": 10.7
+      },
+      "sostenibilidad": {
+        "veredicto": "En parte",
+        "veredicto_motor": "Sí",
+        "motivos_motor": [],
+        "crecimiento_financiable_bruto_pct": null,
+        "roic_implicito_bruto_pct": null,
+        "tcac_ingresos_historica_pct": 10.5,
+        "crecimiento_proyectado_pct": 2.6,
+        "tasa_reinversion_pct": 16,
+        "crecimiento_financiable_pct": 1,
+        "roic_pct": 6,
+        "roic_incremental_historico_pct": 72.3,
+        "roic_implicito_pct": 26.6,
+        "cuota_actual_pct": null,
+        "cuota_final_pct": null,
+        "puente": [
+          {
+            "periodo": "2026e",
+            "volumen_pct": 4,
+            "precio_pct": 28,
+            "otros_pct": 0,
+            "comentario": "Precio: Brent de ≈ 92 $ frente a 69 $ en 2025 y productos refinados más caros; volumen: producción de 557 mil barriles diarios en 9M26 (≈ 590 en octubre) [1, 9].",
+            "suma_pct": 32,
+            "crecimiento_pct": 32
+          },
+          {
+            "periodo": "2027e",
+            "volumen_pct": 1,
+            "precio_pct": -13,
+            "otros_pct": 0,
+            "comentario": "Precio: Brent a ≈ 80 $ por la curva de futuros [14]; volumen: producción de 580-600 mil barriles diarios [9].",
+            "suma_pct": -12,
+            "crecimiento_pct": -12
+          },
+          {
+            "periodo": "2028e",
+            "volumen_pct": 1,
+            "precio_pct": -8,
+            "otros_pct": 0,
+            "comentario": "Precio: Brent a ≈ 73 $ (futuros de 2028) [14]; volumen: Pikka a plena producción.",
+            "suma_pct": -7,
+            "crecimiento_pct": -7
+          },
+          {
+            "periodo": "2029e",
+            "volumen_pct": 0.5,
+            "precio_pct": 1,
+            "otros_pct": 0,
+            "comentario": "Precio estable con inflación baja y algo de volumen de renovables y biocombustibles.",
+            "suma_pct": 1.5,
+            "crecimiento_pct": 1.5
+          },
+          {
+            "periodo": "2030e",
+            "volumen_pct": 0,
+            "precio_pct": 1.5,
+            "otros_pct": 0,
+            "comentario": "Precio estable; volumen plano.",
+            "suma_pct": 1.5,
+            "crecimiento_pct": 1.5
+          }
+        ],
+        "texto": "La proyección reinvierte el 16 % del NOPAT. Con el ROIC del último ejercicio (6,0 %), eso financia un crecimiento del 1,0 % anual, frente al 2,6 % de ingresos proyectado. Supone que el capital nuevo rinde un 26,6 %, frente a un ROIC incremental histórico del 72,3 %.",
+        "tabla": [
+          {
+            "concepto": "Crecimiento medio de ingresos proyectado",
+            "valor": "2,6 %"
+          },
+          {
+            "concepto": "Capex bruto medio (incluidas compras si van como inversión)",
+            "valor": "5,3 % de las ventas"
+          },
+          {
+            "concepto": "Reinversión neta acumulada (capex − amortización + circulante)",
+            "valor": "5.311 M (16 % del NOPAT)"
+          },
+          {
+            "concepto": "Crecimiento que financia esa reinversión al ROIC actual",
+            "valor": "1,0 % (ROIC 6,0 %)"
+          },
+          {
+            "concepto": "Crecimiento histórico de ingresos (TCAC)",
+            "valor": "10,5 % frente al 2,6 % proyectado"
+          },
+          {
+            "concepto": "Veredicto de las pruebas del motor",
+            "valor": "Sí"
+          },
+          {
+            "concepto": "Rendimiento que la proyección supone para el capital nuevo",
+            "valor": "26,6 % (histórico: 72,3 %)"
+          }
+        ]
+      }
+    },
+    "escenarios": [
+      {
+        "escenario": "Bajista",
+        "probabilidad_pct": 25,
+        "narrativa": "La paz con Irán y la nueva capacidad de refino en Oriente Medio y Nigeria hunden el margen de refino a 6-7 $ como en 2024-2025 y el Brent vuelve a 65 $; España recupera un gravamen sobre las energéticas. Le pasó a Repsol en 2020 y en 2024 (ROIC del 6 %).",
+        "crecimiento_medio_pct": -4.6,
+        "margen_final_pct": 10.5,
+        "wacc_pct": 9.2,
+        "valor": 19.11,
+        "potencial_pct": -30.6
+      },
+      {
+        "escenario": "Base",
+        "probabilidad_pct": 50,
+        "narrativa": "El crudo y el margen de refino vuelven a niveles medios en 2027-2028 siguiendo la curva de futuros; Repsol mantiene la producción y la retribución de 30-40 % del flujo de operaciones.",
+        "crecimiento_medio_pct": -1.6,
+        "margen_final_pct": 12.5,
+        "wacc_pct": 9.2,
+        "valor": 33.22,
+        "potencial_pct": 20.7
+      },
+      {
+        "escenario": "Alcista",
+        "probabilidad_pct": 25,
+        "narrativa": "La escasez de refino europeo (cierres de refinerías y sanciones al gasóleo ruso) mantiene el margen por encima de 14 $ y el Brent en 80 $; Repsol sigue recomprando el 3-4 % del capital al año.",
+        "crecimiento_medio_pct": 1.4,
+        "margen_final_pct": 14.5,
+        "wacc_pct": 9.2,
+        "valor": 50.73,
+        "potencial_pct": 84.3
+      }
+    ],
+    "valor_ponderado": 34.07,
+    "potencial_ponderado_pct": 23.8,
+    "comparables": {
+      "tabla": [
+        {
+          "nombre": "Repsol",
+          "ticker": "REP",
+          "pais": "ES",
+          "capitalizacion": 28631,
+          "ev_ventas": 0.49,
+          "ev_ebitda_ltm": 2.8,
+          "ev_ebitda_ntm": null,
+          "per_ntm": 5.4,
+          "crecimiento_pct": null,
+          "margen_ebitda_pct": 17.5,
+          "roic_pct": 6,
+          "dn_ebitda": 0.2,
+          "fcf_yield_pct": 16.5,
+          "es_objetivo": true
+        },
+        {
+          "nombre": "TotalEnergies",
+          "ticker": "TTE.PA",
+          "pais": "FR",
+          "capitalizacion": 174354,
+          "ev_ventas": 1,
+          "ev_ebitda_ltm": 4.4,
+          "ev_ebitda_ntm": null,
+          "per_ntm": 7.4,
+          "crecimiento_pct": -6.4,
+          "margen_ebitda_pct": 22.7,
+          "roic_pct": null,
+          "dn_ebitda": 0.52,
+          "fcf_yield_pct": null,
+          "es_objetivo": false
+        },
+        {
+          "nombre": "Eni",
+          "ticker": "ENI.MI",
+          "pais": "IT",
+          "capitalizacion": 69722,
+          "ev_ventas": 0.92,
+          "ev_ebitda_ltm": 6.1,
+          "ev_ebitda_ntm": null,
+          "per_ntm": 8.3,
+          "crecimiento_pct": -5.7,
+          "margen_ebitda_pct": 15.1,
+          "roic_pct": null,
+          "dn_ebitda": 1.35,
+          "fcf_yield_pct": null,
+          "es_objetivo": false
+        },
+        {
+          "nombre": "Galp Energia",
+          "ticker": "GALP.LS",
+          "pais": "PT",
+          "capitalizacion": 12527,
+          "ev_ventas": 0.62,
+          "ev_ebitda_ltm": 3.7,
+          "ev_ebitda_ntm": null,
+          "per_ntm": 7.8,
+          "crecimiento_pct": -8,
+          "margen_ebitda_pct": 16.5,
+          "roic_pct": null,
+          "dn_ebitda": 0.58,
+          "fcf_yield_pct": null,
+          "es_objetivo": false
+        },
+        {
+          "nombre": "Shell",
+          "ticker": "SHEL.L",
+          "pais": "GB",
+          "capitalizacion": 254417,
+          "ev_ventas": 0.98,
+          "ev_ebitda_ltm": 4.7,
+          "ev_ebitda_ntm": null,
+          "per_ntm": 8.2,
+          "crecimiento_pct": -8,
+          "margen_ebitda_pct": 21,
+          "roic_pct": null,
+          "dn_ebitda": 0.59,
+          "fcf_yield_pct": null,
+          "es_objetivo": false
+        },
+        {
+          "nombre": "BP",
+          "ticker": "BP.L",
+          "pais": "GB",
+          "capitalizacion": 105618,
+          "ev_ventas": 0.6,
+          "ev_ebitda_ltm": 3,
+          "ev_ebitda_ntm": null,
+          "per_ntm": 7.6,
+          "crecimiento_pct": -6.6,
+          "margen_ebitda_pct": 20,
+          "roic_pct": null,
+          "dn_ebitda": 0.56,
+          "fcf_yield_pct": null,
+          "es_objetivo": false
+        },
+        {
+          "nombre": "Equinor",
+          "ticker": "EQNR.OL",
+          "pais": "NO",
+          "capitalizacion": 86283,
+          "ev_ventas": 0.82,
+          "ev_ebitda_ltm": 2.1,
+          "ev_ebitda_ntm": null,
+          "per_ntm": 7.8,
+          "crecimiento_pct": -9,
+          "margen_ebitda_pct": 39.9,
+          "roic_pct": null,
+          "dn_ebitda": 0.12,
+          "fcf_yield_pct": null,
+          "es_objetivo": false
+        },
+        {
+          "nombre": "OMV",
+          "ticker": "OMV.VI",
+          "pais": "AT",
+          "capitalizacion": 22749,
+          "ev_ventas": 0.96,
+          "ev_ebitda_ltm": 4,
+          "ev_ebitda_ntm": null,
+          "per_ntm": 7.6,
+          "crecimiento_pct": -5.3,
+          "margen_ebitda_pct": 23.8,
+          "roic_pct": null,
+          "dn_ebitda": 0.66,
+          "fcf_yield_pct": null,
+          "es_objetivo": false
+        },
+        {
+          "nombre": "MOL",
+          "ticker": "MOL.BD",
+          "pais": "HU",
+          "capitalizacion": 10172,
+          "ev_ventas": 0.38,
+          "ev_ebitda_ltm": 2.9,
+          "ev_ebitda_ntm": null,
+          "per_ntm": 5.7,
+          "crecimiento_pct": -7.2,
+          "margen_ebitda_pct": 13.3,
+          "roic_pct": null,
+          "dn_ebitda": 0.08,
+          "fcf_yield_pct": null,
+          "es_objetivo": false
+        }
+      ],
+      "estadisticos": [
+        {
+          "estadistico": "Mediana",
+          "ev_ventas": 0.9,
+          "ev_ebitda_ltm": 3.9,
+          "ev_ebitda_ntm": null,
+          "per_ntm": 7.7,
+          "crecimiento_pct": -6.9,
+          "margen_ebitda_pct": 20.5,
+          "roic_pct": null,
+          "dn_ebitda": 0.6,
+          "fcf_yield_pct": null
+        },
+        {
+          "estadistico": "Media",
+          "ev_ventas": 0.8,
+          "ev_ebitda_ltm": 3.9,
+          "ev_ebitda_ntm": null,
+          "per_ntm": 7.6,
+          "crecimiento_pct": -7,
+          "margen_ebitda_pct": 21.5,
+          "roic_pct": null,
+          "dn_ebitda": 0.6,
+          "fcf_yield_pct": null
+        },
+        {
+          "estadistico": "Percentil 25",
+          "ev_ventas": 0.6,
+          "ev_ebitda_ltm": 3,
+          "ev_ebitda_ntm": null,
+          "per_ntm": 7.6,
+          "crecimiento_pct": -8,
+          "margen_ebitda_pct": 16.2,
+          "roic_pct": null,
+          "dn_ebitda": 0.4,
+          "fcf_yield_pct": null
+        },
+        {
+          "estadistico": "Percentil 75",
+          "ev_ventas": 1,
+          "ev_ebitda_ltm": 4.5,
+          "ev_ebitda_ntm": null,
+          "per_ntm": 7.9,
+          "crecimiento_pct": -6.2,
+          "margen_ebitda_pct": 23,
+          "roic_pct": null,
+          "dn_ebitda": 0.6,
+          "fcf_yield_pct": null
+        }
+      ],
+      "implicito": [
+        {
+          "metodo": "EV/EBITDA últimos 12 meses",
+          "metrica_empresa": 11817,
+          "multiplo_p25": 3,
+          "multiplo_mediana": 3.9,
+          "multiplo_p75": 4.5,
+          "multiplos": "3,0x / 3,9x / 4,5x",
+          "valor_p25": 29.43,
+          "valor_mediana": 39.37,
+          "valor_p75": 46.47,
+          "potencial_pct": 43
+        },
+        {
+          "metodo": "PER próximos 12 meses",
+          "metrica_empresa": 5.11,
+          "multiplo_p25": 7.6,
+          "multiplo_mediana": 7.7,
+          "multiplo_p75": 7.9,
+          "multiplos": "7,5x / 7,7x / 7,9x",
+          "valor_p25": 38.55,
+          "valor_mediana": 39.31,
+          "valor_p75": 40.34,
+          "potencial_pct": 42.8
+        },
+        {
+          "metodo": "EV/Ventas últimos 12 meses",
+          "metrica_empresa": 67708,
+          "multiplo_p25": 0.6,
+          "multiplo_mediana": 0.9,
+          "multiplo_p75": 1,
+          "multiplos": "0,6x / 0,9x / 1,0x",
+          "valor_p25": 35.66,
+          "valor_mediana": 52.26,
+          "valor_p75": 58.45,
+          "potencial_pct": 89.8
+        }
+      ],
+      "regresion": null,
+      "n": 8
+    },
+    "transacciones": null,
+    "suma_partes": null,
+    "multiplos_historicos": [
+      {
+        "metrica": "EV/EBITDA últimos 12 meses (cierre de cada año)",
+        "campo": "ev_ebitda_ltm",
+        "actual": 2.8,
+        "media": 3.6,
+        "minimo": 2.4,
+        "maximo": 12.9,
+        "percentil": 25,
+        "prima_pct": -21,
+        "anios": 4
+      },
+      {
+        "metrica": "PER últimos 12 meses (cierre de cada año)",
+        "campo": "per_ltm",
+        "actual": 5.4,
+        "media": 5.5,
+        "minimo": 5,
+        "maximo": 8.2,
+        "percentil": 33,
+        "prima_pct": -2,
+        "anios": 3
+      },
+      {
+        "metrica": "PER próximos 12 meses",
+        "campo": "per_ntm",
+        "actual": 5.4,
+        "media": 5.2,
+        "minimo": 3.9,
+        "maximo": 5.4,
+        "percentil": 100,
+        "prima_pct": 4,
+        "anios": 4
+      }
+    ],
+    "multiplos_serie": [
+      {
+        "anio": "2020",
+        "multiplo": 12.9,
+        "media": 3.6
+      },
+      {
+        "anio": "2021",
+        "multiplo": 3.5,
+        "media": 3.6
+      },
+      {
+        "anio": "2022",
+        "multiplo": 2.4,
+        "media": 3.6
+      },
+      {
+        "anio": "2023",
+        "multiplo": 3.3,
+        "media": 3.6
+      },
+      {
+        "anio": "2024",
+        "multiplo": 3.8,
+        "media": 3.6
+      },
+      {
+        "anio": "2025",
+        "multiplo": 5,
+        "media": 3.6
+      }
+    ],
+    "multiplos_titulo": "EV/EBITDA últimos 12 meses (cierre de cada año)",
+    "consenso_vs_propio": [
+      {
+        "periodo": "2026e",
+        "ingresos_propio": 72417,
+        "ingresos_consenso": null,
+        "ingresos_dif_pct": null,
+        "ebitda_propio": 13397,
+        "ebitda_consenso": null,
+        "ebitda_dif_pct": null
+      },
+      {
+        "periodo": "2027e",
+        "ingresos_propio": 63727,
+        "ingresos_consenso": null,
+        "ingresos_dif_pct": null,
+        "ebitda_propio": 9559,
+        "ebitda_consenso": null,
+        "ebitda_dif_pct": null
+      },
+      {
+        "periodo": "2028e",
+        "ingresos_propio": 59266,
+        "ingresos_consenso": null,
+        "ingresos_dif_pct": null,
+        "ebitda_propio": 7705,
+        "ebitda_consenso": null,
+        "ebitda_dif_pct": null
+      }
+    ],
+    "gobierno": {
+      "n_consejeros": 15,
+      "independientes_pct": 67,
+      "antiguedad_media": 7.3,
+      "composicion": [
+        {
+          "tipo": "Otro externo",
+          "num": 4
+        },
+        {
+          "tipo": "Ejecutivo",
+          "num": 1
+        },
+        {
+          "tipo": "Independiente",
+          "num": 10
+        }
+      ],
+      "checklist": [
+        {
+          "criterio": "Consejeros independientes ≥ 50 % (≥ 33 % si hay accionista de control)",
+          "resultado": "Cumple",
+          "valor": "67 %"
+        },
+        {
+          "criterio": "Presidencia sin vínculo familiar ni profesional con el accionista de control",
+          "resultado": "Cumple",
+          "valor": "Sin control"
+        },
+        {
+          "criterio": "Presidente no ejecutivo, o consejero coordinador independiente",
+          "resultado": "Cumple",
+          "valor": "No ejecutivo"
+        },
+        {
+          "criterio": "Comisión de auditoría con mayoría de independientes y presidida por uno",
+          "resultado": "Cumple",
+          "valor": "Sí"
+        },
+        {
+          "criterio": "Ningún consejero «otro externo» con más de 12 años",
+          "resultado": "Cumple",
+          "valor": "Ninguno"
+        },
+        {
+          "criterio": "Estabilidad de la cúpula: como mucho un cambio de presidente o primer ejecutivo en 24 meses",
+          "resultado": "Cumple",
+          "valor": "0 cambios"
+        },
+        {
+          "criterio": "Peor voto en contra sobre remuneración (3 juntas) ≤ 20 %",
+          "resultado": "Cumple",
+          "valor": "4,3 % en contra"
+        },
+        {
+          "criterio": "Variable a largo plazo ligado a rentabilidad (ROIC, TSR, FCF)",
+          "resultado": "Sin dato",
+          "valor": "Sin dato"
+        },
+        {
+          "criterio": "Una acción, un voto, sin blindajes ni límites de voto estatutarios",
+          "resultado": "Cumple",
+          "valor": "Sí"
+        },
+        {
+          "criterio": "Sin operaciones vinculadas relevantes",
+          "resultado": "Cumple",
+          "valor": "No hay"
+        },
+        {
+          "criterio": "Auditor con 10 años o menos en el cargo",
+          "resultado": "Sin dato",
+          "valor": "Sin dato"
+        },
+        {
+          "criterio": "Opinión de auditoría sin salvedades",
+          "resultado": "Cumple",
+          "valor": "Favorable"
+        },
+        {
+          "criterio": "Directivos compradores netos en 12 meses (o sin ventas relevantes)",
+          "resultado": "Sin dato",
+          "valor": "Sin dato"
+        }
+      ],
+      "puntuacion": "10 de 13 (3 sin dato)",
+      "puntuacion_pct": 77,
+      "compras_insiders": 0,
+      "ventas_insiders": 0
+    },
+    "competidores_margen": [
+      {
+        "nombre": "Repsol",
+        "margen_ebit_pct": 4.9
+      },
+      {
+        "nombre": "TotalEnergies",
+        "margen_ebit_pct": 17
+      },
+      {
+        "nombre": "Shell",
+        "margen_ebit_pct": 15.2
+      },
+      {
+        "nombre": "BP",
+        "margen_ebit_pct": 13.4
+      },
+      {
+        "nombre": "Eni",
+        "margen_ebit_pct": 8.5
+      },
+      {
+        "nombre": "Galp Energia",
+        "margen_ebit_pct": 14.6
+      },
+      {
+        "nombre": "OMV",
+        "margen_ebit_pct": 17.4
+      },
+      {
+        "nombre": "MOL",
+        "margen_ebit_pct": 7.7
+      }
+    ],
+    "sintesis": {
+      "formato_eje": "#,##0.0",
+      "rangos": [
+        {
+          "metodo": "Cotización 52 semanas",
+          "etiqueta": "Cotización 52 semanas (15,21 – 31,64)",
+          "min": 15.21,
+          "central": 27.53,
+          "max": 31.64,
+          "gris": true
+        },
+        {
+          "metodo": "Precio objetivo de los analistas",
+          "etiqueta": "Precio objetivo de los analistas (23,70 – 38,00)",
+          "min": 23.7,
+          "central": 31.41,
+          "max": 38,
+          "gris": true
+        },
+        {
+          "metodo": "Comparables: PER NTM",
+          "etiqueta": "Comparables: PER NTM (38,55 – 40,34)",
+          "min": 38.55,
+          "central": 39.31,
+          "max": 40.34,
+          "gris": false
+        },
+        {
+          "metodo": "DCF (WACC y g ± 0,5)",
+          "etiqueta": "DCF (WACC y g ± 0,5) (30,02 – 37,30)",
+          "min": 30.02,
+          "central": 33.22,
+          "max": 37.3,
+          "gris": false
+        },
+        {
+          "metodo": "Escenarios (bajista – alcista)",
+          "etiqueta": "Escenarios (bajista – alcista) (19,11 – 50,73)",
+          "min": 19.11,
+          "central": 34.07,
+          "max": 50.73,
+          "gris": false
+        },
+        {
+          "metodo": "DCF con la prima del mercado",
+          "etiqueta": "DCF con la prima implícita del mercado (4,6 %)",
+          "min": 34.35,
+          "central": 36.84,
+          "max": 39.7
+        },
+        {
+          "metodo": "Precio actual",
+          "etiqueta": "Precio actual (27,53)",
+          "min": 27.39,
+          "central": 27.53,
+          "max": 27.67,
+          "gris": true
+        }
+      ],
+      "tabla": [
+        {
+          "metodo": "DCF",
+          "valor": 33.22,
+          "peso_pct": 45,
+          "potencial_pct": 20.7
+        },
+        {
+          "metodo": "Comparables (mediana EV/EBITDA y PER)",
+          "valor": 39.31,
+          "peso_pct": 10,
+          "potencial_pct": 42.8
+        },
+        {
+          "metodo": "Escenarios ponderados",
+          "valor": 34.07,
+          "peso_pct": 45,
+          "potencial_pct": 23.8
+        }
+      ],
+      "valor_objetivo": 34.21,
+      "potencial_pct": 24.3
+    },
+    "fuentes": {
+      "n_fuentes": 32,
+      "n_primarias": 14,
+      "por_tipo": [
+        {
+          "tipo": "Primaria",
+          "num": 14
+        },
+        {
+          "tipo": "Datos de mercado",
+          "num": 6
+        },
+        {
+          "tipo": "Prensa",
+          "num": 8
+        },
+        {
+          "tipo": "Analistas",
+          "num": 2
+        },
+        {
+          "tipo": "Foros y redes",
+          "num": 2
+        }
+      ],
+      "n_citadas": 31,
+      "citas_sin_fuente": [],
+      "fuentes_sin_citar": [
+        "30"
+      ]
+    },
+    "controles": [
+      {
+        "control": "EBIT + resultado financiero = BAI (2020)",
+        "resultado": "Explicado",
+        "detalle": "Diferencia de 609 (¿asociadas o extraordinarios?). Explicación: La diferencia es el resultado de las sociedades por el método de la participación (Libia, YPF Gas, Perú, sociedades de upstream y renovables), que Repsol presenta entre el resultado de explotación y el financiero, y otras partidas entre el resultado de explotación y el antes de impuestos (2020: +609; 2021: −301; 2022: −989; 2024: −439) [4, 5, 6]. No es un error de signo: el campo participadas no existe en la cuenta y el motor lo ve como diferencia."
+      },
+      {
+        "control": "EBIT + resultado financiero = BAI (2021)",
+        "resultado": "Explicado",
+        "detalle": "Diferencia de -301 (¿asociadas o extraordinarios?). Explicación: La diferencia es el resultado de las sociedades por el método de la participación (Libia, YPF Gas, Perú, sociedades de upstream y renovables), que Repsol presenta entre el resultado de explotación y el financiero, y otras partidas entre el resultado de explotación y el antes de impuestos (2020: +609; 2021: −301; 2022: −989; 2024: −439) [4, 5, 6]. No es un error de signo: el campo participadas no existe en la cuenta y el motor lo ve como diferencia."
+      },
+      {
+        "control": "EBIT + resultado financiero = BAI (2022)",
+        "resultado": "Explicado",
+        "detalle": "Diferencia de -989 (¿asociadas o extraordinarios?). Explicación: La diferencia es el resultado de las sociedades por el método de la participación (Libia, YPF Gas, Perú, sociedades de upstream y renovables), que Repsol presenta entre el resultado de explotación y el financiero, y otras partidas entre el resultado de explotación y el antes de impuestos (2020: +609; 2021: −301; 2022: −989; 2024: −439) [4, 5, 6]. No es un error de signo: el campo participadas no existe en la cuenta y el motor lo ve como diferencia."
+      },
+      {
+        "control": "EBIT + resultado financiero = BAI (2024)",
+        "resultado": "Explicado",
+        "detalle": "Diferencia de -439 (¿asociadas o extraordinarios?). Explicación: La diferencia es el resultado de las sociedades por el método de la participación (Libia, YPF Gas, Perú, sociedades de upstream y renovables), que Repsol presenta entre el resultado de explotación y el financiero, y otras partidas entre el resultado de explotación y el antes de impuestos (2020: +609; 2021: −301; 2022: −989; 2024: −439) [4, 5, 6]. No es un error de signo: el campo participadas no existe en la cuenta y el motor lo ve como diferencia."
+      },
+      {
+        "control": "EBITDA del consenso en la base de las cuentas",
+        "resultado": "Explicado",
+        "detalle": "El consenso es de EBITDA ajustado y falta consenso.ajuste_ebitda_pct_ventas: los múltiplos de los próximos 12 meses no son comparables con los de los últimos 12. Explicación: No hay consenso de EBITDA gratuito (Yahoo y MarketScreener solo dan BPA y ventas), así que no hay múltiplo de EBITDA de los próximos 12 meses que ajustar: el ajuste se deja en 0. El BPA del consenso de Yahoo es ajustado (CCS), como el nuestro [18]."
+      },
+      {
+        "control": "DCF inverso calculable",
+        "resultado": "OK",
+        "detalle": ""
+      },
+      {
+        "control": "Puente de ingresos (volumen + precio + otros) = crecimiento del DCF",
+        "resultado": "OK",
+        "detalle": ""
+      },
+      {
+        "control": "Veredicto de sostenibilidad del analista coherente con las pruebas del motor",
+        "resultado": "OK",
+        "detalle": "El analista dice «En parte» y las pruebas del motor dan «Sí»: razónalo en la justificación."
+      },
+      {
+        "control": "Rendimiento del capital nuevo de la proyección ≤ 1,25 × el histórico",
+        "resultado": "OK",
+        "detalle": "La proyección supone que la inversión nueva rinde un 26,6 % frente a un ROIC de 6,0 % y un incremental histórico de 72,3 %: crecimiento que la empresa no ha demostrado poder comprar."
+      },
+      {
+        "control": "Circulante del primer año de proyección ≈ último real",
+        "resultado": "OK",
+        "detalle": "Supuesto 5,0 % frente a 3,3 % real: genera una variación de circulante de 1.808 M en el primer año. Converge de forma gradual."
+      },
+      {
+        "control": "Peso del valor terminal ≤ 80 % del valor empresa",
+        "resultado": "OK",
+        "detalle": "56 %."
+      },
+      {
+        "control": "Crecimiento a perpetuidad ≤ 3 %",
+        "resultado": "OK",
+        "detalle": "1,00 %."
+      },
+      {
+        "control": "Caja proyectada coherente con la histórica",
+        "resultado": "Explicado",
+        "detalle": "El DCF proyecta 4.004 M de flujo libre medio en sus tres primeros años, frente a 853 M de media real en los tres últimos: justifica el salto (circulante, inversión, márgenes) o ajusta los supuestos. Explicación: El flujo libre real de 2023-2025 fue bajo por la inversión récord (4.289, 5.106 y 3.746 M) y por márgenes de refino de 7-11 $/barril [4]. En 2026 el flujo de las operaciones ya va a 6.503 M en nueve meses con una inversión neta de 2.308 M y la guía es de 9.000-9.500 M [1, 3]: el salto de 2026-2027 es real, de precio y margen. A partir de 2028 el flujo libre proyectado vuelve a ≈ 2.700-3.000 M con un margen del 12,5-13 %."
+      },
+      {
+        "control": "Probabilidades de los escenarios suman 100",
+        "resultado": "OK",
+        "detalle": ""
+      },
+      {
+        "control": "Al menos 5 comparables",
+        "resultado": "OK",
+        "detalle": "8 comparables."
+      },
+      {
+        "control": "Pesos de la síntesis suman 100",
+        "resultado": "OK",
+        "detalle": ""
+      },
+      {
+        "control": "Crecimiento del BPA base ≤ 25 % anual desde el último real",
+        "resultado": "Explicado",
+        "detalle": "El BPA base de 2028e (3,24) supone un 26,0 % anual desde 1,62 (2025): explícalo en valoracion.objetivo_12m.comentario o la confianza es baja. Explicación: El motor compara nuestro BPA ajustado de 2028e (3,24 €) con el publicado de 2025 (1,62 €, con efecto inventario negativo y especiales). En la misma base ajustada, el de 2025 fue de 2,21 €: el crecimiento es del 13,6 % anual, con un 8 % menos de acciones y un Brent de 73 $ frente a 69 $ en 2025 [4, 14]."
+      },
+      {
+        "control": "Precio del cierre de la fecha de corte (o de las dos sesiones anteriores)",
+        "resultado": "OK",
+        "detalle": ""
+      },
+      {
+        "control": "Recomendación coherente con la regla de decisión",
+        "resultado": "OK",
+        "detalle": ""
+      },
+      {
+        "control": "La síntesis explica la convicción",
+        "resultado": "OK",
+        "detalle": "La síntesis debe decir por qué tiene esa convicción y qué la subiría o la bajaría."
+      },
+      {
+        "control": "Al menos 25 fuentes",
+        "resultado": "OK",
+        "detalle": "32 fuentes (14 primarias)."
+      },
+      {
+        "control": "Al menos 10 fuentes primarias",
+        "resultado": "OK",
+        "detalle": "14."
+      },
+      {
+        "control": "Toda cita [n] existe en fuentes",
+        "resultado": "OK",
+        "detalle": ""
+      },
+      {
+        "control": "Fuentes sin citar ≤ 15 %",
+        "resultado": "OK",
+        "detalle": "Sin citar: 30."
+      }
+    ],
+    "controles_resumen": "17 de 24 controles correctos y 7 explicados"
+  }
+}
