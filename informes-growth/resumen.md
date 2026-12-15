@@ -54,6 +54,7 @@ Lo genera `node motor/growth.mjs --todos` (no editar a mano). Método v11: [vert
 | Glaukos | GKOS | 82.5 | 7/8 | +2,5 % | +5,7 % | Mantener | — | 161.6 USD | 2026-10-14 |
 | Arista Networks, Inc. | ANET | 78.8 | 5/8 | +2,1 % | +4,8 % | Mantener | — | 198.9 USD | 2026-10-14 |
 | TG Therapeutics | TGTX | 73.2 | 5/8 | +1,8 % | +14 % | Mantener | — | 52.7 USD | 2026-10-14 |
+| Klarna | KLAR | 51.7 | 4/8 | +1,7 % | -3,3 % | Vender | — | 14 USD | 2026-12-15 |
 | Medline | MDLN | 43.8 | 1/8 | +1,5 % | +4 % | Vender | — | 34.8 USD | 2026-10-18 |
 | Remitly Global | RELY | 70.5 | 7/8 | +1,5 % | +3,6 % | Mantener | — | 23 USD | 2026-10-14 |
 | Rocket Lab Corporation | RKLB | 63.8 | 3/8 | +1,3 % | +15,7 % | Mantener | — | 28.7 USD | 2026-10-14 |
