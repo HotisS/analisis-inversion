@@ -27,6 +27,10 @@ for (const [dir, tipo] of [['informes', 'value'], ['informes-growth', 'growth']]
     if (m) (analizadas[m[1]] ||= []).push(`${tipo} ${m[2]}`);
   }
 }
+// Símbolo de Yahoo de cada carpeta value (simbolos.json): evita casar por nombre dos empresas distintas (ONTO ≠ On Holding)
+const SIMB = JSON.parse(readFileSync(join(RAIZ, 'verticales', 'empresa', 'simbolos.json'), 'utf8')).empresas || {};
+const yahooDeCarpeta = {};
+for (const v of Object.values(SIMB)) if (v.carpeta) yahooDeCarpeta[v.carpeta.replace(/-\d{4}-\d{2}-\d{2}$/, '')] = v.yahoo;
 const resumenGrowth = readFileSync(join(RAIZ, 'informes-growth', 'resumen.md'), 'utf8');
 const senalGrowth = {};
 for (const l of resumenGrowth.split('\n')) {
@@ -74,7 +78,7 @@ for (const k of nodos) {
       const ebit = f.ultimos12.EBIT ?? a1.EBIT;
       const t = Math.min(Math.max(a1.TaxRateForCalcs ?? 0.21, 0), 0.35);
       const clave = f.nombre.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-');
-      const yaAnalizada = Object.keys(analizadas).find((a) => clave === a || clave.startsWith(a + '-'));
+      const yaAnalizada = Object.keys(analizadas).find((a) => (clave === a || clave.startsWith(a + '-')) && (!yahooDeCarpeta[a] || yahooDeCarpeta[a] === s));
       filas.push({
         simbolo: s, nombre: f.nombre, pais: f.pais, industria: f.industria, divisa: f.divisa, precio: f.precio,
         capitalizacion_musd: f.capitalizacion ? Math.round(f.capitalizacion / 1e6) : null,
